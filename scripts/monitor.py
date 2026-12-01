@@ -3,6 +3,8 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse, urljoin, urlunparse
 import hashlib,json,re,os
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 import requests
 from bs4 import BeautifulSoup
 from dateutil.parser import parse as parse_date
@@ -12,18 +14,26 @@ DATA=ROOT/'data/news.json'; STATE=ROOT/'data/state.json'
 SOURCES={
  'superbet':{'zendesk':['https://support.superbet.pl','https://support.superbet.gr'],'pages':['https://superbet.pl/wiki/wyzwania','https://superbet.ro/wiki/provocarea-101-betbuilder-23112026']},
  'betano':{'zendesk':['https://support-ro.betano.com','https://support.betano.pe','https://support.betano.cz'],'pages':['https://kaizengaming.com/news/']},
- 'sisal':{'pages':['https://www.sisal.it/scommesse-matchpoint/tipster/tipsters','https://www.sisalfunclub.it/','https://www.sisal.it/news/','https://www.sisal.it/bonus/special-game-time-escape']},
- 'sportsbet':{'zendesk':['https://helpcentre.sportsbet.com.au'],'pages':['https://corporate.sportsbet.com.au/news','https://helpcentre.sportsbet.com.au/hc/en-us/p/Promotions-History','https://www.sportsbet.com.au/huddle/punter-iq/guide/what-is-the-feed']},
- 'draftkings':{'pages':['https://www.draftkings.com/leagues/','https://sportsbook.draftkings.com/pools','https://www.draftkings.com/about/news/','https://dknetwork.draftkings.com/']},
+ 'sisal':{'pages':['https://www.sisal.com/eng/news-media','https://www.sisal.it/news/sisal-lancia-sisaltipster-la-social-community-dedicata-allinformazione-sportiva','https://www.sisalfunclub.it/','https://www.sisal.it/news/','https://www.sisal.it/bonus/special-game-time-escape']},
+ 'sportsbet':{'zendesk':['https://helpcentre.sportsbet.com.au'],'pages':['https://helpcentre.sportsbet.com.au/hc/en-us/sections/21274656384525-Feed','https://flutter.com/news-media/blogs/','https://helpcentre.sportsbet.com.au/hc/en-us/p/Promotions-History']},
+ 'draftkings':{'pages':['https://www.draftkings.com/leagues/','https://sportsbook.draftkings.com/pools','https://ir.aboutdraftkings.com/overview/','https://dknetwork.draftkings.com/']},
  'sts':{'pages':['https://pomoc.sts.pl/promocje-i-bonusy/','https://promocja.sts.pl/','https://pomoc.sts.pl/wizjoner/']},
- 'sbk':{'zendesk':['https://help.getsbk.com'],'pages':['https://help.getsbk.com/hc/en-gb','https://help.getsbk.com/hc/en-gb/articles/40904046984477-SBK-Arena-Winter-2026']},
+ 'sbk':{'zendesk':['https://help.getsbk.com'],'pages':['https://help.getsbk.com/hc/en-gb/categories/360000599798-Bonus-Promotions']},
  'sky':{'pages':['https://www.skysports.com/games','https://super6.skysports.com/']},
 }
 WORDS={'komunita':r'community|social|supersocial|bet feed|tipster|friends|mates|społecz|gracze typuj|comunit|comunid|κοινότ|feed|komunit', 'soutez':r'contest|challenge|tournament|competition|trivia|mini.?league|pool[s]?\b|super 6|super6|quiz|fantasy|leaderboard|ranking|wizjoner|maraton|wyzwan|turniej|soutěž|tipovac|torne|concor|sfid|διαγωνισ|kvíz', 'bonus':r'bonus|reward|loyalty|free.?bet|promotion|cashback|winbooster|bonuseria|odměn|premi[ao]|promoc|ofert|odds boost|prize boost|the assist|επιβράβ'}
 EXCLUDE=r'fantasy basketball|fantasy baseball|fantasy hockey|DFS targets|power rankings|fantasy picks|fantasy advice|fantasy football|start or sit|start/sit|must.start|running back picks|sports betting news|reklamacja promocji|notizie di social gaming|privacy|cookie|responsible gambling|safer gambling|anti.money|terms of use|sponsorship|job vacancy|financial results|investor relations|deposit method|withdrawal method|betting tips|match preview|predictions for|odds for'
-SESSION=requests.Session();SESSION.headers['User-Agent']='PublicSourceResearchMonitor/1.0'
+SESSION=requests.Session();SESSION.headers['User-Agent']='PublicSourceResearchMonitor/1.1'
+SESSION.mount('https://',HTTPAdapter(max_retries=Retry(total=2,connect=2,read=1,status=2,backoff_factor=1,status_forcelist=(429,500,502,503,504),allowed_methods=frozenset(['GET']),respect_retry_after_header=False,raise_on_status=False)))
 now=datetime.now(timezone.utc); today=now.date().isoformat(); start=(now.date()-timedelta(days=7)).isoformat()
-errors=[]
+errors=[];coverage={}
+def record_error(co,url,e):
+ response=getattr(e,'response',None)
+ code=response.status_code if response is not None else None
+ labels={401:'vyžaduje autorizaci',403:'přístup odmítnut',404:'stránka nenalezena',410:'stránka odstraněna',429:'omezení počtu požadavků',451:'právní omezení'}
+ reason=labels.get(code,'dočasná chyba serveru' if code and code>=500 else 'chyba HTTP') if code else type(e).__name__
+ errors.append(f'{co}: {url} – '+(f'HTTP {code}: ' if code else '')+reason)
+ coverage[co]['failed']+=1
 def clean(t):return ' '.join(BeautifulSoup(str(t or ''),'html.parser').get_text(' ',strip=True).split())
 def norm(u):
  p=urlparse(u);return urlunparse(('https' if p.scheme in ('http','https') else p.scheme,p.netloc,p.path.rstrip('/') or '/','','',''))
@@ -49,9 +59,15 @@ def public_page(url):
   if p.scheme in ('http','https') and p.netloc==urlparse(r.url).netloc and u!=norm(url) and len(label)>8 and classify(label) and len(p.path)>4:links.append((u,label))
  return dict(url=norm(url),title=title,body=body,published=published),links
 def zendesk(base):
- url=base+'/api/v2/help_center/articles.json?sort_by=updated_at&sort_order=desc&per_page=100'
- for _ in range(3):
-  j=get(url).json()
+ locale={'https://helpcentre.sportsbet.com.au':'en-us','https://help.getsbk.com':'en-gb','https://support.superbet.pl':'pl','https://support.superbet.gr':'en-us','https://support-ro.betano.com':'en-us','https://support.betano.pe':'es','https://support.betano.cz':'cs'}.get(base)
+ path='/api/v2/help_center/articles.json?sort_by=updated_at&sort_order=desc&per_page=100'
+ url=base+path
+ for i in range(3):
+  try:j=get(url).json()
+  except requests.HTTPError as e:
+   if i!=0 or not locale or e.response is None or e.response.status_code not in (400,404):raise
+   url=base+path.replace('/articles.json','/'+locale+'/articles.json');j=get(url).json()
+  if not isinstance(j.get('articles'),list):raise ValueError('Odpověď neobsahuje veřejné články')
   for a in j.get('articles',[]):
    title=clean(a.get('title'));body=clean(a.get('body'))[:12000]
    if classify(title):yield dict(url=norm(a['html_url']),title=title,body=body,published=date(a.get('created_at')))
@@ -82,22 +98,27 @@ def main():
  pending=data.setdefault('pending',[]); all_items=data['items']+pending; evidence={}
  existing={n['id'] for n in all_items}; known_urls={(n['company'],norm(n['url'])) for n in all_items};initialized=set(state.get('initialized',[]));old=state.get('pages',{});new=dict(old)
  for co,cfg in SOURCES.items():
-  candidates={};healthy=False
+  candidates={};healthy=False;coverage[co]={'checked':0,'available':0,'failed':0,'candidates':0}
   for base in cfg.get('zendesk',[]):
+   coverage[co]['checked']+=1
    try:
     for a in zendesk(base):candidates[a['url']]=a
-    healthy=True
-   except Exception as e:errors.append(f'{co}: {base} – {type(e).__name__}')
+    healthy=True;coverage[co]['available']+=1
+   except Exception as e:record_error(co,base,e)
   for url in cfg.get('pages',[]):
+   coverage[co]['checked']+=1
    try:
-    a,links=public_page(url);healthy=True
-    if a and classify(a['title']):candidates[a['url']]=a
+    a,links=public_page(url)
+    if not a or len(a['body'])<80 or re.search(r'access denied|verify you are human|captcha|just a moment',a['title'],re.I):raise ValueError('Nepoužitelný obsah')
+    healthy=True;coverage[co]['available']+=1
+    if a and classify(a['title']) and urlparse(url).hostname!='flutter.com':candidates[a['url']]=a
     for u,label in list(dict.fromkeys(links))[:20]:
      try:
       child,_=public_page(u)
-      if child and classify(child['title']):candidates[child['url']]=child
+      if child and classify(child['title']) and (urlparse(url).hostname!='flutter.com' or re.search(r'\bSportsbet\b',child['title'],re.I)):candidates[child['url']]=child
      except Exception:continue
-   except Exception as e:errors.append(f'{co}: {url} – {type(e).__name__}')
+   except Exception as e:record_error(co,url,e)
+  coverage[co]['candidates']=len(candidates)
   if not healthy:continue
   for url,a in candidates.items():
    cat=classify(a['title']);body=a['body']
@@ -124,7 +145,7 @@ def main():
     for n in targets[:24]:screenshot(browser,n)
     browser.close()
   except Exception as e:errors.append('Screenshoty: '+type(e).__name__)
- report={'start':start,'end':today,'ids':[],'candidateIds':[n['id'] for n in current],'note':('První běh: základní inventura zdrojů. ' if first else '')+'Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.','errors':errors}
+ report={'start':start,'end':today,'ids':[],'candidateIds':[n['id'] for n in current],'note':('První běh: základní inventura zdrojů. ' if first else '')+'Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.','errors':errors,'coverage':coverage}
  same=next((r for r in data.get('reports',[]) if r['end']==today),None)
  if same:report['ids']=list(dict.fromkeys(same['ids']+report['ids']))
  data['reports']=[report]+[r for r in data.get('reports',[]) if r['end']!=today];data.update(updated=today,weekStart=start,status='live')
