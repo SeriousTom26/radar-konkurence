@@ -2353,6 +2353,193 @@
         }
       },
       "media": []
+    },
+    {
+      "id": "eba8c6d6ad58228044b5",
+      "company": "sky",
+      "category": "soutez",
+      "title": "Super 6 | Domů",
+      "summary": "Super 6 je online soutěžní produkt, který umožňuje hráčům účastnit se soutěží v rámci sportovních nebo herních aktivit. V rámci stránky je k dispozici možnost hrát zdarma, včetně head-to-head výzv, kde hráči mohou pokusit se porovnat své výsledky s jinými. Soutěží je spojena možnost získat ceny, např. £500, a zároveň se využívají technologie pro personalizaci obsahu a reklamních kampaní. Zdroj uvádí, že se jedná o soutěžní platformu s přístupem k výsledkům, leaderboardům a výzvám pro účastníky. [1]",
+      "detail": "Hráči se mohou přihlásit a zároveň se pokoušejí 'převést' body nebo výsledky z jednoho hráče (např. Jamie) na své vlastní. Cíl je získat více bodů než Jamie, což dává šanci na výhru ceny ve výšce £500. Soutěž probíhá v rámci konkrétního týmu nebo výzvy, která má konkrétní termín (např. 2. prosince v 19:30). [1]",
+      "url": "https://super6.skysports.com/",
+      "date": null,
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "Super 6 je online soutěžní produkt, který umožňuje hráčům účastnit se soutěží v rámci sportovních nebo herních aktivit. V rámci stránky je k dispozici možnost hrát zdarma, včetně head-to-head výzv, kde hráči mohou pokusit se porovnat své výsledky s jinými. Soutěží je spojena možnost získat ceny, např. £500, a zároveň se využívají technologie pro personalizaci obsahu a reklamních kampaní. Zdroj uvádí, že se jedná o soutěžní platformu s přístupem k výsledkům, leaderboardům a výzvám pro účastníky. [1]",
+        "principle": "Hráči se mohou přihlásit a zároveň se pokoušejí 'převést' body nebo výsledky z jednoho hráče (např. Jamie) na své vlastní. Cíl je získat více bodů než Jamie, což dává šanci na výhru ceny ve výšce £500. Soutěž probíhá v rámci konkrétního týmu nebo výzvy, která má konkrétní termín (např. 2. prosince v 19:30). [1]",
+        "features": [
+          "Herní výzva head-to-head",
+          "Bezplatná účast",
+          "Získání ceny £500",
+          "Leaderboard",
+          "Přihlášení a registrace",
+          "Personalizace obsahu a reklamních kampaní",
+          "Základní výsledky a výhry"
+        ],
+        "rewards": "Cena ve výšce £500, získána při úspěšném zvládnutí head-to-head výzvy proti Jamie. Zdroj tento údaj neuvádí. [1]",
+        "availability": "Trh: online, platforma: web, termín: 2. prosince 2024, 19:30 [1]",
+        "unknowns": "Zdroj tento údaj neuvádí: celkový počet soutěží, počet účastníků, pravidla pro další soutěže, způsob výpočtu bodů, jak se vztahují k dalším soutěžím nebo k předchozím výsledkům, jak se vztahují k jiným hráčům nebo k klubům.",
+        "language": "cs",
+        "sources": [
+          "https://super6.skysports.com/"
+        ],
+        "titleCs": "Super 6 | Domů",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-01",
+        "contest": {
+          "about": "Super 6 je online soutěžní produkt, který umožňuje hráčům účastnit se soutěží v rámci sportovních nebo herních aktivit. V rámci stránky je k dispozici možnost hrát zdarma, včetně head-to-head výzv, kde hráči mohou pokusit se porovnat své výsledky s jinými. Soutěží je spojena možnost získat ceny, např. £500, a zároveň se využívají technologie pro personalizaci obsahu a reklamních kampaní. Zdroj uvádí, že se jedná o soutěžní platformu s přístupem k výsledkům, leaderboardům a výzvám pro účastníky. [1]",
+          "entry": "Bezplatná účast, žádné podmínky nejsou uvedeny, ale výzva je omezena termínem a vyžaduje přihlášení [1]",
+          "scoring": "Vítězství je založeno na tom, že hráč získá více bodů než Jamie, což umožní získat cenu ve výšce £500. Výhru získává hráč, který dokáže vyhrát v head-to-head výzvě. [1]",
+          "prizes": "Cena ve výšce £500, získána při úspěšném zvládnutí head-to-head výzvy proti Jamie. Zdroj tento údaj neuvádí. [1]",
+          "schedule": "Trh: online, platforma: web, termín: 2. prosince 2024, 19:30 [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "Head-to-head výzva, 2 hráče, 1 kol, délka soutěže nezřetězená, závisí na konkrétním týmu nebo účastníkovi [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Hráči se mohou přihlásit a zároveň se pokoušejí 'převést' body nebo výsledky z jednoho hráče (např. Jamie) na své vlastní. Cíl je získat více bodů než Jamie, což dává šanci na výhru ceny ve výšce £500. Soutěž probíhá v rámci konkrétního týmu nebo výzvy, která má konkrétní termín (např. 2. prosince v 19:30). [1]"
+            },
+            {
+              "label": "Herní prvky",
+              "body": "Body, které se předávají mezi hráči, výsledky, leaderboard, výzvy, možnost hrát zdarma [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Bezplatná účast, žádné podmínky nejsou uvedeny, ale výzva je omezena termínem a vyžaduje přihlášení [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Vítězství je založeno na tom, že hráč získá více bodů než Jamie, což umožní získat cenu ve výšce £500. Výhru získává hráč, který dokáže vyhrát v head-to-head výzvě. [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Cena ve výšce £500, získána při úspěšném zvládnutí head-to-head výzvy proti Jamie. Zdroj tento údaj neuvádí. [1]"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Trh: online, platforma: web, termín: 2. prosince 2024, 19:30 [1]"
+            }
+          ],
+          "sections": {
+            "format": "Head-to-head výzva, 2 hráče, 1 kol, délka soutěže nezřetězená, závisí na konkrétním týmu nebo účastníkovi [1]",
+            "flow": "Hráči se mohou přihlásit a zároveň se pokoušejí 'převést' body nebo výsledky z jednoho hráče (např. Jamie) na své vlastní. Cíl je získat více bodů než Jamie, což dává šanci na výhru ceny ve výšce £500. Soutěž probíhá v rámci konkrétního týmu nebo výzvy, která má konkrétní termín (např. 2. prosince v 19:30). [1]",
+            "elements": "Body, které se předávají mezi hráči, výsledky, leaderboard, výzvy, možnost hrát zdarma [1]",
+            "entry": "Bezplatná účast, žádné podmínky nejsou uvedeny, ale výzva je omezena termínem a vyžaduje přihlášení [1]",
+            "victory": "Vítězství je založeno na tom, že hráč získá více bodů než Jamie, což umožní získat cenu ve výšce £500. Výhru získává hráč, který dokáže vyhrát v head-to-head výzvě. [1]",
+            "prizes": "Cena ve výšce £500, získána při úspěšném zvládnutí head-to-head výzvy proti Jamie. Zdroj tento údaj neuvádí. [1]"
+          },
+          "source": "https://super6.skysports.com/"
+        }
+      },
+      "sourceTitle": "Super 6 | Home",
+      "sourcePublished": null,
+      "sourceExcerpt": "",
+      "sourceHeadings": [],
+      "media": []
+    },
+    {
+      "id": "b91a3bba87d19ed1b47f",
+      "company": "sky",
+      "category": "soutez",
+      "title": "Leaderboard",
+      "summary": "Leaderboard je funkce sportovního webu, která zobrazuje výsledky závodů nebo soutěží mezi hráči. Zobrazuje pozice hráčů podle získaných bodů, výsledků a výkonu v jednotlivých kolech. Výsledky jsou založeny na konkrétních hrách nebo závodech, jako je například Super 6 Play nebo Head to Head Leagues. Hráči mohou sledovat své výkony a porovnávat je s ostatními. Výsledky jsou zpracovány podle počtu bodů, které získali v jednotlivých kolech, a jsou k dispozici v různých kategoriích (např. globální top 15, měsíc, sezóna). [1]",
+      "detail": "Hráči se zúčastní soutěže, kde se v jednotlivých kolech závodí proti sobě nebo v jednotlivých kategoriích. Po každém kole se počítají body podle výsledků (např. 25 bodů za vítězství, 24 za druhé místo). Body se sčítají po každém kole a výsledky se aktualizují v Leaderboardu. Výsledky se zobrazují podle celkového počtu bodů a pozice v globálním topu. Hráči mohou sledovat své výkony a porovnávat je s ostatními v rámci soutěže. [1]",
+      "url": "https://super6.skysports.com/leaderboard/round",
+      "date": null,
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "Leaderboard je funkce sportovního webu, která zobrazuje výsledky závodů nebo soutěží mezi hráči. Zobrazuje pozice hráčů podle získaných bodů, výsledků a výkonu v jednotlivých kolech. Výsledky jsou založeny na konkrétních hrách nebo závodech, jako je například Super 6 Play nebo Head to Head Leagues. Hráči mohou sledovat své výkony a porovnávat je s ostatními. Výsledky jsou zpracovány podle počtu bodů, které získali v jednotlivých kolech, a jsou k dispozici v různých kategoriích (např. globální top 15, měsíc, sezóna). [1]",
+        "principle": "Hráči se zúčastní soutěže, kde se v jednotlivých kolech závodí proti sobě nebo v jednotlivých kategoriích. Po každém kole se počítají body podle výsledků (např. 25 bodů za vítězství, 24 za druhé místo). Body se sčítají po každém kole a výsledky se aktualizují v Leaderboardu. Výsledky se zobrazují podle celkového počtu bodů a pozice v globálním topu. Hráči mohou sledovat své výkony a porovnávat je s ostatními v rámci soutěže. [1]",
+        "features": [
+          "Zobrazování výsledků v Leaderboardu",
+          "Sledování výkonu hráče",
+          "Porovnávání s ostatními hráči",
+          "Získávání bodů za vítězství a druhé místo",
+          "Zobrazování výsledků po každém kole",
+          "Zobrazování globálního topu (top 15)"
+        ],
+        "rewards": "Zdroj tento údaj neuvádí",
+        "availability": "Trh: sportovní web (např. Sky Bet, ITV7, Sporting Life). Dostupnost: online, v reálném čase, v rámci soutěží (např. Super 6 Play, Head to Head Leagues). [1]",
+        "unknowns": "Zdroj tento údaj neuvádí",
+        "language": "cs",
+        "sources": [
+          "https://super6.skysports.com/leaderboard/round"
+        ],
+        "titleCs": "Leaderboard",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-01",
+        "contest": {
+          "about": "Leaderboard je funkce sportovního webu, která zobrazuje výsledky závodů nebo soutěží mezi hráči. Zobrazuje pozice hráčů podle získaných bodů, výsledků a výkonu v jednotlivých kolech. Výsledky jsou založeny na konkrétních hrách nebo závodech, jako je například Super 6 Play nebo Head to Head Leagues. Hráči mohou sledovat své výkony a porovnávat je s ostatními. Výsledky jsou zpracovány podle počtu bodů, které získali v jednotlivých kolech, a jsou k dispozici v různých kategoriích (např. globální top 15, měsíc, sezóna). [1]",
+          "entry": "Bezplatná účast. Přihlášení je možné prostřednictvím loginu nebo registrace. Nevyžaduje se platba, žádné podmínky nejsou uvedeny. [1]",
+          "scoring": "Vítězství se určuje podle celkového počtu bodů po všech kolech. Hráči se řadí podle celkového výkonu v Leaderboardu. Výsledky se aktualizují po každém kole a celkové výsledky se zobrazují v globálním topu (top 15). [1]",
+          "prizes": "Zdroj tento údaj neuvádí",
+          "schedule": "Trh: sportovní web (např. Sky Bet, ITV7, Sporting Life). Dostupnost: online, v reálném čase, v rámci soutěží (např. Super 6 Play, Head to Head Leagues). [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "Herní formát: 1–15 hráčů, 19 kolek, 1 měsíc, 1 sezóna. Každý závod má 5 kolek, každý kolek má 4 výsledky (např. 2–4 body za každý závod). [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Hráči se zúčastní soutěže, kde se v jednotlivých kolech závodí proti sobě nebo v jednotlivých kategoriích. Po každém kole se počítají body podle výsledků (např. 25 bodů za vítězství, 24 za druhé místo). Body se sčítají po každém kole a výsledky se aktualizují v Leaderboardu. Výsledky se zobrazují podle celkového počtu bodů a pozice v globálním topu. Hráči mohou sledovat své výkony a porovnávat je s ostatními v rámci soutěže. [1]"
+            },
+            {
+              "label": "Herní prvky",
+              "body": "Body jsou získávány podle výsledků v jednotlivých kolech (např. 25 bodů za vítězství, 24 za druhé místo). Každý závod má 4 výsledky, každý závod má 2–4 body. Výsledky se sčítají po každém kole a výsledky se zobrazují v tabulce s pozicemi (např. 1. – 15. místo). [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Bezplatná účast. Přihlášení je možné prostřednictvím loginu nebo registrace. Nevyžaduje se platba, žádné podmínky nejsou uvedeny. [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Vítězství se určuje podle celkového počtu bodů po všech kolech. Hráči se řadí podle celkového výkonu v Leaderboardu. Výsledky se aktualizují po každém kole a celkové výsledky se zobrazují v globálním topu (top 15). [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Trh: sportovní web (např. Sky Bet, ITV7, Sporting Life). Dostupnost: online, v reálném čase, v rámci soutěží (např. Super 6 Play, Head to Head Leagues). [1]"
+            }
+          ],
+          "sections": {
+            "format": "Herní formát: 1–15 hráčů, 19 kolek, 1 měsíc, 1 sezóna. Každý závod má 5 kolek, každý kolek má 4 výsledky (např. 2–4 body za každý závod). [1]",
+            "flow": "Hráči se zúčastní soutěže, kde se v jednotlivých kolech závodí proti sobě nebo v jednotlivých kategoriích. Po každém kole se počítají body podle výsledků (např. 25 bodů za vítězství, 24 za druhé místo). Body se sčítají po každém kole a výsledky se aktualizují v Leaderboardu. Výsledky se zobrazují podle celkového počtu bodů a pozice v globálním topu. Hráči mohou sledovat své výkony a porovnávat je s ostatními v rámci soutěže. [1]",
+            "elements": "Body jsou získávány podle výsledků v jednotlivých kolech (např. 25 bodů za vítězství, 24 za druhé místo). Každý závod má 4 výsledky, každý závod má 2–4 body. Výsledky se sčítají po každém kole a výsledky se zobrazují v tabulce s pozicemi (např. 1. – 15. místo). [1]",
+            "entry": "Bezplatná účast. Přihlášení je možné prostřednictvím loginu nebo registrace. Nevyžaduje se platba, žádné podmínky nejsou uvedeny. [1]",
+            "victory": "Vítězství se určuje podle celkového počtu bodů po všech kolech. Hráči se řadí podle celkového výkonu v Leaderboardu. Výsledky se aktualizují po každém kole a celkové výsledky se zobrazují v globálním topu (top 15). [1]",
+            "prizes": "Zdroj tento údaj neuvádí"
+          },
+          "source": "https://super6.skysports.com/leaderboard/round"
+        }
+      },
+      "sourceTitle": "Leaderboard",
+      "sourcePublished": null,
+      "sourceExcerpt": "",
+      "sourceHeadings": [],
+      "media": []
     }
   ],
   "updated": "2026-12-01",
@@ -2365,30 +2552,23 @@
       "ids": [
         "74493bb97b7ccb1ec5dd",
         "3606e11c6b69f250edae",
-        "66e329620cbcdad6d728"
+        "66e329620cbcdad6d728",
+        "eba8c6d6ad58228044b5",
+        "b91a3bba87d19ed1b47f"
       ],
       "candidateIds": [
-        "b0cf1cfb1e403a64fecd",
-        "3b0e91da32c6ca86b0a6",
-        "74493bb97b7ccb1ec5dd",
-        "1bec68580cd37ff267fd",
-        "f02dfb459e16e92d5190",
-        "3606e11c6b69f250edae",
-        "25df09c05675cd55c647",
-        "66e329620cbcdad6d728"
+        "28e497ff824f35701afe",
+        "eba8c6d6ad58228044b5",
+        "b91a3bba87d19ed1b47f"
       ],
-      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala. Ruční rešerše 1. 12. doplnila tři relevantní položky a vyřadila pět nerelevantních, duplicitních nebo neprokázaných změn. Původní technické výpadky jsou zachovány jako historický záznam.",
+      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
       "errors": [
-        "superbet: https://superbet.pl/wiki/wyzwania – ValueError",
-        "superbet: https://superbet.ro/wiki/provocarea-101-betbuilder-23112026 – ValueError",
-        "sisal: https://www.sisal.it/bonus/special-game-time-escape – ValueError",
-        "sportsbet: https://helpcentre.sportsbet.com.au/hc/en-us/sections/21274656384525-Feed – HTTP 403: přístup odmítnut",
-        "sportsbet: https://helpcentre.sportsbet.com.au/hc/en-us/p/Promotions-History – HTTP 403: přístup odmítnut",
-        "draftkings: https://www.draftkings.com/leagues/ – ValueError",
-        "draftkings: https://sportsbook.draftkings.com/pools – ValueError",
-        "sts: https://promocja.sts.pl/ – ValueError",
-        "sbk: https://help.getsbk.com/hc/en-gb/categories/360000599798-Bonus-Promotions – HTTP 403: přístup odmítnut",
-        "sky: https://super6.skysports.com/ – ValueError"
+        "superbet: https://superbet.pl/wiki/wyzwania – Stránka neposkytla čitelný veřejný obsah ani po vykreslení",
+        "superbet: https://superbet.ro/wiki/provocarea-101-betbuilder-23112026 – Stránka neposkytla čitelný veřejný obsah ani po vykreslení",
+        "sisal: https://www.sisal.it/bonus/special-game-time-escape – Error",
+        "draftkings: https://www.draftkings.com/leagues/ – Vykreslení stránky nebylo dostupné",
+        "draftkings: https://sportsbook.draftkings.com/pools – Vykreslení stránky nebylo dostupné",
+        "sts: https://promocja.sts.pl/ – Stránka neposkytla čitelný veřejný obsah ani po vykreslení"
       ],
       "coverage": {
         "superbet": {
@@ -2398,28 +2578,28 @@
           "candidates": 40
         },
         "betano": {
-          "checked": 4,
-          "available": 4,
+          "checked": 6,
+          "available": 6,
           "failed": 0,
-          "candidates": 72
+          "candidates": 104
         },
         "sisal": {
           "checked": 5,
           "available": 4,
           "failed": 1,
-          "candidates": 3
+          "candidates": 2
         },
         "sportsbet": {
-          "checked": 4,
+          "checked": 2,
           "available": 2,
-          "failed": 2,
+          "failed": 0,
           "candidates": 28
         },
         "draftkings": {
           "checked": 4,
           "available": 2,
           "failed": 2,
-          "candidates": 3
+          "candidates": 1
         },
         "sts": {
           "checked": 3,
@@ -2428,30 +2608,29 @@
           "candidates": 10
         },
         "sbk": {
-          "checked": 2,
+          "checked": 1,
           "available": 1,
-          "failed": 1,
+          "failed": 0,
           "candidates": 23
         },
         "sky": {
           "checked": 2,
-          "available": 1,
-          "failed": 1,
-          "candidates": 1
+          "available": 2,
+          "failed": 0,
+          "candidates": 3
         }
       },
-      "pendingCount": 0,
+      "pendingCount": 1,
       "evidence": {
-        "attempted": 28,
-        "enriched": 17,
-        "screenshots": 3,
-        "media": 35,
-        "unavailable": 11,
-        "published": 0,
-        "pending": 8
-      },
-      "reviewedCount": 8,
-      "rejectedCount": 5
+        "attempted": 20,
+        "enriched": 2,
+        "screenshots": 0,
+        "media": 0,
+        "unavailable": 1,
+        "published": 2,
+        "rejected": 0,
+        "pending": 1
+      }
     },
     {
       "start": "2026-11-23",
@@ -2504,15 +2683,35 @@
     }
   ],
   "evidenceStats": {
-    "attempted": 28,
-    "enriched": 17,
-    "screenshots": 3,
-    "media": 35,
-    "unavailable": 11,
-    "published": 0,
-    "pending": 8
+    "attempted": 20,
+    "enriched": 2,
+    "screenshots": 0,
+    "media": 0,
+    "unavailable": 1,
+    "published": 2,
+    "rejected": 0,
+    "pending": 1
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "28e497ff824f35701afe",
+      "company": "betano",
+      "category": "soutez",
+      "title": "What is Betano Arena and how does it work?",
+      "summary": "",
+      "detail": "",
+      "url": "https://support.betano.ph/hc/en-us/articles/40970021848861-What-is-Betano-Arena-and-how-does-it-work",
+      "date": "2026-11-26",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Analytický model neposkytl dostatečný popis – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    }
+  ],
   "qualityChecked": "2026-12-01",
   "rejected": [
     {
