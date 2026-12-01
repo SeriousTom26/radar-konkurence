@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'data/news.json'
 DAY=datetime.now(timezone.utc).date().isoformat()
 VERSION=8
-HOSTS=('superbet.ro','sisal.com','betano.co','superbet.pl','superbet.gr','superbet.com','betano.com','betano.cz','betano.pe','kaizengaming.com','sisal.it','sisalfunclub.it','sportsbet.com.au','draftkings.com','sts.pl','getsbk.com','skysports.com','skybet.com')
+HOSTS=('aboutdraftkings.com','flutter.com','superbet.ro','sisal.com','betano.co','superbet.pl','superbet.gr','superbet.com','betano.com','betano.cz','betano.pe','kaizengaming.com','sisal.it','sisalfunclub.it','sportsbet.com.au','draftkings.com','sts.pl','getsbk.com','skysports.com','skybet.com')
 HELP_HOSTS=('support.superbet.pl','support.superbet.gr','support-ro.betano.com','support.betano.cz','support.betano.pe','helpcentre.sportsbet.com.au','help.getsbk.com','pomoc.sts.pl','kaizengaming.com','dknetwork.draftkings.com')
 BLOCK=re.compile(r'access denied|verify (that )?you are human|captcha|not available in your (country|region)|enable javascript to continue|just a moment|request blocked',re.I)
 SECTIONS={'mechanism':r'how (it|does|to)|rules|features|mechanic|scoring|points|ranking|regulamin|zasad|punkt|jak działa|come funziona|regole|puntegg|funciona|pravidl|funguje|bodov',
@@ -161,6 +161,24 @@ def load_http(url):
    return extract(r.text,url),url
  except Exception:pass
  return None,None
+def zendesk_document(url):
+ # Official public Help Center API. No account login, proxies or access-control workarounds.
+ p=urlparse(url)
+ match=re.match(r'/hc/([^/]+)/articles/(\d+)(?:-|/|$)',p.path)
+ if not match or p.hostname not in HELP_HOSTS or not approved(url):return None
+ locale,article_id=match.groups()
+ api=f'https://{p.hostname}/api/v2/help_center/{locale}/articles/{article_id}.json'
+ try:
+  r=requests.get(api,headers={'User-Agent':'PublicSourceResearchMonitor/2.0','Accept':'application/json'},timeout=18,allow_redirects=False)
+  if not r.ok or r.is_redirect:return None
+  a=r.json().get('article',{})
+  body=a.get('body','')
+  if not isinstance(body,str) or not body:return None
+  from html import escape
+  html='<html><head><title>'+escape(str(a.get('title','')))+'</title><meta property="article:published_time" content="'+escape(str(a.get('created_at','')),quote=True)+'"></head><body><article class="article-body">'+body+'</article></body></html>'
+  return extract(html,url)
+ except Exception:return None
+
 def browser_document(browser,url,item):
  if not approved(url):return None
  page=browser.new_page(viewport={'width':1280,'height':900},device_scale_factor=1)
@@ -202,13 +220,15 @@ def main():
  with sync_playwright() as p:
   browser=p.chromium.launch(headless=True)
   for n in targets:
-   doc,final=load_http(n['url'])
+   doc=zendesk_document(n['url']);final=n['url'] if doc else None
+   if not doc:doc,final=load_http(n['url'])
    rendered=browser_document(browser,final or n['url'],n)
    # Follow known official source references, prioritizing actual product documentation.
    extra=[]
    for ref in list(dict.fromkeys(n.get('product',{}).get('sources',[])))[:3]:
     if ref==n['url'] or not approved(ref):continue
-    other,_=load_http(ref)
+    other=zendesk_document(ref)
+    if not other:other,_=load_http(ref)
     if other:extra.append(other)
    if doc and extra:
     doc['text']=(doc['text']+'\n\n'+'\n\n'.join(x['text'] for x in extra))[:26000]
@@ -221,7 +241,7 @@ def main():
    if not doc:doc=cached.get(n['id'])
    if not doc and extra:doc=extra[0]
    if not doc:
-    n['evidenceStatus']='Zdroj nedostupný nebo bez použitelného obsahu';n['evidenceChecked']=DAY;stats['unavailable']+=1;continue
+    n['evidenceStatus']='Zdroj při této kontrole nedostupný; dřívější analýza zachována' if quality(n,n.get('product',{})) else 'Zdroj nedostupný nebo bez použitelného obsahu';n['evidenceChecked']=DAY;stats['unavailable']+=1;continue
    structured,method=summary(n,doc)
    if not quality(n,structured):
     n['evidenceStatus']=method;n['evidenceChecked']=DAY;stats['unavailable']+=1;continue
