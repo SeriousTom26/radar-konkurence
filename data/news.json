@@ -81,8 +81,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Sociální síť uvnitř sázkové aplikace. Uživatel má vlastní komunitní profil, sleduje další členy a pracuje s obsahem navázaným na sportovní události.",
         "principle": "Feed spojuje vlastní publikované tikety, obsah sledovaných profilů a veřejné příspěvky. U jednotlivých zápasů existuje samostatná diskuse. Mobilní aplikace nabízí i soukromé zprávy a vyhledávání uživatelů.",
@@ -140,6 +140,12 @@
       },
       "media": [
         {
+          "url": "https://support.superbet.pl/hc/article_attachments/38815159394066",
+          "label": "prawdziwi gracze sa na supersocial",
+          "kind": "image",
+          "source": "https://support.superbet.pl/hc/pl-pl/articles/360016807839-Funkcje-Supersocial-jak-korzysta%C4%87-z-platformy-spo%C5%82eczno%C5%9Bciowej-w-Superbet"
+        },
+        {
           "kind": "video",
           "label": "Propagační spot Superbet: SuperSocial (polsky)",
           "url": "https://www.youtube.com/watch?v=4WN3_EDh5yw",
@@ -151,7 +157,12 @@
           "url": "https://www.youtube.com/watch?v=ocIXalNT8kc",
           "source": "https://www.youtube.com/watch?v=ocIXalNT8kc"
         }
-      ]
+      ],
+      "evidenceVersion": 8,
+      "sourceTitle": "What is Supersocial?",
+      "sourcePublished": "2026-02-09",
+      "sourceExcerpt": "SuperSocial is Superbet’s innovative social betting platform where users can connect, share insights, and engage with other betting",
+      "sourceHeadings": []
     },
     {
       "id": "initial-2",
@@ -170,8 +181,8 @@
       "screenshot": "screenshots/39420ffeb21e73f9aadf06.png",
       "screenshotDate": "2026-11-26",
       "screenshotSource": "https://support.superbet.pl/hc/pl-pl/articles/40691307307794-Wyzwanie-w-Supersocial",
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
+      "evidenceVersion": 8,
+      "evidenceChecked": "2026-12-01",
       "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "description": {
         "what": "Krátkodobá tematická soutěž uvnitř SuperSocial, oddělená od běžného komunitního feedu.",
@@ -271,8 +282,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Sociální vrstva Betana, která sdružuje sázkový i herní obsah v jednom uživatelském prostoru.",
         "principle": "Komunitní příspěvky mohou reprezentovat sázkovou nebo herní aktivitu. Uživatelé procházejí obsah ostatních, reagují a komentují. Rozhraní propojuje příspěvek s odpovídajícím produktem, místo aby komunitu oddělovalo od hlavní aplikace.",
@@ -326,7 +337,24 @@
         "changes": "Změna vůči dřívějšímu stavu nebyla ověřena.",
         "type": "Existující funkce"
       },
-      "media": []
+      "media": [
+        {
+          "url": "https://support.betano.cz/hc/article_attachments/30368252943645",
+          "label": "111111.png",
+          "kind": "image",
+          "source": "https://support.betano.cz/hc/cs/articles/30090287266205-Za%C4%8D%C3%ADn%C3%A1me-s-Betano-Social"
+        }
+      ],
+      "evidenceVersion": 8,
+      "sourceTitle": "Začínáme s Betano Social",
+      "sourcePublished": "2025-09-04",
+      "sourceExcerpt": "Betano Social je zábavná a interaktivní funkce, která propojuje komunitu s vaším zážitkem ze sázení! Můžete sdílet své",
+      "sourceHeadings": [
+        "Co je Betano Social a proč byste ho měli používat?",
+        "Jak se dostanu do Betano Social?",
+        "Jaké jsou požadavky pro přístup do Betano Social?",
+        "Co mohu dělat v Betano Social?"
+      ]
     },
     {
       "id": "initial-4",
@@ -342,11 +370,11 @@
       "kind": "Nová funkce",
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
-      "screenshot": "screenshots/a66a0d8864a9897f231f1e.png",
-      "screenshotDate": "2026-11-30",
+      "screenshot": "screenshots/b6cf368e961b25d9fec2ac.png",
+      "screenshotDate": "2026-12-01",
       "screenshotSource": "https://kaizengaming.com/news/kaizen-gaming-launches-betano-trivia-the-worlds-first-fully-genai-powered-live-trivia-experience/",
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
+      "evidenceVersion": 8,
+      "evidenceChecked": "2026-12-01",
       "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "description": {
         "what": "Bezplatná interaktivní živá vědomostní hra vyvinutá v Kaizen Labs. Nejde o klasickou tipovačku výsledků, ale o kvízový pořad.",
@@ -360,13 +388,19 @@
       "sourceExcerpt": "Home » News » news » Kaizen Gaming launches Betano Trivia, the World’s first fully GenAI-Powered Live Trivia",
       "sourceHeadings": [
         "Related Articles",
+        "Kaizen Gaming Announces Appointment of New CEO",
         "Kaizen Gaming secures PAGCOR license to bring Betano to the Philippines",
-        "Prohibition is Not Protection: Betano’s Statement on Provisional Measure 1,394/2026",
-        "Aiming for the Top: George Daskalakis Shares Kaizen Gaming’s Journey and Vision at Athens Tech Festival"
+        "Prohibition is Not Protection: Betano’s Statement on Provisional Measure 1,394/2026"
       ],
       "media": [
         {
           "url": "https://kaizengaming.com/wp-content/uploads/2026/06/Betano-Trivia.png",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://kaizengaming.com/news/kaizen-gaming-launches-betano-trivia-the-worlds-first-fully-genai-powered-live-trivia-experience/"
+        },
+        {
+          "url": "https://kaizengaming.com/wp-content/uploads/2026/12/Kaizen-Gaming_Aris-Dimarakis-is-appointed-as-new-CEO-of-Kaizen-Gaming_G.Daskalakis-Chairman-of-the-Board.jpg",
           "label": "Obrázek publikovaný ve zdroji",
           "kind": "image",
           "source": "https://kaizengaming.com/news/kaizen-gaming-launches-betano-trivia-the-worlds-first-fully-genai-powered-live-trivia-experience/"
@@ -474,8 +508,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Master je bezplatná predikční hra, v níž zákazníci soutěží o ceny prostřednictvím odpovědí na otázky týkající se skutečných sportovních událostí. Nejde o klasické sázení: jednotlivé predikce se zadávají do turnajové karty a nevyžadují samostatnou sázku.",
         "principle": "Otevřený turnaj má sadu otázek týkajících se reálných sportovních událostí. Predikce jsou uzavřeny před začátkem události a následně vyhodnocovány. Každý turnaj má vlastní výsledek a pravidla.",
@@ -545,7 +579,15 @@
         "changes": "Změna vůči dřívějšímu stavu nebyla ověřena.",
         "type": "Existující funkce"
       },
-      "media": []
+      "media": [],
+      "evidenceVersion": 8,
+      "sourceTitle": "Co je to Master a jak funguje?",
+      "sourcePublished": "2026-09-10",
+      "sourceExcerpt": "Master je bezplatná tipovací hra nabízená společností Betano. Místo vsazení sázky odesíláte své tipy na otázky založené na",
+      "sourceHeadings": [
+        "Jak to funguje:",
+        "Co je dobré vědět:"
+      ]
     },
     {
       "id": "initial-6",
@@ -562,8 +604,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Sociální produkt Sisalu postavený na tipérských profilech a sportovním obsahu.",
         "principle": "Tipsteři publikují vlastní tipy a mohou sledovat další autory. Platforma zahrnuje pořadí a reputační prvky. Sisal ji doplňuje redakčními materiály a expertním obsahem, takže nejde pouze o seznam tiketů.",
@@ -619,7 +661,12 @@
         "changes": "Změna vůči dřívějšímu stavu nebyla ověřena.",
         "type": "Existující funkce"
       },
-      "media": []
+      "media": [],
+      "evidenceVersion": 8,
+      "sourceTitle": "Sanremo 2023 sisal tipster porta t quality",
+      "sourcePublished": null,
+      "sourceExcerpt": "Talento, competenza e passione. Sono questi i tre elementi che caratterizzano SisalTipster dal giorno del suo lancio. Il",
+      "sourceHeadings": []
     },
     {
       "id": "initial-7",
@@ -636,8 +683,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Komunitní feed integrovaný do mobilní aplikace Sportsbet, zaměřený na sportovní a dostihové příspěvky.",
         "principle": "Rozhraní je rozděleno podle obsahu a sledovaných profilů. Členové mají vlastní přezdívku a avatar. Příspěvky zobrazují údaje o sdílené sázce a počet převzetí; komunitní obsah je napojený na tiketové rozhraní.",
@@ -692,7 +739,57 @@
         "changes": "Změna vůči dřívějšímu stavu nebyla ověřena.",
         "type": "Existující funkce"
       },
-      "media": []
+      "media": [
+        {
+          "url": "https://helpcentre.sportsbet.com.au/hc/article_attachments/21275284576013",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://helpcentre.sportsbet.com.au/hc/en-us/articles/21274673366029-Feed-FAQs"
+        },
+        {
+          "url": "https://helpcentre.sportsbet.com.au/hc/article_attachments/21275284578061",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://helpcentre.sportsbet.com.au/hc/en-us/articles/21274673366029-Feed-FAQs"
+        },
+        {
+          "url": "https://helpcentre.sportsbet.com.au/hc/article_attachments/21275284579981",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://helpcentre.sportsbet.com.au/hc/en-us/articles/21274673366029-Feed-FAQs"
+        },
+        {
+          "url": "https://helpcentre.sportsbet.com.au/hc/article_attachments/21275284582541",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://helpcentre.sportsbet.com.au/hc/en-us/articles/21274673366029-Feed-FAQs"
+        },
+        {
+          "url": "https://helpcentre.sportsbet.com.au/hc/article_attachments/21275324770829",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://helpcentre.sportsbet.com.au/hc/en-us/articles/21274673366029-Feed-FAQs"
+        },
+        {
+          "url": "https://helpcentre.sportsbet.com.au/hc/article_attachments/21275284584845",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://helpcentre.sportsbet.com.au/hc/en-us/articles/21274673366029-Feed-FAQs"
+        }
+      ],
+      "evidenceVersion": 8,
+      "sourceTitle": "Feed FAQs",
+      "sourcePublished": "2023-11-13",
+      "sourceExcerpt": "Feed is a quick and easy one stop shop to share, copy and discover your next bet from",
+      "sourceHeadings": [
+        "What is Feed & how does it work?",
+        "How do I create a profile?",
+        "How do I view and share bets with others?",
+        "How do I follow other profiles?",
+        "How do I copy other people’s bets from Feed?",
+        "How do I deactivate my profile?",
+        "Sportsbet Feed Community Rules - Here"
+      ]
     },
     {
       "id": "initial-8",
@@ -709,8 +806,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Skupinový sázkový režim, ve kterém existuje společný účetní kontext pro skupinu přátel.",
         "principle": "Produkt převádí neformální skupinové sázení do aplikace. Každá skupina má správce, pravidla příspěvků a společný stav prostředků. Systém řeší evidenci podílů členů a vypořádání při odchodu.",
@@ -773,7 +870,12 @@
           "url": "https://www.dreamscreenaustralia.com/ourwork/sportsbet",
           "source": "https://www.dreamscreenaustralia.com/ourwork/sportsbet"
         }
-      ]
+      ],
+      "evidenceVersion": 8,
+      "sourceTitle": "What Is Bet With Mates",
+      "sourcePublished": "2023-08-11",
+      "sourceExcerpt": "Bet With Mates is a Sportsbet additional feature that allows Sportsbet customers to create a group, pool their",
+      "sourceHeadings": []
     },
     {
       "id": "initial-9",
@@ -790,8 +892,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zdroj při této kontrole nedostupný; dřívější analýza zachována",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Formát predikčních soutěží založených na kartě sportovních událostí.",
         "principle": "Každý pool má samostatnou kartu s otázkami, uzávěrku a podmínky vyhodnocení. Soutěžní výsledek se odvíjí od správnosti odpovědí podle pravidel konkrétního poolu. Produkty se liší od klasického tiketu tím, že účastník pracuje se soutěžní kartou.",
@@ -877,11 +979,11 @@
       "kind": "Existující funkce",
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
-      "screenshot": "screenshots/bdd7b916cb0126e691670e.png",
-      "screenshotDate": "2026-11-30",
+      "screenshot": "screenshots/de07e621a5f5f7edf13e56.png",
+      "screenshotDate": "2026-12-01",
       "screenshotSource": "https://pomoc.sts.pl/wizjoner/",
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
+      "evidenceVersion": 8,
+      "evidenceChecked": "2026-12-01",
       "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "description": {
         "what": "Bezplatná predikční hra pro ověřené zákazníky STS.",
@@ -1019,8 +1121,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
+      "evidenceVersion": 8,
+      "evidenceChecked": "2026-12-01",
       "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "description": {
         "what": "Portfolio věrnostních produktů STS, z nichž STS Club je samostatný bodový program.",
@@ -1117,8 +1219,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Sociální časová osa SBK dostupná přímo z hlavní stránky mobilní aplikace.",
         "principle": "Feed rozlišuje otevřené a vyhodnocené příspěvky. Obsah lze řadit podle popularity, stáří a sledovaných účtů, dále podle typu tiketu. Profil zobrazuje počty sázek, sledujících a nedávnou výkonnost. Uživatel ovládá veřejnost profilu i automatické sdílení.",
@@ -1181,12 +1283,31 @@
           "verifiedSource": true
         },
         {
+          "url": "https://help.getsbk.com/hc/article_attachments/29396556660509",
+          "label": "Screenshot 2025-08-06 at 10.30.07.png",
+          "kind": "product_screen",
+          "source": "https://help.getsbk.com/hc/en-gb/articles/29396235917725-Introducing-the-SBK-Bet-Feed"
+        },
+        {
           "kind": "product_screen",
           "label": "Nastavení soukromí: veřejný profil a automatické sdílení",
           "url": "https://help.getsbk.com/hc/article_attachments/29396235913757",
           "source": "https://help.getsbk.com/hc/en-gb/articles/29396235917725-Introducing-the-SBK-Bet-Feed",
           "verifiedSource": true
         }
+      ],
+      "evidenceVersion": 8,
+      "sourceTitle": "Introducing the SBK Bet Feed",
+      "sourcePublished": "2025-08-06",
+      "sourceExcerpt": "The Bet Feed brings betting and community together like never before. Discover what other users are betting on,",
+      "sourceHeadings": [
+        "🔍 What is the Bet Feed?",
+        "🏠 Accessing the SBK Bet Feed",
+        "🧭 Explore Bets",
+        "👤 Your Profile & Privacy Settings",
+        "👥 Viewing Other Users",
+        "✍️ Manually Posting Tips",
+        "🏆 Leaderboards"
       ]
     },
     {
@@ -1204,8 +1325,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
-      "evidenceChecked": "2026-11-30",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
+      "evidenceChecked": "2026-12-01",
       "product": {
         "definition": "Odměnový program navázaný na sdílený obsah v SBK Bet Feed.",
         "principle": "Systém eviduje kvalifikovaná převzetí původního příspěvku ostatními zákazníky a přiřazuje autorovi odměnu. Pravidla omezují duplicity a vyžadují vyhodnocení převzaté sázky. Jde tedy o samostatnou promo vrstvu nad komunitním produktem.",
@@ -1258,7 +1379,12 @@
         "changes": "Změna vůči dřívějšímu stavu nebyla ověřena.",
         "type": "Existující funkce"
       },
-      "media": []
+      "media": [],
+      "evidenceVersion": 8,
+      "sourceTitle": "The Assist T&Cs",
+      "sourcePublished": "2025-12-15",
+      "sourceExcerpt": "",
+      "sourceHeadings": []
     },
     {
       "id": "initial-14",
@@ -1275,8 +1401,8 @@
       "source": "Oficiální veřejný zdroj",
       "confidence": "Ručně ověřený zdroj",
       "screenshot": null,
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
+      "evidenceVersion": 8,
+      "evidenceChecked": "2026-12-01",
       "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "description": {
         "what": "Pravidelná bezplatná fotbalová tipovačka šesti zápasů, oddělená od klasického sázení.",
@@ -1295,6 +1421,18 @@
         {
           "url": "https://e0.365dm.com/24/09/768x432/skysports-super-6-winner_6674743.jpg?20240904095121&outputformat=webp",
           "label": "Tom from Southampton became a millionaire for free with Super 6 after correctly predicting all six scorelines!",
+          "kind": "image",
+          "source": "https://www.skysports.com/games"
+        },
+        {
+          "url": "https://s3-eu-west-1.amazonaws.com/s6-prod-s3-content/pundits/jamie-pundit.png",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://www.skysports.com/games"
+        },
+        {
+          "url": "https://s3-eu-west-1.amazonaws.com/s6-prod-s3-content/pundits/admin-pundit.png",
+          "label": "Obrázek publikovaný ve zdroji",
           "kind": "image",
           "source": "https://www.skysports.com/games"
         },
@@ -1390,7 +1528,7 @@
         "changes": "Nová tematická edice; změna základní mechaniky nedoložena.",
         "type": "Nová edice soutěže"
       },
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "product": {
         "definition": "SBK Arena je samostatná bezplatná basketbalová minihra uvnitř mobilní aplikace SBK. Cílem je dosáhnout co nejvyššího skóre střelbou na koš. Každý úspěšný koš zvyšuje skóre účastníka, takže o výsledku rozhoduje výkon v minihře, nikoli výsledek skutečného sportovního utkání.",
         "principle": "Soutěž používá skóre účastníků a konečné pořadí. Veřejný popis uvádí výhry ve formě bonusových tokenů. Detail způsobu výpočtu skóre se nepodařilo ověřit v plném znění pravidel.",
@@ -1452,12 +1590,24 @@
           }
         }
       },
-      "media": [],
-      "evidenceChecked": "2026-11-30",
+      "media": [
+        {
+          "url": "https://help.getsbk.com/hc/article_attachments/40904046978845",
+          "label": "Screenshot_20241224_010529_SBK.jpg",
+          "kind": "product_screen",
+          "source": "https://help.getsbk.com/hc/en-gb/articles/40904046984477-SBK-Arena-Winter-2026"
+        }
+      ],
+      "evidenceChecked": "2026-12-01",
       "screenReference": {
         "label": "Oficiální nápověda obsahuje obrazovku vstupu do SBK Arena; přímý obrázek nebyl dostupný.",
         "url": "https://help.getsbk.com/hc/en-gb/articles/40904046984477-SBK-Arena-Winter-2026"
-      }
+      },
+      "evidenceVersion": 8,
+      "sourceTitle": "SBK Arena - Winter 2026",
+      "sourcePublished": "2026-11-24",
+      "sourceExcerpt": "SBK Arena is open to all SBK users (excluding Swedish users) accessing SBK on the iOS or Android",
+      "sourceHeadings": []
     },
     {
       "id": "superbet-ro-nov23-2026",
@@ -1551,8 +1701,8 @@
           "source": "https://superbet.ro/wiki/provocarea-101-betbuilder-23112026"
         }
       ],
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
+      "evidenceVersion": 8,
+      "evidenceChecked": "2026-12-01",
       "sourceTitle": "Acceptă Provocarea Bet Builder și Câștigă un Pariu Gratuit",
       "sourcePublished": null,
       "sourceExcerpt": "Plasează un bilet cu o cotă totală de cel puțin 1.30 , pre-meci sau live .",
@@ -1589,7 +1739,7 @@
         "changes": "Nová tematická edice; změna základní mechaniky nedoložena.",
         "type": "Opakovaná edice bonusové hry"
       },
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
+      "evidenceStatus": "Zdroj při této kontrole nedostupný; dřívější analýza zachována",
       "additionalSources": [
         "https://www.sisal.it/news/"
       ],
@@ -1656,7 +1806,7 @@
         }
       },
       "media": [],
-      "evidenceChecked": "2026-11-30"
+      "evidenceChecked": "2026-12-01"
     },
     {
       "id": "draftkings-21-rivals-2026",
@@ -1680,7 +1830,7 @@
         "changes": "Oznámen nový herní formát; další změny neověřeny.",
         "type": "Nový herní produkt"
       },
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
+      "evidenceStatus": "Zdroj při této kontrole nedostupný; dřívější analýza zachována",
       "product": {
         "definition": "Nový soutěžní karetní formát DraftKings Rivals, v němž proti sobě nastupují dva zákazníci.",
         "principle": "Na rozdíl od tradiční hry proti provozovateli je výsledek založen na porovnání výkonu dvou účastníků. Oborové zdroje popisují krátký vícekolový duel se stejnou sekvencí karet. Přesná implementace a dostupnost nebyly plně ověřeny.",
@@ -1746,7 +1896,7 @@
         }
       },
       "media": [],
-      "evidenceChecked": "2026-11-30"
+      "evidenceChecked": "2026-12-01"
     },
     {
       "id": "sts-maraton-plus-nov2026",
@@ -1770,7 +1920,7 @@
         "changes": "Nová tematická edice; změna základní mechaniky nedoložena.",
         "type": "Opakovaná edice soutěže"
       },
-      "evidenceStatus": "Zdroj nedostupný nebo bez použitelného obsahu",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "product": {
         "definition": "STS Maraton je dlouhodobý soutěžní formát založený na postupném plnění denních podmínek. Základní Maraton trvá čtrnáct dní; účastník si v zákaznickém rozhraní může zobrazit postup a stav jednotlivých dnů. Dokumentace popisuje jednu tolerovanou denní přestávku, při druhém nesplněném dni účast končí.",
         "principle": "Základní formát Maratonu je čtrnáctidenní soutěž s opakovanou denní kvalifikací. Pravidla jednotlivých edic popisují rozdělení odměn mezi účastníky a další rankingové podmínky. Varianta Plus představuje novou edici, nikoli prokázané zavedení nové platformy.",
@@ -1849,13 +1999,34 @@
           "verifiedSource": true
         },
         {
+          "url": "https://www.youtube.com/embed/sbw3x2yLcMo?rco=1",
+          "label": "undefined",
+          "kind": "video",
+          "source": "https://pomoc.sts.pl/sts-maraton/"
+        },
+        {
+          "url": "https://cdn.livechat-static.com/api/file/kb/file/4965271/66d7661d16-e6556a56c2722ed3a6a5.png",
+          "label": "Titulní obrázek článku (nemusí jít o screenshot aplikace)",
+          "kind": "cover",
+          "source": "https://pomoc.sts.pl/sts-maraton/"
+        },
+        {
           "kind": "video",
           "label": "Vysvětlení Maratonu Plus (polsky)",
           "url": "https://www.youtube.com/watch?v=sbw3x2yLcMo",
           "source": "https://pomoc.sts.pl/sts-maraton/"
         }
       ],
-      "evidenceChecked": "2026-11-30"
+      "evidenceChecked": "2026-12-01",
+      "evidenceVersion": 8,
+      "sourceTitle": "STS Maraton",
+      "sourcePublished": null,
+      "sourceExcerpt": "Maraton STS to gra, ktÃ³ra trwa 14 dni. BiorÄ c w niej udziaÅ, musisz codziennie zagraÄ odpowiedni kupon.",
+      "sourceHeadings": [
+        "Czym jest STS Maraton?",
+        "Na czym polega Maraton z plusem?",
+        "Jak zapisaÄ siÄ do STS Maratonu?"
+      ]
     },
     {
       "id": "7c77090141fa5237660e",
@@ -1872,9 +2043,9 @@
       "source": "Veřejný zdroj",
       "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
       "screenshot": null,
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
-      "evidenceStatus": "Ručně zpracovaný český popis podle oficiální nápovědy",
+      "evidenceVersion": 8,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Zachována ručně ověřená česká produktová analýza",
       "product": {
         "definition": "Sisal Community je sociální prostor dostupný zákazníkům Sisalu na webu a v mobilních aplikacích. Vedle sportovních a herních témat umožňuje diskutovat i o běžných zájmech. Každý člen má samostatný komunitní profil s přezdívkou, fotografií a krátkým představením. Obsah je uspořádaný do příspěvků, komentářů a konverzací. Jde o komunitní platformu, nikoli o jednorázovou soutěž s pevným výherním fondem. [1]",
         "principle": "Po vytvoření profilu může člen sledovat další uživatele a jejich příspěvky ve feedu. Vlastní příspěvky mohou obsahovat text, obrázky, odkazy a hashtagy; lze je později upravit nebo sdílet cizí příspěvek s vlastním komentářem. Vedle reakcí na příspěvky a komentářů funguje vyhledávání uživatelů i diskusí. Komunikaci doplňují soukromé zprávy, uzavřené skupinové chaty a veřejné tematické chaty. Platforma umožňuje nahlásit závadný obsah, blokovat členy a zrušit komunitní profil nezávisle na zákaznickém účtu. [1]",
@@ -1917,19 +2088,26 @@
           "source": "https://www.sisal.it/faq/community"
         }
       },
-      "sourceTitle": "Entra nella Sisal Community",
+      "sourceTitle": "Community",
       "sourcePublished": null,
-      "sourceExcerpt": "Scopri un nuovo modo di vivere il gioco: incontra amici, condividi passioni e partecipa a sfide ed eventi",
+      "sourceExcerpt": "Immagina un social network dedicato al gioco . La Community è lo spazio dove puoi incontrare altri appassionati,",
       "sourceHeadings": [
-        "Perché entrare a farne parte?",
-        "Come funziona?",
-        "Funzionalità della Sisal Community",
-        "Crea il tuo profilo",
-        "Costruisci la tua rete",
-        "Chatta con i tuoi amici",
-        "Partecipa alle missioni"
+        "Gestione del profilo e dell'account",
+        "Attività in Sisal Community",
+        "Promozione Invita Amici Community | 28/09 - 04/10",
+        "Premio invitante",
+        "Premio invitato",
+        "Premio invitante e invitato",
+        "Durata",
+        "Missione “FantaGufi” – Termini e Condizioni"
       ],
       "media": [
+        {
+          "url": "https://www.sisal.it/etc.clientlibs/sisal-fullresponsive/clientlibs/clientlib-site/resources/images/svg/actions/arrow-back-white.svg",
+          "label": "back arrow white",
+          "kind": "image",
+          "source": "https://www.sisal.it/faq/community"
+        },
         {
           "url": "https://www.sisal.it/content/dam/new-dam/italy/canali/sisal-it/community/hp-no-log/bg_desk.png",
           "label": "Obrázek publikovaný ve zdroji",
@@ -1958,9 +2136,97 @@
     }
   ],
   "updated": "2026-12-01",
-  "weekStart": "2026-11-23",
+  "weekStart": "2026-11-24",
   "status": "live",
   "reports": [
+    {
+      "start": "2026-11-24",
+      "end": "2026-12-01",
+      "ids": [],
+      "candidateIds": [
+        "b0cf1cfb1e403a64fecd",
+        "3b0e91da32c6ca86b0a6",
+        "74493bb97b7ccb1ec5dd",
+        "1bec68580cd37ff267fd",
+        "f02dfb459e16e92d5190",
+        "3606e11c6b69f250edae",
+        "25df09c05675cd55c647",
+        "66e329620cbcdad6d728"
+      ],
+      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
+      "errors": [
+        "superbet: https://superbet.pl/wiki/wyzwania – ValueError",
+        "superbet: https://superbet.ro/wiki/provocarea-101-betbuilder-23112026 – ValueError",
+        "sisal: https://www.sisal.it/bonus/special-game-time-escape – ValueError",
+        "sportsbet: https://helpcentre.sportsbet.com.au/hc/en-us/sections/21274656384525-Feed – HTTP 403: přístup odmítnut",
+        "sportsbet: https://helpcentre.sportsbet.com.au/hc/en-us/p/Promotions-History – HTTP 403: přístup odmítnut",
+        "draftkings: https://www.draftkings.com/leagues/ – ValueError",
+        "draftkings: https://sportsbook.draftkings.com/pools – ValueError",
+        "sts: https://promocja.sts.pl/ – ValueError",
+        "sbk: https://help.getsbk.com/hc/en-gb/categories/360000599798-Bonus-Promotions – HTTP 403: přístup odmítnut",
+        "sky: https://super6.skysports.com/ – ValueError"
+      ],
+      "coverage": {
+        "superbet": {
+          "checked": 4,
+          "available": 2,
+          "failed": 2,
+          "candidates": 40
+        },
+        "betano": {
+          "checked": 4,
+          "available": 4,
+          "failed": 0,
+          "candidates": 72
+        },
+        "sisal": {
+          "checked": 5,
+          "available": 4,
+          "failed": 1,
+          "candidates": 3
+        },
+        "sportsbet": {
+          "checked": 4,
+          "available": 2,
+          "failed": 2,
+          "candidates": 28
+        },
+        "draftkings": {
+          "checked": 4,
+          "available": 2,
+          "failed": 2,
+          "candidates": 3
+        },
+        "sts": {
+          "checked": 3,
+          "available": 2,
+          "failed": 1,
+          "candidates": 10
+        },
+        "sbk": {
+          "checked": 2,
+          "available": 1,
+          "failed": 1,
+          "candidates": 23
+        },
+        "sky": {
+          "checked": 2,
+          "available": 1,
+          "failed": 1,
+          "candidates": 1
+        }
+      },
+      "pendingCount": 8,
+      "evidence": {
+        "attempted": 28,
+        "enriched": 17,
+        "screenshots": 3,
+        "media": 35,
+        "unavailable": 11,
+        "published": 0,
+        "pending": 8
+      }
+    },
     {
       "start": "2026-11-23",
       "end": "2026-11-30",
@@ -2012,12 +2278,167 @@
     }
   ],
   "evidenceStats": {
-    "attempted": 22,
-    "enriched": 9,
-    "screenshots": 5,
-    "media": 26,
-    "unavailable": 13
+    "attempted": 28,
+    "enriched": 17,
+    "screenshots": 3,
+    "media": 35,
+    "unavailable": 11,
+    "published": 0,
+    "pending": 8
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "b0cf1cfb1e403a64fecd",
+      "company": "superbet",
+      "category": "bonus",
+      "title": "Superbonus",
+      "summary": "",
+      "detail": "",
+      "url": "https://support.superbet.pl/hc/pl-pl/articles/360011500659-Superbonus",
+      "date": null,
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Změna veřejné stránky – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/63a6e86c0574acf78573d2.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://support.superbet.pl/hc/pl-pl/articles/360011500659-Superbonus",
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    },
+    {
+      "id": "3b0e91da32c6ca86b0a6",
+      "company": "betano",
+      "category": "soutez",
+      "title": "Proč nevidím Betano Arena?",
+      "summary": "",
+      "detail": "",
+      "url": "https://support.betano.cz/hc/cs/articles/40990642055453-Pro%C4%8D-nevid%C3%ADm-Betano-Arena",
+      "date": "2026-11-27",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    },
+    {
+      "id": "74493bb97b7ccb1ec5dd",
+      "company": "betano",
+      "category": "soutez",
+      "title": "Co je Betano Arena a jak funguje?",
+      "summary": "",
+      "detail": "",
+      "url": "https://support.betano.cz/hc/cs/articles/40990215480989-Co-je-Betano-Arena-a-jak-funguje",
+      "date": "2026-11-27",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    },
+    {
+      "id": "1bec68580cd37ff267fd",
+      "company": "sisal",
+      "category": "komunita",
+      "title": "gobeyond supported research social innovation monitor",
+      "summary": "",
+      "detail": "",
+      "url": "https://www.sisal.com/eng/news-media/press-releases/corporate/gobeyond-supported-research-social-innovation-monitor",
+      "date": null,
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    },
+    {
+      "id": "f02dfb459e16e92d5190",
+      "company": "draftkings",
+      "category": "soutez",
+      "title": "DraftKings Fantasy Golf Picks: 2026 Hero World Challenge Championship Predictions, Preview",
+      "summary": "",
+      "detail": "",
+      "url": "https://dknetwork.draftkings.com/2026/11/30/draftkings-fantasy-golf-picks-2026-hero-world-challenge-championship-predictions-preview",
+      "date": "2026-11-30",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/e69c06503d7cb1e153d013.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/draftkings-fantasy-golf-picks-2026-hero-world-challenge-championship-predictions-preview/",
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    },
+    {
+      "id": "3606e11c6b69f250edae",
+      "company": "draftkings",
+      "category": "bonus",
+      "title": "DraftKings Rewards Insider: Everything You Need to Know in December 2026",
+      "summary": "",
+      "detail": "",
+      "url": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026",
+      "date": "2026-11-30",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/ffeac76ceeaed613fb8d2a.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026/",
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    },
+    {
+      "id": "25df09c05675cd55c647",
+      "company": "draftkings",
+      "category": "soutez",
+      "title": "The 2026 Hero World Challenge odds, full field",
+      "summary": "",
+      "detail": "",
+      "url": "https://dknetwork.draftkings.com/2026/11/30/the-2026-hero-world-challenge-odds-full-field",
+      "date": "2026-11-30",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/d13749a50c306c58f8e5db.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/the-2026-hero-world-challenge-odds-full-field/",
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    },
+    {
+      "id": "66e329620cbcdad6d728",
+      "company": "sbk",
+      "category": "soutez",
+      "title": "SBK X Email | Hibee Buzz LIVE Ticket Competition",
+      "summary": "",
+      "detail": "",
+      "url": "https://help.getsbk.com/hc/en-gb/articles/41071694212253-SBK-X-Email-Hibee-Buzz-LIVE-Ticket-Competition",
+      "date": "2026-11-30",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
+      "evidenceChecked": "2026-12-01"
+    }
+  ],
   "qualityChecked": "2026-12-01"
 }
