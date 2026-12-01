@@ -20,6 +20,8 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium
+      - name: Check Python syntax
+        run: python -m py_compile scripts/monitor.py scripts/enrich.py scripts/build.py
       - name: Collect public changes
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
