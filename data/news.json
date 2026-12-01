@@ -1861,59 +1861,60 @@
       "id": "7c77090141fa5237660e",
       "company": "sisal",
       "category": "komunita",
-      "title": "Entra nella Sisal Community",
-      "summary": "Automaticky zachycená změna – viz veřejný zdroj.",
-      "detail": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-      "url": "https://www.sisal.it/community",
+      "title": "Sisal Community – komunitní síť a skupinové chaty",
+      "summary": "Profily, příspěvky, reakce, soukromé i veřejné chaty a samostatná moderace.",
+      "detail": "Po vytvoření profilu může člen sledovat další uživatele a jejich příspěvky ve feedu. Vlastní příspěvky mohou obsahovat text, obrázky, odkazy a hashtagy; lze je později upravit nebo sdílet cizí příspěvek s vlastním komentářem. Vedle reakcí na příspěvky a komentářů funguje vyhledávání uživatelů i diskusí. Komunikaci doplňují soukromé zprávy, uzavřené skupinové chaty a veřejné tematické chaty. Platforma umožňuje nahlásit závadný obsah, blokovat členy a zrušit komunitní profil nezávisle na zákaznickém účtu. [1]",
+      "url": "https://www.sisal.it/faq/community",
       "date": null,
       "detected": "2026-11-26",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
+      "baseline": true,
+      "kind": "Existující funkce; datum změny neověřeno",
       "source": "Veřejný zdroj",
       "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
       "screenshot": null,
       "evidenceVersion": 7,
       "evidenceChecked": "2026-11-30",
-      "evidenceStatus": "Překladový model nedostupný; stávající analýza zachována",
+      "evidenceStatus": "Ručně zpracovaný český popis podle oficiální nápovědy",
       "product": {
-        "definition": "Automaticky zachycená změna – viz veřejný zdroj.",
-        "principle": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-        "features": [],
-        "rewards": "Nedoloženo.",
-        "availability": "Nedoloženo.",
-        "unknowns": "Zdroj vyžaduje podrobnější ověření.",
-        "excerptCs": "",
-        "headingsCs": [],
-        "language": "cs",
-        "sources": [
-          "https://www.sisal.it/community"
+        "definition": "Sisal Community je sociální prostor dostupný zákazníkům Sisalu na webu a v mobilních aplikacích. Vedle sportovních a herních témat umožňuje diskutovat i o běžných zájmech. Každý člen má samostatný komunitní profil s přezdívkou, fotografií a krátkým představením. Obsah je uspořádaný do příspěvků, komentářů a konverzací. Jde o komunitní platformu, nikoli o jednorázovou soutěž s pevným výherním fondem. [1]",
+        "principle": "Po vytvoření profilu může člen sledovat další uživatele a jejich příspěvky ve feedu. Vlastní příspěvky mohou obsahovat text, obrázky, odkazy a hashtagy; lze je později upravit nebo sdílet cizí příspěvek s vlastním komentářem. Vedle reakcí na příspěvky a komentářů funguje vyhledávání uživatelů i diskusí. Komunikaci doplňují soukromé zprávy, uzavřené skupinové chaty a veřejné tematické chaty. Platforma umožňuje nahlásit závadný obsah, blokovat členy a zrušit komunitní profil nezávisle na zákaznickém účtu. [1]",
+        "features": [
+          "Komunitní profily",
+          "Feed a sledování členů",
+          "Příspěvky a reakce",
+          "Soukromé a skupinové chaty",
+          "Moderace a blokování"
         ],
-        "method": "Základní výpis",
+        "rewards": "Komunitní platforma nemá univerzální cenový fond. Samostatné časově omezené akce se řídí vlastními pravidly. [1]",
+        "availability": "Web a aplikace Sisal, aktivní zákaznický účet a souhlas s komunitními pravidly. [1]",
+        "unknowns": "Datum spuštění ani konkrétní produktová změna z posledního týdne nebyly doloženy.",
+        "language": "cs",
+        "reviewed": "2026-12-01",
+        "method": "Ručně zpracovaná česká analýza oficiální nápovědy",
+        "sources": [
+          "https://www.sisal.it/faq/community"
+        ],
         "contest": {
-          "about": "Automaticky zachycená změna – viz veřejný zdroj.\n\nObsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-          "entry": "Samostatná soutěžní účast se na komunitní funkci nemusí vztahovat.",
-          "scoring": "Komunitní funkce; nemá nutně vlastní bodování.",
-          "prizes": "Nedoloženo.",
-          "schedule": "Nedoloženo.",
-          "source": "https://www.sisal.it/community",
+          "about": "Sisal Community je sociální prostor dostupný zákazníkům Sisalu na webu a v mobilních aplikacích. Vedle sportovních a herních témat umožňuje diskutovat i o běžných zájmech. Každý člen má samostatný komunitní profil s přezdívkou, fotografií a krátkým představením. Obsah je uspořádaný do příspěvků, komentářů a konverzací. Jde o komunitní platformu, nikoli o jednorázovou soutěž s pevným výherním fondem. [1]",
           "mechanics": [
             {
-              "label": "Formát produktu",
-              "body": "Automaticky zachycená změna – viz veřejný zdroj."
+              "label": "Profil a vstup",
+              "body": "Aktivní zákaznický účet, souhlas s pravidly a vytvoření samostatného komunitního profilu. [1]"
             },
             {
-              "label": "Princip fungování",
-              "body": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj."
+              "label": "Průběh a obsah",
+              "body": "Po vytvoření profilu může člen sledovat další uživatele a jejich příspěvky ve feedu. Vlastní příspěvky mohou obsahovat text, obrázky, odkazy a hashtagy; lze je později upravit nebo sdílet cizí příspěvek s vlastním komentářem. Vedle reakcí na příspěvky a komentářů funguje vyhledávání uživatelů i diskusí. Komunikaci doplňují soukromé zprávy, uzavřené skupinové chaty a veřejné tematické chaty. Platforma umožňuje nahlásit závadný obsah, blokovat členy a zrušit komunitní profil nezávisle na zákaznickém účtu. [1]"
             },
             {
-              "label": "Odměny nebo vyhodnocení",
-              "body": "Nedoloženo."
+              "label": "Chaty",
+              "body": "Soukromé konverzace mezi dvěma členy, uzavřené skupiny i veřejné tematické chaty. [1]"
             },
             {
-              "label": "Dostupnost",
-              "body": "Nedoloženo."
+              "label": "Odměny",
+              "body": "Nejde o samostatnou soutěž s pevně stanovenou výhrou. [1]"
             }
-          ]
+          ],
+          "source": "https://www.sisal.it/faq/community"
         }
       },
       "sourceTitle": "Entra nella Sisal Community",
@@ -1954,194 +1955,16 @@
           "source": "https://www.sisal.it/community"
         }
       ]
-    },
-    {
-      "id": "d9ff34eef8ea81a5dc29",
-      "company": "draftkings",
-      "category": "soutez",
-      "title": "Fantasy Basketball Picks: Top DraftKings NBA DFS Targets, Values for Monday, 11/30/26",
-      "summary": "Automaticky zachycená změna – viz veřejný zdroj.",
-      "detail": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-      "url": "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2",
-      "date": "2026-11-30",
-      "detected": "2026-11-30",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": "screenshots/a4be12e2b814cad8d0c2d1.png",
-      "screenshotDate": "2026-11-30",
-      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2/",
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
-      "evidenceStatus": "Překladový model nedostupný; stávající analýza zachována",
-      "product": {
-        "definition": "Automaticky zachycená změna – viz veřejný zdroj.",
-        "principle": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-        "features": [],
-        "rewards": "Nedoloženo.",
-        "availability": "Nedoloženo.",
-        "unknowns": "Zdroj vyžaduje podrobnější ověření.",
-        "excerptCs": "",
-        "headingsCs": [],
-        "language": "cs",
-        "sources": [
-          "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2"
-        ],
-        "method": "Základní výpis",
-        "contest": {
-          "about": "",
-          "entry": "",
-          "scoring": "",
-          "prizes": "",
-          "schedule": "",
-          "mechanics": [],
-          "sections": {},
-          "source": "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2"
-        }
-      },
-      "sourceTitle": "Fantasy Basketball Picks: Top DraftKings NBA DFS Targets, Values for Monday, 11/30/26",
-      "sourcePublished": "2026-11-30",
-      "sourceExcerpt": "There are six games on Monday’s NBA slate. This article was written on Sunday, and all prices are",
-      "sourceHeadings": [
-        "Guard",
-        "Stud",
-        "Value",
-        "Forward",
-        "Stud",
-        "Value",
-        "Center",
-        "Stud"
-      ],
-      "media": [
-        {
-          "url": "https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/15673.png",
-          "label": "Obrázek publikovaný ve zdroji",
-          "kind": "image",
-          "source": "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2/"
-        },
-        {
-          "url": "https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/draftkings.svg",
-          "label": "DraftKings",
-          "kind": "image",
-          "source": "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2/"
-        },
-        {
-          "url": "https://dknetwork.draftkings.com/wp-content/uploads/755d1b0f5206d3a4197e83277730d2f1-Copy.jpg?w=150&h=150&crop=1",
-          "label": "Obrázek publikovaný ve zdroji",
-          "kind": "image",
-          "source": "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2/"
-        },
-        {
-          "url": "https://dknetwork.draftkings.com/wp-content/uploads/2026/11/GettyImages-2304814284.jpg",
-          "label": "Titulní obrázek článku (nemusí jít o screenshot aplikace)",
-          "kind": "cover",
-          "source": "https://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2/"
-        }
-      ]
-    },
-    {
-      "id": "6ca915c602b814ec0697",
-      "company": "draftkings",
-      "category": "soutez",
-      "title": "Fantasy Basketball Picks: Top DraftKings NBA DFS Targets, Values for Monday, 11/30/26",
-      "summary": "Automaticky zachycená změna – viz veřejný zdroj.",
-      "detail": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-      "url": "http://dknetwork.draftkings.com/2026/11/29/fantasy-basketball-picks-top-draftkings-nba-dfs-targets-values-for-monday-11-30-26-2",
-      "date": "2026-11-30",
-      "detected": "2026-11-30",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": null
-    },
-    {
-      "id": "147288c217b51c02f866",
-      "company": "draftkings",
-      "category": "soutez",
-      "title": "Survivor Power Rankings: Season 51, Episode 10",
-      "summary": "Automaticky zachycená změna – viz veřejný zdroj.",
-      "detail": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-      "url": "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10",
-      "date": "2026-11-28",
-      "detected": "2026-11-30",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": "screenshots/ae2837c194c8f0ba43cab2.png",
-      "screenshotDate": "2026-11-30",
-      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10/",
-      "evidenceVersion": 7,
-      "evidenceChecked": "2026-11-30",
-      "evidenceStatus": "Překladový model nedostupný; stávající analýza zachována",
-      "product": {
-        "definition": "Automaticky zachycená změna – viz veřejný zdroj.",
-        "principle": "Obsah a podrobnosti jsou k dispozici v odkazu na zdroj.",
-        "features": [],
-        "rewards": "Nedoloženo.",
-        "availability": "Nedoloženo.",
-        "unknowns": "Zdroj vyžaduje podrobnější ověření.",
-        "excerptCs": "",
-        "headingsCs": [],
-        "language": "cs",
-        "sources": [
-          "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10"
-        ],
-        "method": "Základní výpis",
-        "contest": {
-          "about": "",
-          "entry": "",
-          "scoring": "",
-          "prizes": "",
-          "schedule": "",
-          "mechanics": [],
-          "sections": {},
-          "source": "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10"
-        }
-      },
-      "sourceTitle": "Survivor Power Rankings: Season 51, Episode 10",
-      "sourcePublished": "2026-11-28",
-      "sourceExcerpt": "Only seven players remain on Survivor 51 following Wednesday’s double-elimination. A pair of contenders in Carter and Maggie",
-      "sourceHeadings": [
-        "Survivor Power Rankings",
-        "Biggest Risers",
-        "Jelly",
-        "Cristian",
-        "Biggest Fallers",
-        "Devin",
-        "Survivor 51 FAQ",
-        "When does Survivor 51 Episode 11 Come Out?"
-      ],
-      "media": [
-        {
-          "url": "https://dknetwork.draftkings.com/wp-content/uploads/2026/07/bryan-armetta.jpg?w=150&h=150&crop=1",
-          "label": "Bryan Armetta",
-          "kind": "image",
-          "source": "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10/"
-        },
-        {
-          "url": "https://dknetwork.draftkings.com/wp-content/uploads/2026/11/BR_3197253_SRVR_S51_33933b.jpg",
-          "label": "Titulní obrázek článku (nemusí jít o screenshot aplikace)",
-          "kind": "cover",
-          "source": "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10/"
-        }
-      ]
     }
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "weekStart": "2026-11-23",
   "status": "live",
   "reports": [
     {
       "start": "2026-11-23",
       "end": "2026-11-30",
-      "ids": [
-        "d9ff34eef8ea81a5dc29",
-        "6ca915c602b814ec0697",
-        "147288c217b51c02f866"
-      ],
+      "ids": [],
       "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
       "errors": [
         "sisal: https://www.sisal.it/scommesse-matchpoint/tipster/tipsters – HTTPError",
@@ -2166,8 +1989,7 @@
       "ids": [
         "sbk-arena-winter-2026",
         "superbet-ro-nov23-2026",
-        "sts-maraton-plus-nov2026",
-        "7c77090141fa5237660e"
+        "sts-maraton-plus-nov2026"
       ],
       "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
       "errors": [
@@ -2195,5 +2017,7 @@
     "screenshots": 5,
     "media": 26,
     "unavailable": 13
-  }
+  },
+  "pending": [],
+  "qualityChecked": "2026-12-01"
 }
