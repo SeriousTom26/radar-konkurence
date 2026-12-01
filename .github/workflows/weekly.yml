@@ -5,14 +5,13 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  models: read
 concurrency:
   group: weekly-monitor
   cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,12 +23,37 @@ jobs:
         run: python -m py_compile scripts/monitor.py scripts/enrich.py scripts/build.py
       - name: Collect public changes
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CAPTURE_PUBLIC_SCREENSHOTS: 'false'
         run: python scripts/monitor.py
+      - name: Prepare local Czech analysis fallback
+        if: success()
+        timeout-minutes: 15
+        continue-on-error: true
+        env:
+          LOCAL_MODEL: qwen3:4b-instruct
+        run: |
+          echo "LOCAL_MODEL_READY=false" >> "$GITHUB_ENV"
+          if ! python -c "import json; d=json.load(open('data/news.json')); raise SystemExit(0 if d.get('pending') else 1)"; then
+            echo "No pending products; local inference is not needed."
+            exit 0
+          fi
+          set -e
+          curl --fail --location --retry 2 --max-time 120 https://github.com/ollama/ollama/releases/download/v0.40.18/install.sh -o "$RUNNER_TEMP/ollama-install.sh"
+          echo "17659c2456c9e65a3b11056b76da51774911cb822f47bf44f7f3ecc0c40528a8  $RUNNER_TEMP/ollama-install.sh" | sha256sum -c -
+          OLLAMA_VERSION=0.40.18 bash "$RUNNER_TEMP/ollama-install.sh"
+          if ! curl -fsS http://127.0.0.1:11434/api/tags >/dev/null; then
+            nohup env OLLAMA_HOST=127.0.0.1:11434 ollama serve > "$RUNNER_TEMP/ollama.log" 2>&1 &
+          fi
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:11434/api/tags >/dev/null; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:11434/api/tags >/dev/null
+          ollama pull "$LOCAL_MODEL"
+          echo "LOCAL_MODEL_READY=true" >> "$GITHUB_ENV"
+          echo "LOCAL_MODEL=$LOCAL_MODEL" >> "$GITHUB_ENV"
       - name: Enrich details and collect visual evidence
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           CAPTURE_PUBLIC_SCREENSHOTS: ${{ vars.CAPTURE_PUBLIC_SCREENSHOTS || 'true' }}
         run: python scripts/enrich.py
