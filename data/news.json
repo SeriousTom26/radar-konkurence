@@ -1965,7 +1965,7 @@
       "start": "2026-11-23",
       "end": "2026-11-30",
       "ids": [],
-      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
+      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala. Dne 1. 12. 2026 byly upraveny sledované zdroje a diagnostika. Níže uvedená omezení patří k původnímu běhu; výsledek nové konfigurace bude znám až po jejím spuštění.",
       "errors": [
         "sisal: https://www.sisal.it/scommesse-matchpoint/tipster/tipsters – HTTPError",
         "sportsbet: https://corporate.sportsbet.com.au/news – HTTPError",
