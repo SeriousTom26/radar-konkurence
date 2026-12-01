@@ -26,7 +26,7 @@ now=datetime.now(timezone.utc); today=now.date().isoformat(); start=(now.date()-
 errors=[]
 def clean(t):return ' '.join(BeautifulSoup(str(t or ''),'html.parser').get_text(' ',strip=True).split())
 def norm(u):
- p=urlparse(u);return urlunparse((p.scheme,p.netloc,p.path.rstrip('/') or '/','','',''))
+ p=urlparse(u);return urlunparse(('https' if p.scheme in ('http','https') else p.scheme,p.netloc,p.path.rstrip('/') or '/','','',''))
 def classify(t):
  if re.search(EXCLUDE,t,re.I):return None
  return next((k for k in ('komunita','soutez','bonus') if re.search(WORDS[k],t,re.I)),None)
