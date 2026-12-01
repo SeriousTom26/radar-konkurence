@@ -2133,6 +2133,226 @@
           "source": "https://www.sisal.it/community"
         }
       ]
+    },
+    {
+      "id": "74493bb97b7ccb1ec5dd",
+      "company": "betano",
+      "category": "komunita",
+      "title": "Betano Arena – duely hráčů NBA s komunitními prvky",
+      "summary": "Nové produktové rozhraní s 30 hráči NBA, kartami duelů, statistikami, komentáři a ukazatelem Hype Bar.",
+      "detail": "Produkt pracuje s výběrem 30 basketbalistů, po jednom z každého týmu NBA. Každý má vlastní stylizovanou kartu se třemi charakteristickými vlastnostmi a avatarem v různých variantách dresu. Seznam duelů odkazuje na detail porovnávající dvojici hráčů, jejich statistiky a příslušné trhy. Vedle sportovních dat jsou v detailu komentáře a indikátor komunitního zájmu. Systém je propojen s běžným sázkovým rozhraním, ale dokumentace neuvádí žebříček klientů ani vlastní odměnovou mechaniku. [1–2]",
+      "url": "https://support.betano.cz/hc/cs/articles/40990215480989-Co-je-Betano-Arena-a-jak-funguje",
+      "date": "2026-11-27",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově zdokumentovaná produktová funkce",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Ručně zpracovaný český popis veřejných podkladů",
+      "evidenceChecked": "2026-12-01",
+      "product": {
+        "definition": "Betano Arena je produktové rozhraní pro porovnávání individuálních výkonů basketbalistů NBA. Vytváří virtuální souboje mezi dvěma skutečnými hráči, ke kterým zobrazuje statistiky a nabídku souvisejících sázkových příležitostí. Součástí je sociální vrstva, v níž zákazníci komentují duely a prostřednictvím ukazatele Hype Bar sledují náladu ostatních. Nejde o samostatnou bezplatnou minihru ani o soutěž klientů s vlastním cenovým fondem. [1–2]",
+        "principle": "Produkt pracuje s výběrem 30 basketbalistů, po jednom z každého týmu NBA. Každý má vlastní stylizovanou kartu se třemi charakteristickými vlastnostmi a avatarem v různých variantách dresu. Seznam duelů odkazuje na detail porovnávající dvojici hráčů, jejich statistiky a příslušné trhy. Vedle sportovních dat jsou v detailu komentáře a indikátor komunitního zájmu. Systém je propojen s běžným sázkovým rozhraním, ale dokumentace neuvádí žebříček klientů ani vlastní odměnovou mechaniku. [1–2]",
+        "features": [
+          "Karty hráčů, tři charakteristiky herního stylu, avatar, statistiky, komentáře a Hype Bar. [1–2]"
+        ],
+        "rewards": "Vlastní ceny ani odměnový fond nebyly v nápovědě uvedeny.",
+        "availability": "Mezinárodní nápověda popisuje produkt včetně Filipín a Ekvádoru; český článek byl zachycen 27. 11. 2026, dostupnost české verze nebyla nezávisle ověřena.",
+        "unknowns": "Zahraniční produktová nápověda potvrzuje princip. Datum skutečného spuštění na českém trhu není doloženo.",
+        "language": "cs",
+        "reviewed": "2026-12-01",
+        "method": "Ručně zpracovaná česká produktová analýza",
+        "sources": [
+          "https://support.betano.ph/hc/en-us/articles/40970021848861-What-is-Betano-Arena-and-how-does-it-work",
+          "https://support-ec.betano.com/hc/en-us/articles/40798208976541-What-is-Betano-Arena-and-what-does-it-include"
+        ],
+        "contest": {
+          "about": "Betano Arena je produktové rozhraní pro porovnávání individuálních výkonů basketbalistů NBA. Vytváří virtuální souboje mezi dvěma skutečnými hráči, ke kterým zobrazuje statistiky a nabídku souvisejících sázkových příležitostí. Součástí je sociální vrstva, v níž zákazníci komentují duely a prostřednictvím ukazatele Hype Bar sledují náladu ostatních. Nejde o samostatnou bezplatnou minihru ani o soutěž klientů s vlastním cenovým fondem. [1–2]",
+          "entry": "Přihlášený zákazník; web a mobil. Nejde o bezplatnou soutěž. [1]",
+          "scoring": "Samostatná soutěžní výhra není stanovena; výsledky se vztahují k příslušným sportovním trhům. [1–2]",
+          "prizes": "Vlastní ceny ani odměnový fond nebyly v nápovědě uvedeny.",
+          "schedule": "Mezinárodní nápověda popisuje produkt včetně Filipín a Ekvádoru; český článek byl zachycen 27. 11. 2026, dostupnost české verze nebyla nezávisle ověřena.",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "30 vybraných hráčů NBA; dvojice basketbalistů v jednotlivých duelech. [1–2]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Produkt pracuje s výběrem 30 basketbalistů, po jednom z každého týmu NBA. Každý má vlastní stylizovanou kartu se třemi charakteristickými vlastnostmi a avatarem v různých variantách dresu. Seznam duelů odkazuje na detail porovnávající dvojici hráčů, jejich statistiky a příslušné trhy. Vedle sportovních dat jsou v detailu komentáře a indikátor komunitního zájmu. Systém je propojen s běžným sázkovým rozhraním, ale dokumentace neuvádí žebříček klientů ani vlastní odměnovou mechaniku. [1–2]"
+            },
+            {
+              "label": "Prvky produktu",
+              "body": "Karty hráčů, tři charakteristiky herního stylu, avatar, statistiky, komentáře a Hype Bar. [1–2]"
+            },
+            {
+              "label": "Podmínky",
+              "body": "Přihlášený zákazník; web a mobil. Nejde o bezplatnou soutěž. [1]"
+            },
+            {
+              "label": "Odměny",
+              "body": "Vlastní ceny ani odměnový fond nebyly v nápovědě uvedeny."
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Mezinárodní nápověda popisuje produkt včetně Filipín a Ekvádoru; český článek byl zachycen 27. 11. 2026, dostupnost české verze nebyla nezávisle ověřena."
+            }
+          ],
+          "source": "https://support.betano.ph/hc/en-us/articles/40970021848861-What-is-Betano-Arena-and-how-does-it-work"
+        }
+      },
+      "media": []
+    },
+    {
+      "id": "3606e11c6b69f250edae",
+      "company": "draftkings",
+      "category": "bonus",
+      "title": "DraftKings Rewards – prosincový program a Crown Cash",
+      "summary": "Prosincové rozšíření nabídky věrnostního programu: tematické odměny, denní minihra a časově omezené výhody.",
+      "detail": "Věrnostní program eviduje Tier Credits a úroveň členství. Prosincová nabídka rozlišuje Silver, Gold, Diamond a Onyx. V rámci vánoční akce existuje denní minihra Rocket s virtuálními planetami, samostatné tajemné bonusy a pravidelná losování. Obchodní část programu zahrnuje i výhody v e-shopu. Nabídky jsou časově a územně omezené. [1–2]",
+      "url": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026",
+      "date": "2026-11-30",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nová edice věrnostní kampaně",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/ffeac76ceeaed613fb8d2a.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026/",
+      "evidenceStatus": "Ručně zpracovaný český popis veřejných podkladů",
+      "evidenceChecked": "2026-12-01",
+      "product": {
+        "definition": "DraftKings Rewards je věrnostní systém zahrnující více produktů skupiny. Prosincové oznámení představuje nabídku výhod založených na úrovni členství a vánoční program Holidays on the House. Program kombinuje věrnostní měnu Crown Cash, časově omezené bonusy, tematickou minihru a losování. Crown Cash představuje nevyplatitelné propagační kredity, nikoli hotovost. [1–2]",
+        "principle": "Věrnostní program eviduje Tier Credits a úroveň členství. Prosincová nabídka rozlišuje Silver, Gold, Diamond a Onyx. V rámci vánoční akce existuje denní minihra Rocket s virtuálními planetami, samostatné tajemné bonusy a pravidelná losování. Obchodní část programu zahrnuje i výhody v e-shopu. Nabídky jsou časově a územně omezené. [1–2]",
+        "features": [
+          "Tier Credits, úrovně Silver/Gold/Diamond/Onyx, Crown Cash, virtuální planety a další propagační odměny. [1–2]"
+        ],
+        "rewards": "Oznámení uvádí šest týdenních losování po 100 000 USD a závěrečné losování o 1 milion USD. Jde o deklarované cenové fondy; podmínky rozlišují propagační kredity a další druhy cen. [1]",
+        "availability": "Oznámení 30. 11. 2026. Územní podmínky losování: CT, MI, NJ, PA a WV v USA. [1]",
+        "unknowns": "Popsané akce jsou prosincovou edicí existujícího věrnostního produktu, nikoli novým spuštěním celé platformy.",
+        "language": "cs",
+        "reviewed": "2026-12-01",
+        "method": "Ručně zpracovaná česká produktová analýza",
+        "sources": [
+          "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026/",
+          "https://support.draftkings.com/dk/en-us/draftkings-rewards-overview?id=kb_article_view&sysparm_article=KB0012292"
+        ],
+        "contest": {
+          "about": "DraftKings Rewards je věrnostní systém zahrnující více produktů skupiny. Prosincové oznámení představuje nabídku výhod založených na úrovni členství a vánoční program Holidays on the House. Program kombinuje věrnostní měnu Crown Cash, časově omezené bonusy, tematickou minihru a losování. Crown Cash představuje nevyplatitelné propagační kredity, nikoli hotovost. [1–2]",
+          "entry": "Podmínky jednotlivých částí se liší; některé jsou navázány na finanční aktivitu, losování má i bezplatnou možnost účasti. [1]",
+          "scoring": "Podle konkrétní části programu: věrnostní úroveň, herní výsledek nebo losování. [1]",
+          "prizes": "Oznámení uvádí šest týdenních losování po 100 000 USD a závěrečné losování o 1 milion USD. Jde o deklarované cenové fondy; podmínky rozlišují propagační kredity a další druhy cen. [1]",
+          "schedule": "Oznámení 30. 11. 2026. Územní podmínky losování: CT, MI, NJ, PA a WV v USA. [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "Věrnostní program a sezónní kampaň 23. 11. 2026–3. 1. 2027; nejde o jedinou soutěž. [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Věrnostní program eviduje Tier Credits a úroveň členství. Prosincová nabídka rozlišuje Silver, Gold, Diamond a Onyx. V rámci vánoční akce existuje denní minihra Rocket s virtuálními planetami, samostatné tajemné bonusy a pravidelná losování. Obchodní část programu zahrnuje i výhody v e-shopu. Nabídky jsou časově a územně omezené. [1–2]"
+            },
+            {
+              "label": "Prvky produktu",
+              "body": "Tier Credits, úrovně Silver/Gold/Diamond/Onyx, Crown Cash, virtuální planety a další propagační odměny. [1–2]"
+            },
+            {
+              "label": "Podmínky",
+              "body": "Podmínky jednotlivých částí se liší; některé jsou navázány na finanční aktivitu, losování má i bezplatnou možnost účasti. [1]"
+            },
+            {
+              "label": "Odměny",
+              "body": "Oznámení uvádí šest týdenních losování po 100 000 USD a závěrečné losování o 1 milion USD. Jde o deklarované cenové fondy; podmínky rozlišují propagační kredity a další druhy cen. [1]"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Oznámení 30. 11. 2026. Územní podmínky losování: CT, MI, NJ, PA a WV v USA. [1]"
+            }
+          ],
+          "source": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026/"
+        }
+      },
+      "media": []
+    },
+    {
+      "id": "66e329620cbcdad6d728",
+      "company": "sbk",
+      "category": "soutez",
+      "title": "SBK – soutěž o VIP vstupenky na Hibee Buzz LIVE",
+      "summary": "Bezplatná časově omezená soutěž o dvojici VIP vstupenek na živé klubové vystoupení.",
+      "detail": "Soutěž je otevřená v období 1.–7. prosince. Zájemci se registrují do soutěže do poledne GMT 7. prosince. Předmětem výhry je jedna dvojice VIP vstupenek na akci konanou 10. prosince na stadionu Easter Road. Po uzavření soutěže organizátor kontaktuje výherce e-mailem. Způsob výběru výherce není v pravidlech podrobně popsán. [1–2]",
+      "url": "https://help.getsbk.com/hc/en-gb/articles/41071694212253-SBK-X-Email-Hibee-Buzz-LIVE-Ticket-Competition",
+      "date": "2026-11-30",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nová zákaznická soutěž",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Ručně zpracovaný český popis veřejných podkladů",
+      "evidenceChecked": "2026-12-01",
+      "product": {
+        "definition": "SBK pořádá zákaznickou soutěž o dvě VIP vstupenky na živou akci Hibee Buzz LIVE fotbalového klubu Hibernian. Akce propojuje značku s klubovým podcastem a fanouškovským zážitkem, místo klasické sportovní tipovačky. Podle pravidel je účast založena na registraci do soutěže; zdroj neuvádí herní skóre, vklad ani povinnost sázet. [1–2]",
+        "principle": "Soutěž je otevřená v období 1.–7. prosince. Zájemci se registrují do soutěže do poledne GMT 7. prosince. Předmětem výhry je jedna dvojice VIP vstupenek na akci konanou 10. prosince na stadionu Easter Road. Po uzavření soutěže organizátor kontaktuje výherce e-mailem. Způsob výběru výherce není v pravidlech podrobně popsán. [1–2]",
+        "features": [
+          "Registrace a evidence účastníků; žádné herní body nebo žetony nejsou uvedeny. [1]"
+        ],
+        "rewards": "Jedna dvojice VIP vstupenek na 10. 12. 2026; bez dopravy a ubytování. [1]",
+        "availability": "Pravidla zveřejněna 30. 11. 2026; soutěž 1.–7. 12. 2026, Velká Británie a Irsko. [1]",
+        "unknowns": "Zdroj u termínu kontaktování uvádí rok 2025, zjevně v rozporu s termíny akce 2026; přesné datum kontaktu proto nepovažuji za potvrzené.",
+        "language": "cs",
+        "reviewed": "2026-12-01",
+        "method": "Ručně zpracovaná česká produktová analýza",
+        "sources": [
+          "https://help.getsbk.com/hc/en-gb/articles/41071694212253-SBK-X-Email-Hibee-Buzz-LIVE-Ticket-Competition",
+          "https://www.hibernianfc.co.uk/news/2026/november/27/hibee-buzz-live--league-cup-christmas-special-/"
+        ],
+        "contest": {
+          "about": "SBK pořádá zákaznickou soutěž o dvě VIP vstupenky na živou akci Hibee Buzz LIVE fotbalového klubu Hibernian. Akce propojuje značku s klubovým podcastem a fanouškovským zážitkem, místo klasické sportovní tipovačky. Podle pravidel je účast založena na registraci do soutěže; zdroj neuvádí herní skóre, vklad ani povinnost sázet. [1–2]",
+          "entry": "Osoby 18+ ve Velké Británii nebo Irsku; zaměstnanci Smarkets jsou vyloučeni. Pravidla neuvádějí požadavek na vklad. [1]",
+          "scoring": "Výběr jednoho výherce, kterému budou doručeny obě vstupenky; metoda výběru nedoložena. [1]",
+          "prizes": "Jedna dvojice VIP vstupenek na 10. 12. 2026; bez dopravy a ubytování. [1]",
+          "schedule": "Pravidla zveřejněna 30. 11. 2026; soutěž 1.–7. 12. 2026, Velká Británie a Irsko. [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "Jednorázová registrační soutěž, 1.–7. 12. 2026; bez soutěžních kol. [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Soutěž je otevřená v období 1.–7. prosince. Zájemci se registrují do soutěže do poledne GMT 7. prosince. Předmětem výhry je jedna dvojice VIP vstupenek na akci konanou 10. prosince na stadionu Easter Road. Po uzavření soutěže organizátor kontaktuje výherce e-mailem. Způsob výběru výherce není v pravidlech podrobně popsán. [1–2]"
+            },
+            {
+              "label": "Herní prvky",
+              "body": "Registrace a evidence účastníků; žádné herní body nebo žetony nejsou uvedeny. [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Osoby 18+ ve Velké Británii nebo Irsku; zaměstnanci Smarkets jsou vyloučeni. Pravidla neuvádějí požadavek na vklad. [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Výběr jednoho výherce, kterému budou doručeny obě vstupenky; metoda výběru nedoložena. [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Jedna dvojice VIP vstupenek na 10. 12. 2026; bez dopravy a ubytování. [1]"
+            }
+          ],
+          "source": "https://help.getsbk.com/hc/en-gb/articles/41071694212253-SBK-X-Email-Hibee-Buzz-LIVE-Ticket-Competition",
+          "sections": {
+            "format": "Jednorázová registrační soutěž, 1.–7. 12. 2026; bez soutěžních kol. [1]",
+            "flow": "Soutěž je otevřená v období 1.–7. prosince. Zájemci se registrují do soutěže do poledne GMT 7. prosince. Předmětem výhry je jedna dvojice VIP vstupenek na akci konanou 10. prosince na stadionu Easter Road. Po uzavření soutěže organizátor kontaktuje výherce e-mailem. Způsob výběru výherce není v pravidlech podrobně popsán. [1–2]",
+            "elements": "Registrace a evidence účastníků; žádné herní body nebo žetony nejsou uvedeny. [1]",
+            "entry": "Osoby 18+ ve Velké Británii nebo Irsku; zaměstnanci Smarkets jsou vyloučeni. Pravidla neuvádějí požadavek na vklad. [1]",
+            "victory": "Výběr jednoho výherce, kterému budou doručeny obě vstupenky; metoda výběru nedoložena. [1]",
+            "prizes": "Jedna dvojice VIP vstupenek na 10. 12. 2026; bez dopravy a ubytování. [1]"
+          }
+        }
+      },
+      "media": []
     }
   ],
   "updated": "2026-12-01",
@@ -2142,7 +2362,11 @@
     {
       "start": "2026-11-24",
       "end": "2026-12-01",
-      "ids": [],
+      "ids": [
+        "74493bb97b7ccb1ec5dd",
+        "3606e11c6b69f250edae",
+        "66e329620cbcdad6d728"
+      ],
       "candidateIds": [
         "b0cf1cfb1e403a64fecd",
         "3b0e91da32c6ca86b0a6",
@@ -2153,7 +2377,7 @@
         "25df09c05675cd55c647",
         "66e329620cbcdad6d728"
       ],
-      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
+      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala. Ruční rešerše 1. 12. doplnila tři relevantní položky a vyřadila pět nerelevantních, duplicitních nebo neprokázaných změn. Původní technické výpadky jsou zachovány jako historický záznam.",
       "errors": [
         "superbet: https://superbet.pl/wiki/wyzwania – ValueError",
         "superbet: https://superbet.ro/wiki/provocarea-101-betbuilder-23112026 – ValueError",
@@ -2216,7 +2440,7 @@
           "candidates": 1
         }
       },
-      "pendingCount": 8,
+      "pendingCount": 0,
       "evidence": {
         "attempted": 28,
         "enriched": 17,
@@ -2225,7 +2449,9 @@
         "unavailable": 11,
         "published": 0,
         "pending": 8
-      }
+      },
+      "reviewedCount": 8,
+      "rejectedCount": 5
     },
     {
       "start": "2026-11-23",
@@ -2286,159 +2512,43 @@
     "published": 0,
     "pending": 8
   },
-  "pending": [
+  "pending": [],
+  "qualityChecked": "2026-12-01",
+  "rejected": [
     {
       "id": "b0cf1cfb1e403a64fecd",
-      "company": "superbet",
-      "category": "bonus",
       "title": "Superbonus",
-      "summary": "",
-      "detail": "",
       "url": "https://support.superbet.pl/hc/pl-pl/articles/360011500659-Superbonus",
-      "date": null,
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Změna veřejné stránky – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": "screenshots/63a6e86c0574acf78573d2.png",
-      "screenshotDate": "2026-12-01",
-      "screenshotSource": "https://support.superbet.pl/hc/pl-pl/articles/360011500659-Superbonus",
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
+      "reason": "Existující bonus, změna pravidel neprokázána",
+      "checked": "2026-12-01"
     },
     {
       "id": "3b0e91da32c6ca86b0a6",
-      "company": "betano",
-      "category": "soutez",
       "title": "Proč nevidím Betano Arena?",
-      "summary": "",
-      "detail": "",
       "url": "https://support.betano.cz/hc/cs/articles/40990642055453-Pro%C4%8D-nevid%C3%ADm-Betano-Arena",
-      "date": "2026-11-27",
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": null,
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
-    },
-    {
-      "id": "74493bb97b7ccb1ec5dd",
-      "company": "betano",
-      "category": "soutez",
-      "title": "Co je Betano Arena a jak funguje?",
-      "summary": "",
-      "detail": "",
-      "url": "https://support.betano.cz/hc/cs/articles/40990215480989-Co-je-Betano-Arena-a-jak-funguje",
-      "date": "2026-11-27",
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": null,
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
+      "reason": "Duplicitní nápověda k Betano Arena",
+      "checked": "2026-12-01"
     },
     {
       "id": "1bec68580cd37ff267fd",
-      "company": "sisal",
-      "category": "komunita",
       "title": "gobeyond supported research social innovation monitor",
-      "summary": "",
-      "detail": "",
       "url": "https://www.sisal.com/eng/news-media/press-releases/corporate/gobeyond-supported-research-social-innovation-monitor",
-      "date": null,
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": null,
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
+      "reason": "Firemní společenský výzkum, nikoli zákaznická komunita",
+      "checked": "2026-12-01"
     },
     {
       "id": "f02dfb459e16e92d5190",
-      "company": "draftkings",
-      "category": "soutez",
       "title": "DraftKings Fantasy Golf Picks: 2026 Hero World Challenge Championship Predictions, Preview",
-      "summary": "",
-      "detail": "",
       "url": "https://dknetwork.draftkings.com/2026/11/30/draftkings-fantasy-golf-picks-2026-hero-world-challenge-championship-predictions-preview",
-      "date": "2026-11-30",
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": "screenshots/e69c06503d7cb1e153d013.png",
-      "screenshotDate": "2026-12-01",
-      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/draftkings-fantasy-golf-picks-2026-hero-world-challenge-championship-predictions-preview/",
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
-    },
-    {
-      "id": "3606e11c6b69f250edae",
-      "company": "draftkings",
-      "category": "bonus",
-      "title": "DraftKings Rewards Insider: Everything You Need to Know in December 2026",
-      "summary": "",
-      "detail": "",
-      "url": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026",
-      "date": "2026-11-30",
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": "screenshots/ffeac76ceeaed613fb8d2a.png",
-      "screenshotDate": "2026-12-01",
-      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026/",
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
+      "reason": "Sportovní predikce, nikoli produkt",
+      "checked": "2026-12-01"
     },
     {
       "id": "25df09c05675cd55c647",
-      "company": "draftkings",
-      "category": "soutez",
       "title": "The 2026 Hero World Challenge odds, full field",
-      "summary": "",
-      "detail": "",
       "url": "https://dknetwork.draftkings.com/2026/11/30/the-2026-hero-world-challenge-odds-full-field",
-      "date": "2026-11-30",
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": "screenshots/d13749a50c306c58f8e5db.png",
-      "screenshotDate": "2026-12-01",
-      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/the-2026-hero-world-challenge-odds-full-field/",
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
-    },
-    {
-      "id": "66e329620cbcdad6d728",
-      "company": "sbk",
-      "category": "soutez",
-      "title": "SBK X Email | Hibee Buzz LIVE Ticket Competition",
-      "summary": "",
-      "detail": "",
-      "url": "https://help.getsbk.com/hc/en-gb/articles/41071694212253-SBK-X-Email-Hibee-Buzz-LIVE-Ticket-Competition",
-      "date": "2026-11-30",
-      "detected": "2026-12-01",
-      "baseline": false,
-      "kind": "Nově nalezený článek – k ověření",
-      "source": "Veřejný zdroj",
-      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
-      "screenshot": null,
-      "evidenceStatus": "Překladový model nedostupný – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
+      "reason": "Sportovní kurzy, nikoli produkt",
+      "checked": "2026-12-01"
     }
-  ],
-  "qualityChecked": "2026-12-01"
+  ]
 }
