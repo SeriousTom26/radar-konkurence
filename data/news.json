@@ -2540,6 +2540,534 @@
       "sourceExcerpt": "",
       "sourceHeadings": [],
       "media": []
+    },
+    {
+      "id": "2d7d63a296655fe37d76",
+      "company": "superbet",
+      "category": "soutez",
+      "title": "WYZVANIA V SUPER SOCIAL",
+      "summary": "Super Social organizuje tydenní rybalní výzvy, ve kterých hráči konkurují na základě získaných bodů. Cílem je získat nejvyšší postavení v rankingu a získat výhry ve formě freebetu. Výzvy se odehrávají každý týden a začínají 16. června 2024. Hráči se při účasti přidělují do rankingu s ostatními hráči. [1]",
+      "detail": "Hráči se přihlásí kliknutím na tlačítko \"Weź udział\" v hlavní tabulce SuperSocial, v sekci \"Obserwowani\", nebo v profilu \"Mój Social\" v sekci \"Wyzwania\". Po přihlášení se přidělí do rankingu. Každý týden se výzva odehrává a hráči získávají body podle typu výzvy. Po ukončení výzvy se hodnotí nejlepší tři místa v rankingu. [1]",
+      "url": "https://superbet.pl/wiki/wyzwania",
+      "date": null,
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "Super Social organizuje tydenní rybalní výzvy, ve kterých hráči konkurují na základě získaných bodů. Cílem je získat nejvyšší postavení v rankingu a získat výhry ve formě freebetu. Výzvy se odehrávají každý týden a začínají 16. června 2024. Hráči se při účasti přidělují do rankingu s ostatními hráči. [1]",
+        "principle": "Hráči se přihlásí kliknutím na tlačítko \"Weź udział\" v hlavní tabulce SuperSocial, v sekci \"Obserwowani\", nebo v profilu \"Mój Social\" v sekci \"Wyzwania\". Po přihlášení se přidělí do rankingu. Každý týden se výzva odehrává a hráči získávají body podle typu výzvy. Po ukončení výzvy se hodnotí nejlepší tři místa v rankingu. [1]",
+        "features": [
+          "Tydenní výzvy",
+          "Ranking s ostatními hráči",
+          "Získávání bodů podle typu výzvy",
+          "Freebet jako výhra pro první tři místa",
+          "Přihlášení v hlavní tabulce nebo v profilu"
+        ],
+        "rewards": "Náhodné výhry ve formě freebetu. Výhry jsou přiřazovány podle místa v rankingu (první tři místa). Ceny nejsou konkrétně uvedeny. [1]",
+        "availability": "Trh: Super Social; Termín: každý týden, první výzva 16. června 2024; Platforma: webová aplikace SuperSocial (hlavní tabulka a profil) [1]",
+        "unknowns": "Zdroj tento údaj neuvádí: počet hráčů, konkrétní typy výzev, délka trvání výzvy, jak se výhry přiřazují, zda se výzvy opakují nebo zruší, jak se výsledky v rámci rankingu aktualizují.",
+        "language": "cs",
+        "sources": [
+          "https://superbet.pl/wiki/wyzwania"
+        ],
+        "titleCs": "WYZVANIA V SUPER SOCIAL",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-01",
+        "contest": {
+          "about": "Super Social organizuje tydenní rybalní výzvy, ve kterých hráči konkurují na základě získaných bodů. Cílem je získat nejvyšší postavení v rankingu a získat výhry ve formě freebetu. Výzvy se odehrávají každý týden a začínají 16. června 2024. Hráči se při účasti přidělují do rankingu s ostatními hráči. [1]",
+          "entry": "Bezplatná účast – hráči se přihlásí kliknutím na tlačítko \"Weź udział\" v hlavní tabulce nebo v profilu. Žádné podmínky nejsou uvedeny. [1]",
+          "scoring": "Vítězství je založeno na získání nejvyššího místa v rankingu. První tři místa v každé výzvě získají výhru. [1]",
+          "prizes": "Náhodné výhry ve formě freebetu. Výhry jsou přiřazovány podle místa v rankingu (první tři místa). Ceny nejsou konkrétně uvedeny. [1]",
+          "schedule": "Trh: Super Social; Termín: každý týden, první výzva 16. června 2024; Platforma: webová aplikace SuperSocial (hlavní tabulka a profil) [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "1 výzva týdně, každá výzva má různý formát (např. získání nejvíce bodů nebo nejvíce skopírovaných kuponů), účastníci se zúčastňují v rámci rankingu, počet hráčů není uveden [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Hráči se přihlásí kliknutím na tlačítko \"Weź udział\" v hlavní tabulce SuperSocial, v sekci \"Obserwowani\", nebo v profilu \"Mój Social\" v sekci \"Wyzwania\". Po přihlášení se přidělí do rankingu. Každý týden se výzva odehrává a hráči získávají body podle typu výzvy. Po ukončení výzvy se hodnotí nejlepší tři místa v rankingu. [1]"
+            },
+            {
+              "label": "Herní prvky",
+              "body": "Body získávají hráči podle typu výzvy (např. počet bodů, počet skopírovaných kuponů). Body se používají k hodnocení v rankingu. [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Bezplatná účast – hráči se přihlásí kliknutím na tlačítko \"Weź udział\" v hlavní tabulce nebo v profilu. Žádné podmínky nejsou uvedeny. [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Vítězství je založeno na získání nejvyššího místa v rankingu. První tři místa v každé výzvě získají výhru. [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Náhodné výhry ve formě freebetu. Výhry jsou přiřazovány podle místa v rankingu (první tři místa). Ceny nejsou konkrétně uvedeny. [1]"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Trh: Super Social; Termín: každý týden, první výzva 16. června 2024; Platforma: webová aplikace SuperSocial (hlavní tabulka a profil) [1]"
+            }
+          ],
+          "sections": {
+            "format": "1 výzva týdně, každá výzva má různý formát (např. získání nejvíce bodů nebo nejvíce skopírovaných kuponů), účastníci se zúčastňují v rámci rankingu, počet hráčů není uveden [1]",
+            "flow": "Hráči se přihlásí kliknutím na tlačítko \"Weź udział\" v hlavní tabulce SuperSocial, v sekci \"Obserwowani\", nebo v profilu \"Mój Social\" v sekci \"Wyzwania\". Po přihlášení se přidělí do rankingu. Každý týden se výzva odehrává a hráči získávají body podle typu výzvy. Po ukončení výzvy se hodnotí nejlepší tři místa v rankingu. [1]",
+            "elements": "Body získávají hráči podle typu výzvy (např. počet bodů, počet skopírovaných kuponů). Body se používají k hodnocení v rankingu. [1]",
+            "entry": "Bezplatná účast – hráči se přihlásí kliknutím na tlačítko \"Weź udział\" v hlavní tabulce nebo v profilu. Žádné podmínky nejsou uvedeny. [1]",
+            "victory": "Vítězství je založeno na získání nejvyššího místa v rankingu. První tři místa v každé výzvě získají výhru. [1]",
+            "prizes": "Náhodné výhry ve formě freebetu. Výhry jsou přiřazovány podle místa v rankingu (první tři místa). Ceny nejsou konkrétně uvedeny. [1]"
+          },
+          "source": "https://superbet.pl/wiki/wyzwania"
+        }
+      },
+      "sourceTitle": "WYZWANIA W SUPER SOCIAL",
+      "sourcePublished": null,
+      "sourceExcerpt": "Wyzwania to unikalna forma rywalizacji, w której uczestnicy konkurują ze sobą, aby znaleźć się na szczycie rankingu i",
+      "sourceHeadings": [
+        "Podejmij wyzwanie i dołącz do ekscytującej rywalizacji!"
+      ],
+      "media": [
+        {
+          "url": "https://superbet-content.freetls.fastly.net/assets/59c9ee05-acd2-4257-bfe0-c766f9ccb5f3.png",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://superbet.pl/wiki/wyzwania"
+        }
+      ]
+    },
+    {
+      "id": "7c11c6b94b695c5f8d77",
+      "company": "sisal",
+      "category": "komunita",
+      "title": "SisalTipster – sociální komunita zaměřená na sportovní informace",
+      "summary": "SisalTipster je nový editoriální projekt společnosti Sisal, který se zaměřuje na zábavu a sociální aspekty sportu. Projekt vznikl jako centrum pro sportovní komunitu, kde se mohou uživatelé se zájmem o sport setkávat, sdílet informace a získávat přehled o aktuálních událostech v sportu. Výhodou je, že se v rámci projektu objevují speciální formáty a nástroje, které umožňují interakci mezi členy komunity a testování znalostí. [1]",
+      "detail": "Uživatelé se mohou připojit k komunitě na Instagramu, kde najdou aktuální informace, statistiky, analýzy a zajímavé detaily o sportovních událostech. Komunita se zaměřuje na výběr základních sportovních událostí, jako jsou ligové utkání v Itálii (např. Serie A), a poskytuje různé pohledy na sportovní události – např. z hlediska analytika, historie, taktiky nebo fanatizmu. [1]",
+      "url": "https://www.sisal.it/news/sisal-lancia-sisaltipster-la-social-community-dedicata-allinformazione-sportiva",
+      "date": null,
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Změna veřejné stránky – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "SisalTipster je nový editoriální projekt společnosti Sisal, který se zaměřuje na zábavu a sociální aspekty sportu. Projekt vznikl jako centrum pro sportovní komunitu, kde se mohou uživatelé se zájmem o sport setkávat, sdílet informace a získávat přehled o aktuálních událostech v sportu. Výhodou je, že se v rámci projektu objevují speciální formáty a nástroje, které umožňují interakci mezi členy komunity a testování znalostí. [1]",
+        "principle": "Uživatelé se mohou připojit k komunitě na Instagramu, kde najdou aktuální informace, statistiky, analýzy a zajímavé detaily o sportovních událostech. Komunita se zaměřuje na výběr základních sportovních událostí, jako jsou ligové utkání v Itálii (např. Serie A), a poskytuje různé pohledy na sportovní události – např. z hlediska analytika, historie, taktiky nebo fanatizmu. [1]",
+        "features": [
+          "Přístup k aktuálním informacím o sportu",
+          "Analýzy a statistiky základních sportovních událostí",
+          "Různé pohledy na sport (analytik, historik, taktik, fanatik)",
+          "Sociální interakce mezi uživateli",
+          "Aktualizace na Instagramu"
+        ],
+        "rewards": "Zdroj tento údaj neuvádí",
+        "availability": "Itálie, přes sociální sítě (Instagram), dostupné od 18. března 2022, v rámci sezóny Serie A. [1]",
+        "unknowns": "Zdroj tento údaj neuvádí",
+        "language": "cs",
+        "sources": [
+          "https://www.sisal.it/news/sisal-lancia-sisaltipster-la-social-community-dedicata-allinformazione-sportiva"
+        ],
+        "titleCs": "SisalTipster – sociální komunita zaměřená na sportovní informace",
+        "categoryCs": "komunita",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-01",
+        "contest": {
+          "about": "SisalTipster je nový editoriální projekt společnosti Sisal, který se zaměřuje na zábavu a sociální aspekty sportu. Projekt vznikl jako centrum pro sportovní komunitu, kde se mohou uživatelé se zájmem o sport setkávat, sdílet informace a získávat přehled o aktuálních událostech v sportu. Výhodou je, že se v rámci projektu objevují speciální formáty a nástroje, které umožňují interakci mezi členy komunity a testování znalostí. [1]",
+          "entry": "Bezplatný přístup – uživatelé mohou připojit se k komunitě bez registrace nebo účastního procesu. Přístup je přes sociální sítě (Instagram). [1]",
+          "scoring": "Žádné vítězství nebo hodnocení nejsou součástí komunity. Neexistují soutěže nebo kritéria pro vyhodnocení výkonu. [1]",
+          "prizes": "Zdroj tento údaj neuvádí",
+          "schedule": "Itálie, přes sociální sítě (Instagram), dostupné od 18. března 2022, v rámci sezóny Serie A. [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "Sociální platforma s přístupem přes sociální sítě (např. Instagram), bez hracích pravidel, bez soutěží nebo výhry. [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Uživatelé se mohou připojit k komunitě na Instagramu, kde najdou aktuální informace, statistiky, analýzy a zajímavé detaily o sportovních událostech. Komunita se zaměřuje na výběr základních sportovních událostí, jako jsou ligové utkání v Itálii (např. Serie A), a poskytuje různé pohledy na sportovní události – např. z hlediska analytika, historie, taktiky nebo fanatizmu. [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Bezplatný přístup – uživatelé mohou připojit se k komunitě bez registrace nebo účastního procesu. Přístup je přes sociální sítě (Instagram). [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Žádné vítězství nebo hodnocení nejsou součástí komunity. Neexistují soutěže nebo kritéria pro vyhodnocení výkonu. [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Itálie, přes sociální sítě (Instagram), dostupné od 18. března 2022, v rámci sezóny Serie A. [1]"
+            }
+          ],
+          "sections": {},
+          "source": "https://www.sisal.it/news/sisal-lancia-sisaltipster-la-social-community-dedicata-allinformazione-sportiva"
+        }
+      },
+      "sourceTitle": "Sisal lancia SisalTipster, la social community dedicata all’informazione sportiva",
+      "sourcePublished": "2022-03-28",
+      "sourceExcerpt": "",
+      "sourceHeadings": [],
+      "media": []
+    },
+    {
+      "id": "a57b629db1adfdbf358f",
+      "company": "draftkings",
+      "category": "soutez",
+      "title": "Pravidla pro výdělek při rovnosti v King of the Court – DraftKings",
+      "summary": "DraftKings při své soutěži King of the Court zavedl nové pravidla pro rozdělení bonusových výher, pokud se více NBA hráčů rovná v celkovém počtu bodů, případů a předávání. V případě rovnosti se celkový výhodný výhodný fond ve výšce 1 milionu dolarů rozdělí rovnoměrně mezi všech rovných hráčů. Každý z těchto fondů je pak rozdělen rovnoměrně mezi hráče, kteří si vybrali konkrétního hráče. Tím se může lišit výše výdělku pro různé hráče, pokud se liší počet hráčů, kteří si vybrali konkrétního hráče. [1]",
+      "detail": "Pokud se více hráčů rovná v celkovém počtu bodů, případů a předávání, celkový fond ve výšce 1 milionu dolarů se rozdělí rovnoměrně mezi každého z rovných hráčů. Každý z těchto fondů se pak rozdělí rovnoměrně mezi všech hráčů, kteří si vybrali konkrétního hráče. Výdělek je zaokrouhlen na celé dolarové hodnoty podle pravidel soutěže. Pokud se například dva hráči rovnají, každý z nich získá fond ve výšce 500 000 dolarů, který se pak rozdělí podle počtu hráčů, kteří si vybrali daného hráče. [1]",
+      "url": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule",
+      "date": "2026-12-01",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/f3de7a5545ec4cbd4c334b.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule/",
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "DraftKings při své soutěži King of the Court zavedl nové pravidla pro rozdělení bonusových výher, pokud se více NBA hráčů rovná v celkovém počtu bodů, případů a předávání. V případě rovnosti se celkový výhodný výhodný fond ve výšce 1 milionu dolarů rozdělí rovnoměrně mezi všech rovných hráčů. Každý z těchto fondů je pak rozdělen rovnoměrně mezi hráče, kteří si vybrali konkrétního hráče. Tím se může lišit výše výdělku pro různé hráče, pokud se liší počet hráčů, kteří si vybrali konkrétního hráče. [1]",
+        "principle": "Pokud se více hráčů rovná v celkovém počtu bodů, případů a předávání, celkový fond ve výšce 1 milionu dolarů se rozdělí rovnoměrně mezi každého z rovných hráčů. Každý z těchto fondů se pak rozdělí rovnoměrně mezi všech hráčů, kteří si vybrali konkrétního hráče. Výdělek je zaokrouhlen na celé dolarové hodnoty podle pravidel soutěže. Pokud se například dva hráči rovnají, každý z nich získá fond ve výšce 500 000 dolarů, který se pak rozdělí podle počtu hráčů, kteří si vybrali daného hráče. [1]",
+        "features": [
+          "Rozdělení výhodného fondu mezi rovné hráče",
+          "Rozdělení výdělku podle počtu hráčů, kteří si vybrali konkrétního hráče",
+          "Výdělek je zaokrouhlen na celé dolarové hodnoty",
+          "Výhru získává i při neúspěšném výsledku výhry",
+          "Výdělek je nevyplácený a nezahrnuje výhru z výhry výhry",
+          "Výdělek je připraven za 72 pracovních hodin a vyprší za 7 dní"
+        ],
+        "rewards": "Každý z rovných hráčů získá část výhodného fondu ve výšce 500 000 USD (pokud se dva rovnají), která se pak rozdělí mezi hráče, kteří si vybrali konkrétního hráče. Výše výdělku závisí na počtu hráčů, kteří si vybrali daného hráče. [1]",
+        "availability": "Periodicky, na stránce DraftKings Sportsbook se nachází aktuální nabídka a podmínky. [1]",
+        "unknowns": "Zdroj tento údaj neuvádí: celkový počet soutěží, konkrétní dny, počet hráčů, které mohou být v rovnosti, nebo přesný výsledek výhry pro konkrétní den.",
+        "language": "cs",
+        "sources": [
+          "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule"
+        ],
+        "titleCs": "Pravidla pro výdělek při rovnosti v King of the Court – DraftKings",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-01",
+        "contest": {
+          "about": "DraftKings při své soutěži King of the Court zavedl nové pravidla pro rozdělení bonusových výher, pokud se více NBA hráčů rovná v celkovém počtu bodů, případů a předávání. V případě rovnosti se celkový výhodný výhodný fond ve výšce 1 milionu dolarů rozdělí rovnoměrně mezi všech rovných hráčů. Každý z těchto fondů je pak rozdělen rovnoměrně mezi hráče, kteří si vybrali konkrétního hráče. Tím se může lišit výše výdělku pro různé hráče, pokud se liší počet hráčů, kteří si vybrali konkrétního hráče. [1]",
+          "entry": "Základní výška výhry je 5 USD. Hráč musí vybrat předhodnotu NBA hráče pomocí kódu pro soutěž. Výhru získává i při neúspěšném výsledku výhry, pokud hráč získává pozici King of the Court. [1]",
+          "scoring": "Hráč získává pozici King of the Court, pokud dosáhne nejvyššího celkového počtu bodů, případů a předávání. Výhru získává i při neúspěšném výsledku výhry, pokud je vybrán jako jediný hráč s nejvyšším celkovým počtem. [1]",
+          "prizes": "Každý z rovných hráčů získá část výhodného fondu ve výšce 500 000 USD (pokud se dva rovnají), která se pak rozdělí mezi hráče, kteří si vybrali konkrétního hráče. Výše výdělku závisí na počtu hráčů, kteří si vybrali daného hráče. [1]",
+          "schedule": "Periodicky, na stránce DraftKings Sportsbook se nachází aktuální nabídka a podmínky. [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "1 hráč, 1 den, 1 soutěž, 1 výhodný fond [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Pokud se více hráčů rovná v celkovém počtu bodů, případů a předávání, celkový fond ve výšce 1 milionu dolarů se rozdělí rovnoměrně mezi každého z rovných hráčů. Každý z těchto fondů se pak rozdělí rovnoměrně mezi všech hráčů, kteří si vybrali konkrétního hráče. Výdělek je zaokrouhlen na celé dolarové hodnoty podle pravidel soutěže. Pokud se například dva hráči rovnají, každý z nich získá fond ve výšce 500 000 dolarů, který se pak rozdělí podle počtu hráčů, kteří si vybrali daného hráče. [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Základní výška výhry je 5 USD. Hráč musí vybrat předhodnotu NBA hráče pomocí kódu pro soutěž. Výhru získává i při neúspěšném výsledku výhry, pokud hráč získává pozici King of the Court. [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Hráč získává pozici King of the Court, pokud dosáhne nejvyššího celkového počtu bodů, případů a předávání. Výhru získává i při neúspěšném výsledku výhry, pokud je vybrán jako jediný hráč s nejvyšším celkovým počtem. [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Každý z rovných hráčů získá část výhodného fondu ve výšce 500 000 USD (pokud se dva rovnají), která se pak rozdělí mezi hráče, kteří si vybrali konkrétního hráče. Výše výdělku závisí na počtu hráčů, kteří si vybrali daného hráče. [1]"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Periodicky, na stránce DraftKings Sportsbook se nachází aktuální nabídka a podmínky. [1]"
+            }
+          ],
+          "sections": {
+            "format": "1 hráč, 1 den, 1 soutěž, 1 výhodný fond [1]",
+            "flow": "Pokud se více hráčů rovná v celkovém počtu bodů, případů a předávání, celkový fond ve výšce 1 milionu dolarů se rozdělí rovnoměrně mezi každého z rovných hráčů. Každý z těchto fondů se pak rozdělí rovnoměrně mezi všech hráčů, kteří si vybrali konkrétního hráče. Výdělek je zaokrouhlen na celé dolarové hodnoty podle pravidel soutěže. Pokud se například dva hráči rovnají, každý z nich získá fond ve výšce 500 000 dolarů, který se pak rozdělí podle počtu hráčů, kteří si vybrali daného hráče. [1]",
+            "elements": "Zdroj tento údaj neuvádí.",
+            "entry": "Základní výška výhry je 5 USD. Hráč musí vybrat předhodnotu NBA hráče pomocí kódu pro soutěž. Výhru získává i při neúspěšném výsledku výhry, pokud hráč získává pozici King of the Court. [1]",
+            "victory": "Hráč získává pozici King of the Court, pokud dosáhne nejvyššího celkového počtu bodů, případů a předávání. Výhru získává i při neúspěšném výsledku výhry, pokud je vybrán jako jediný hráč s nejvyšším celkovým počtem. [1]",
+            "prizes": "Každý z rovných hráčů získá část výhodného fondu ve výšce 500 000 USD (pokud se dva rovnají), která se pak rozdělí mezi hráče, kteří si vybrali konkrétního hráče. Výše výdělku závisí na počtu hráčů, kteří si vybrali daného hráče. [1]"
+          },
+          "source": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule"
+        }
+      },
+      "sourceTitle": "DraftKings King of the Court Tie Rule: How Bonus Bet Payouts Work",
+      "sourcePublished": "2026-12-01",
+      "sourceExcerpt": "DraftKings is changing how King of the Court Bonus Bets are distributed when multiple NBA players tie for",
+      "sourceHeadings": [
+        "How does the new King of the Court tie rule work?",
+        "King of the Court tie payout example",
+        "How is the new tie rule different?",
+        "What is DraftKings King of the Court?",
+        "King of the Court tie rule FAQ",
+        "Do all customers receive the same payout when players tie?",
+        "What happens if three or more players tie?",
+        "Does my player prop bet need to win to receive a share?"
+      ],
+      "media": [
+        {
+          "url": "https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10201.png",
+          "label": "IND",
+          "kind": "image",
+          "source": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule/"
+        },
+        {
+          "url": "https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10192.png",
+          "label": "CLE",
+          "kind": "image",
+          "source": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule/"
+        },
+        {
+          "url": "https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/draftkings.svg",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule/"
+        },
+        {
+          "url": "https://dknetwork.draftkings.com/wp-content/uploads/steve-buchanan.jpg?w=150&h=150&crop=1",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule/"
+        },
+        {
+          "url": "https://dknetwork.draftkings.com/wp-content/uploads/2026/10/GettyImages-2299406188.jpg",
+          "label": "Titulní obrázek článku (nemusí jít o screenshot aplikace)",
+          "kind": "cover",
+          "source": "https://dknetwork.draftkings.com/2026/12/01/draftkings-king-of-the-court-tie-rule/"
+        }
+      ]
+    },
+    {
+      "id": "7e6cfbf3531f52eb5455",
+      "company": "draftkings",
+      "category": "soutez",
+      "title": "DraftKings Rewards Insider: Vše, co potřebujete vždy v prosinci 2026",
+      "summary": "DraftKings Rewards připravuje v prosinci 2026 řadu akcí pro členy svého programu, včetně prodejních akcí, zákaznických výhod a výherních soutěží. Zákazníci mohou využít 20 % slevy na vybrané kategorie dárek, zdarma přepravu na všechny objednávky a získat možnost výhry výše 1 milionu Crown Cash. Program využívá systém Crown Cash, který se získává při hře v CASHINGO a jiných hrách, a je zároveň součástí většího rozsahu soutěží, jako je Holidays on the House. [1]",
+      "detail": "Zákazníci mohou využít akce v rámci prosince 2026 – 20 % sleva na dávky a zdarma přeprava. V rámci programu Holidays on the House se každý týden objeví tajná výhoda (mystery bonus), která se získá při dosažení minimálního výše výherních hraček. Každý zákazník má možnost získat 1 vstup do výhry 1 milionu Crown Cash při registraci, a navíc získává vstupy za každé 5 dolarů výherních hraček na sloty a za každé 25 dolarů na ne-sloty. Výhry se odehrávají každý týden až do 3. ledna 2027, s celkovým výherním příjmem 1 milionu Crown Cash. [1]",
+      "url": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026",
+      "date": null,
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Změna veřejné stránky – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/8d3dc49616e1138050ec11.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026/",
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "DraftKings Rewards připravuje v prosinci 2026 řadu akcí pro členy svého programu, včetně prodejních akcí, zákaznických výhod a výherních soutěží. Zákazníci mohou využít 20 % slevy na vybrané kategorie dárek, zdarma přepravu na všechny objednávky a získat možnost výhry výše 1 milionu Crown Cash. Program využívá systém Crown Cash, který se získává při hře v CASHINGO a jiných hrách, a je zároveň součástí většího rozsahu soutěží, jako je Holidays on the House. [1]",
+        "principle": "Zákazníci mohou využít akce v rámci prosince 2026 – 20 % sleva na dávky a zdarma přeprava. V rámci programu Holidays on the House se každý týden objeví tajná výhoda (mystery bonus), která se získá při dosažení minimálního výše výherních hraček. Každý zákazník má možnost získat 1 vstup do výhry 1 milionu Crown Cash při registraci, a navíc získává vstupy za každé 5 dolarů výherních hraček na sloty a za každé 25 dolarů na ne-sloty. Výhry se odehrávají každý týden až do 3. ledna 2027, s celkovým výherním příjmem 1 milionu Crown Cash. [1]",
+        "features": [
+          "20 % sleva na dávky (8–10. prosince)",
+          "Zdarma přeprava na všechny objednávky (15. prosince)",
+          "Získání Crown Cash s výhodou pro členy Silver, Gold, Diamond a Onyx",
+          "Holidays on the House – tajné výhry, týdenní výhry, výhry 1 milionu Crown Cash",
+          "Získání vstupů do výher za každé 5 dolarů na sloty a 25 dolarů na ne-sloty",
+          "Zákazníkům je umožněno získat až 21 000 vstupů do výher",
+          "Výhry jsou nevyplácené a získávají se jako Crown Cash nebo cestovní balíky"
+        ],
+        "rewards": "Zdroj tento údaj neuvádí.",
+        "availability": "USA, v oblastech CT, MI, NJ, PA, WV. Aktivní od 23.11.2026 do 3.1.2027. Všechny akce jsou dostupné na shopdraftkings.com a casino.draftkings.com. [1]",
+        "unknowns": "Zdroj tento údaj neuvádí: konkrétní počet hraní, přesná časová úložka pro každý výherní příjem, přesný rozsah hraní, které jsou povoleny pro výhry.",
+        "language": "cs",
+        "sources": [
+          "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026"
+        ],
+        "titleCs": "DraftKings Rewards Insider: Vše, co potřebujete vždy v prosinci 2026",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-01",
+        "contest": {
+          "about": "DraftKings Rewards připravuje v prosinci 2026 řadu akcí pro členy svého programu, včetně prodejních akcí, zákaznických výhod a výherních soutěží. Zákazníci mohou využít 20 % slevy na vybrané kategorie dárek, zdarma přepravu na všechny objednávky a získat možnost výhry výše 1 milionu Crown Cash. Program využívá systém Crown Cash, který se získává při hře v CASHINGO a jiných hrách, a je zároveň součástí většího rozsahu soutěží, jako je Holidays on the House. [1]",
+          "entry": "Bezplatná účast – zákazníci musí zvolit opt-in na stránce Promos. Pro vstupy na výhry je potřeba aktivní účet v DraftKings Casino. Zákazníci mohou získat až 21 000 vstupů za celý období, s maximálními 3 500 vstupů za každý týden. [1]",
+          "scoring": "Výhry se odehrávají každý týden (11.12, 13.12, 20.12, 27.12, 3.1.2027) a výherní příjem 1 milionu Crown Cash se rozdělí na konci období. Výhry jsou nevyplácené a získávají se jako Crown Cash nebo cestovní balíky. [1]",
+          "prizes": "Zdroj tento údaj neuvádí.",
+          "schedule": "USA, v oblastech CT, MI, NJ, PA, WV. Aktivní od 23.11.2026 do 3.1.2027. Všechny akce jsou dostupné na shopdraftkings.com a casino.draftkings.com. [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "2 akce: 1. 20 % sleva na vybrané kategorie dárek (8–10. prosince), 2. zdarma přeprava na všechny objednávky (15. prosince). Soutěže probíhají v rámci Holiday on the House, s výhrami každý týden a celkovým výherním příjemem 1 milionu Crown Cash. [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Zákazníci mohou využít akce v rámci prosince 2026 – 20 % sleva na dávky a zdarma přeprava. V rámci programu Holidays on the House se každý týden objeví tajná výhoda (mystery bonus), která se získá při dosažení minimálního výše výherních hraček. Každý zákazník má možnost získat 1 vstup do výhry 1 milionu Crown Cash při registraci, a navíc získává vstupy za každé 5 dolarů výherních hraček na sloty a za každé 25 dolarů na ne-sloty. Výhry se odehrávají každý týden až do 3. ledna 2027, s celkovým výherním příjmem 1 milionu Crown Cash. [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Bezplatná účast – zákazníci musí zvolit opt-in na stránce Promos. Pro vstupy na výhry je potřeba aktivní účet v DraftKings Casino. Zákazníci mohou získat až 21 000 vstupů za celý období, s maximálními 3 500 vstupů za každý týden. [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Výhry se odehrávají každý týden (11.12, 13.12, 20.12, 27.12, 3.1.2027) a výherní příjem 1 milionu Crown Cash se rozdělí na konci období. Výhry jsou nevyplácené a získávají se jako Crown Cash nebo cestovní balíky. [1]"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "USA, v oblastech CT, MI, NJ, PA, WV. Aktivní od 23.11.2026 do 3.1.2027. Všechny akce jsou dostupné na shopdraftkings.com a casino.draftkings.com. [1]"
+            }
+          ],
+          "sections": {
+            "format": "2 akce: 1. 20 % sleva na vybrané kategorie dárek (8–10. prosince), 2. zdarma přeprava na všechny objednávky (15. prosince). Soutěže probíhají v rámci Holiday on the House, s výhrami každý týden a celkovým výherním příjemem 1 milionu Crown Cash. [1]",
+            "flow": "Zákazníci mohou využít akce v rámci prosince 2026 – 20 % sleva na dávky a zdarma přeprava. V rámci programu Holidays on the House se každý týden objeví tajná výhoda (mystery bonus), která se získá při dosažení minimálního výše výherních hraček. Každý zákazník má možnost získat 1 vstup do výhry 1 milionu Crown Cash při registraci, a navíc získává vstupy za každé 5 dolarů výherních hraček na sloty a za každé 25 dolarů na ne-sloty. Výhry se odehrávají každý týden až do 3. ledna 2027, s celkovým výherním příjmem 1 milionu Crown Cash. [1]",
+            "elements": "Zdroj tento údaj neuvádí.",
+            "entry": "Bezplatná účast – zákazníci musí zvolit opt-in na stránce Promos. Pro vstupy na výhry je potřeba aktivní účet v DraftKings Casino. Zákazníci mohou získat až 21 000 vstupů za celý období, s maximálními 3 500 vstupů za každý týden. [1]",
+            "victory": "Výhry se odehrávají každý týden (11.12, 13.12, 20.12, 27.12, 3.1.2027) a výherní příjem 1 milionu Crown Cash se rozdělí na konci období. Výhry jsou nevyplácené a získávají se jako Crown Cash nebo cestovní balíky. [1]",
+            "prizes": "Zdroj tento údaj neuvádí."
+          },
+          "source": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026"
+        }
+      },
+      "sourceTitle": "DraftKings Rewards Insider: Everything You Need to Know in December 2026",
+      "sourcePublished": "2026-11-30",
+      "sourceExcerpt": "The final month of 2026 is already upon us, which means more sales and boosts are in store",
+      "sourceHeadings": [
+        "DraftKings Shop",
+        "Crown Cash Boosts",
+        "DraftKings Sportsbook Retail Locations",
+        "Picks, Analysis, Betting Tools and more!",
+        "Stay Up To Date On DraftKings Rewards",
+        "Find DraftKings Rewards on Social!",
+        "Crown Cash Boost Terms and Conditions",
+        "One Million in Crown Cash Sweepstakes Terms"
+      ],
+      "media": [
+        {
+          "url": "https://dknetwork.draftkings.com/wp-content/uploads/2026/11/Snappy_Top-Banner_Diamond.png",
+          "label": "Titulní obrázek článku (nemusí jít o screenshot aplikace)",
+          "kind": "cover",
+          "source": "https://dknetwork.draftkings.com/2026/11/30/draftkings-rewards-insider-everything-you-need-to-know-in-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "7076e85db2ebcdfed199",
+      "company": "draftkings",
+      "category": "soutez",
+      "title": "Nejlepší tipy na hero world challenge 2026 na DraftKings Sportsbook",
+      "summary": "Artikel obsahuje analýzu nejlepších tipů na soutěž Hero World Challenge 2026 na platformě DraftKings Sportsbook. Základní informace o turnaji, účasti hráčů jako je Cameron Young a Hideki Matsuyama, včetně jejich výkonnosti na trase Albany Golf Course. Text uvádí detailní hodnocení hráčů podle statistik, minulých výsledků a vlastností trasy. Výsledky jsou zaměřeny na tipy na top-5 nebo top-10 účastníků s příslušnými výdělkovými cenami (pravděpodobností). [1]",
+      "detail": "Turnaj se odehrává na Albany Golf Course v Bahamách. Ernie Els navrhl trasy, která byla využita od roku 2015. Turnaj je neoficiální PGA TOUR event bez kótu. Tiger Woods se vrátí do soutěže a bude hrát. Hráči se připravují na soutěž, kde se zaměřují na výkonnost na trase. Analyzují výkonnost hráčů v minulosti a aktuální statistiky. Dva tipy jsou navrženy: Cameron Young na top-5 (výdělek +166), Hideki Matsuyama na top-10 (výdělek -118). [1]",
+      "url": "https://dknetwork.draftkings.com/2026/12/01/2026-hero-world-challenge-picks-golf-best-bets-on-draftkings-sportsbook",
+      "date": "2026-12-01",
+      "detected": "2026-12-01",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/7ff7f4112c8917deb31d09.png",
+      "screenshotDate": "2026-12-01",
+      "screenshotSource": "https://dknetwork.draftkings.com/2026/12/01/2026-hero-world-challenge-picks-golf-best-bets-on-draftkings-sportsbook/",
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-01",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "Artikel obsahuje analýzu nejlepších tipů na soutěž Hero World Challenge 2026 na platformě DraftKings Sportsbook. Základní informace o turnaji, účasti hráčů jako je Cameron Young a Hideki Matsuyama, včetně jejich výkonnosti na trase Albany Golf Course. Text uvádí detailní hodnocení hráčů podle statistik, minulých výsledků a vlastností trasy. Výsledky jsou zaměřeny na tipy na top-5 nebo top-10 účastníků s příslušnými výdělkovými cenami (pravděpodobností). [1]",
+        "principle": "Turnaj se odehrává na Albany Golf Course v Bahamách. Ernie Els navrhl trasy, která byla využita od roku 2015. Turnaj je neoficiální PGA TOUR event bez kótu. Tiger Woods se vrátí do soutěže a bude hrát. Hráči se připravují na soutěž, kde se zaměřují na výkonnost na trase. Analyzují výkonnost hráčů v minulosti a aktuální statistiky. Dva tipy jsou navrženy: Cameron Young na top-5 (výdělek +166), Hideki Matsuyama na top-10 (výdělek -118). [1]",
+        "features": [
+          "neoficiální PGA TOUR turnaj",
+          "bez kótu",
+          "Tiger Woods jako host",
+          "výhry na trase Albany",
+          "analýza hráčů podle statistik",
+          "výdělky tipů na top-5 a top-10",
+          "výkonnost na trase s Bermuda greens",
+          "výkonnost na par 5",
+          "výkonnost v více základních kategoriích"
+        ],
+        "rewards": "Zdroj tento údaj neuvádí",
+        "availability": "Bahamy, 2026, na platformě DraftKings Sportsbook [1]",
+        "unknowns": "Délka turnaje, konkrétní termín startu, celkový počet hráčů, výsledky z minulých let, přesná hodnota výdělku, přesná délka trasy, způsob výběru hráčů, způsob výběru kótu (neexistuje), přesná hodnota průměru výsledků, výsledky výkonnosti na trase.",
+        "language": "cs",
+        "sources": [
+          "https://dknetwork.draftkings.com/2026/12/01/2026-hero-world-challenge-picks-golf-best-bets-on-draftkings-sportsbook"
+        ],
+        "titleCs": "Nejlepší tipy na hero world challenge 2026 na DraftKings Sportsbook",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-01",
+        "contest": {
+          "about": "Artikel obsahuje analýzu nejlepších tipů na soutěž Hero World Challenge 2026 na platformě DraftKings Sportsbook. Základní informace o turnaji, účasti hráčů jako je Cameron Young a Hideki Matsuyama, včetně jejich výkonnosti na trase Albany Golf Course. Text uvádí detailní hodnocení hráčů podle statistik, minulých výsledků a vlastností trasy. Výsledky jsou zaměřeny na tipy na top-5 nebo top-10 účastníků s příslušnými výdělkovými cenami (pravděpodobností). [1]",
+          "entry": "Zdroj tento údaj neuvádí",
+          "scoring": "Vítězství se nepředpokládá jako konkrétní výsledek, ale jako úspěšné dokončení výsledku (top-5 nebo top-10). Výhry se nevyhodnocují jako finální výsledek, ale jako úspěch v pravidlech tipu. [1]",
+          "prizes": "Zdroj tento údaj neuvádí",
+          "schedule": "Bahamy, 2026, na platformě DraftKings Sportsbook [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "18 hráčů (20-man field), 1 kol, délka turnaje neuváděna [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Turnaj se odehrává na Albany Golf Course v Bahamách. Ernie Els navrhl trasy, která byla využita od roku 2015. Turnaj je neoficiální PGA TOUR event bez kótu. Tiger Woods se vrátí do soutěže a bude hrát. Hráči se připravují na soutěž, kde se zaměřují na výkonnost na trase. Analyzují výkonnost hráčů v minulosti a aktuální statistiky. Dva tipy jsou navrženy: Cameron Young na top-5 (výdělek +166), Hideki Matsuyama na top-10 (výdělek -118). [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Vítězství se nepředpokládá jako konkrétní výsledek, ale jako úspěšné dokončení výsledku (top-5 nebo top-10). Výhry se nevyhodnocují jako finální výsledek, ale jako úspěch v pravidlech tipu. [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Bahamy, 2026, na platformě DraftKings Sportsbook [1]"
+            }
+          ],
+          "sections": {
+            "format": "18 hráčů (20-man field), 1 kol, délka turnaje neuváděna [1]",
+            "flow": "Turnaj se odehrává na Albany Golf Course v Bahamách. Ernie Els navrhl trasy, která byla využita od roku 2015. Turnaj je neoficiální PGA TOUR event bez kótu. Tiger Woods se vrátí do soutěže a bude hrát. Hráči se připravují na soutěž, kde se zaměřují na výkonnost na trase. Analyzují výkonnost hráčů v minulosti a aktuální statistiky. Dva tipy jsou navrženy: Cameron Young na top-5 (výdělek +166), Hideki Matsuyama na top-10 (výdělek -118). [1]",
+            "elements": "Zdroj tento údaj neuvádí.",
+            "entry": "Zdroj tento údaj neuvádí",
+            "victory": "Vítězství se nepředpokládá jako konkrétní výsledek, ale jako úspěšné dokončení výsledku (top-5 nebo top-10). Výhry se nevyhodnocují jako finální výsledek, ale jako úspěch v pravidlech tipu. [1]",
+            "prizes": "Zdroj tento údaj neuvádí"
+          },
+          "source": "https://dknetwork.draftkings.com/2026/12/01/2026-hero-world-challenge-picks-golf-best-bets-on-draftkings-sportsbook"
+        }
+      },
+      "sourceTitle": "2026 Hero World Challenge Picks: Golf Best Bets on DraftKings Sportsbook",
+      "sourcePublished": "2026-12-01",
+      "sourceExcerpt": "The Hero World Challenge will be played at Albany Golf Course (par 72, 7,449 yards, Bermuda greens) in",
+      "sourceHeadings": [
+        "Best Bets for the 2026 Hero World Challenge",
+        "Cameron Young for a top-five finish including ties (+166)",
+        "Hideki Matsuyama for a top-10 finish including ties (-118)"
+      ],
+      "media": [
+        {
+          "url": "https://dknetwork.draftkings.com/wp-content/uploads/Head-Avi-5.jpg?w=150&h=150&crop=1",
+          "label": "Obrázek publikovaný ve zdroji",
+          "kind": "image",
+          "source": "https://dknetwork.draftkings.com/2026/12/01/2026-hero-world-challenge-picks-golf-best-bets-on-draftkings-sportsbook/"
+        },
+        {
+          "url": "https://dknetwork.draftkings.com/wp-content/uploads/GettyImages-2266347645.jpg",
+          "label": "Titulní obrázek článku (nemusí jít o screenshot aplikace)",
+          "kind": "cover",
+          "source": "https://dknetwork.draftkings.com/2026/12/01/2026-hero-world-challenge-picks-golf-best-bets-on-draftkings-sportsbook/"
+        }
+      ]
     }
   ],
   "updated": "2026-12-01",
@@ -2554,17 +3082,22 @@
         "3606e11c6b69f250edae",
         "66e329620cbcdad6d728",
         "eba8c6d6ad58228044b5",
-        "b91a3bba87d19ed1b47f"
+        "b91a3bba87d19ed1b47f",
+        "2d7d63a296655fe37d76",
+        "7c11c6b94b695c5f8d77",
+        "a57b629db1adfdbf358f",
+        "7e6cfbf3531f52eb5455",
+        "7076e85db2ebcdfed199"
       ],
       "candidateIds": [
-        "28e497ff824f35701afe",
-        "eba8c6d6ad58228044b5",
-        "b91a3bba87d19ed1b47f"
+        "2d7d63a296655fe37d76",
+        "7c11c6b94b695c5f8d77",
+        "a57b629db1adfdbf358f",
+        "7e6cfbf3531f52eb5455",
+        "7076e85db2ebcdfed199"
       ],
       "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
       "errors": [
-        "superbet: https://superbet.pl/wiki/wyzwania – Stránka neposkytla čitelný veřejný obsah ani po vykreslení",
-        "superbet: https://superbet.ro/wiki/provocarea-101-betbuilder-23112026 – Stránka neposkytla čitelný veřejný obsah ani po vykreslení",
         "sisal: https://www.sisal.it/bonus/special-game-time-escape – Error",
         "draftkings: https://www.draftkings.com/leagues/ – Vykreslení stránky nebylo dostupné",
         "draftkings: https://sportsbook.draftkings.com/pools – Vykreslení stránky nebylo dostupné",
@@ -2573,9 +3106,9 @@
       "coverage": {
         "superbet": {
           "checked": 4,
-          "available": 2,
-          "failed": 2,
-          "candidates": 40
+          "available": 4,
+          "failed": 0,
+          "candidates": 41
         },
         "betano": {
           "checked": 6,
@@ -2599,7 +3132,7 @@
           "checked": 4,
           "available": 2,
           "failed": 2,
-          "candidates": 1
+          "candidates": 3
         },
         "sts": {
           "checked": 3,
@@ -2623,11 +3156,11 @@
       "pendingCount": 1,
       "evidence": {
         "attempted": 20,
-        "enriched": 2,
-        "screenshots": 0,
-        "media": 0,
+        "enriched": 5,
+        "screenshots": 3,
+        "media": 9,
         "unavailable": 1,
-        "published": 2,
+        "published": 5,
         "rejected": 0,
         "pending": 1
       }
@@ -2684,11 +3217,11 @@
   ],
   "evidenceStats": {
     "attempted": 20,
-    "enriched": 2,
-    "screenshots": 0,
-    "media": 0,
+    "enriched": 5,
+    "screenshots": 3,
+    "media": 9,
     "unavailable": 1,
-    "published": 2,
+    "published": 5,
     "rejected": 0,
     "pending": 1
   },
