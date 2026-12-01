@@ -20,7 +20,7 @@ SOURCES={
  'sky':{'pages':['https://www.skysports.com/games','https://super6.skysports.com/']},
 }
 WORDS={'komunita':r'community|social|supersocial|bet feed|tipster|friends|mates|społecz|gracze typuj|comunit|comunid|κοινότ|feed|komunit', 'soutez':r'contest|challenge|tournament|competition|trivia|mini.?league|pool[s]?\b|super 6|super6|quiz|fantasy|leaderboard|ranking|wizjoner|maraton|wyzwan|turniej|soutěž|tipovac|torne|concor|sfid|διαγωνισ|kvíz', 'bonus':r'bonus|reward|loyalty|free.?bet|promotion|cashback|winbooster|bonuseria|odměn|premi[ao]|promoc|ofert|odds boost|prize boost|the assist|επιβράβ'}
-EXCLUDE=r'fantasy advice|fantasy football|start or sit|start/sit|must.start|running back picks|sports betting news|reklamacja promocji|notizie di social gaming|privacy|cookie|responsible gambling|safer gambling|anti.money|terms of use|sponsorship|job vacancy|financial results|investor relations|deposit method|withdrawal method|betting tips|match preview|predictions for|odds for'
+EXCLUDE=r'fantasy basketball|fantasy baseball|fantasy hockey|DFS targets|power rankings|fantasy picks|fantasy advice|fantasy football|start or sit|start/sit|must.start|running back picks|sports betting news|reklamacja promocji|notizie di social gaming|privacy|cookie|responsible gambling|safer gambling|anti.money|terms of use|sponsorship|job vacancy|financial results|investor relations|deposit method|withdrawal method|betting tips|match preview|predictions for|odds for'
 SESSION=requests.Session();SESSION.headers['User-Agent']='PublicSourceResearchMonitor/1.0'
 now=datetime.now(timezone.utc); today=now.date().isoformat(); start=(now.date()-timedelta(days=7)).isoformat()
 errors=[]
@@ -79,7 +79,8 @@ def translate(title,body,cat):
  except Exception:return fallback
 def main():
  data=json.loads(DATA.read_text());state=json.loads(STATE.read_text()) if STATE.exists() else {};first=not STATE.exists();current=[]
- existing={n['id'] for n in data['items']}; known_urls={(n['company'],norm(n['url'])) for n in data['items']};initialized=set(state.get('initialized',[]));old=state.get('pages',{});new=dict(old)
+ pending=data.setdefault('pending',[]); all_items=data['items']+pending; evidence={}
+ existing={n['id'] for n in all_items}; known_urls={(n['company'],norm(n['url'])) for n in all_items};initialized=set(state.get('initialized',[]));old=state.get('pages',{});new=dict(old)
  for co,cfg in SOURCES.items():
   candidates={};healthy=False
   for base in cfg.get('zendesk',[]):
@@ -107,10 +108,11 @@ def main():
    if not (changed or fresh or discovered):continue
    nid=hashlib.sha256((k+'|'+fingerprint).encode()).hexdigest()[:20]
    if nid in existing or (not changed and (co,url) in known_urls):continue
-   title,summary,detail=translate(a['title'],body,cat)
+   title=a['title'];summary='';detail=''
    kind='Změna veřejné stránky – k ověření' if changed else 'Nově nalezený článek – k ověření'
    item=dict(id=nid,company=co,category=cat,title=title,summary=summary,detail=detail,url=url,date=a['published'] if fresh and not changed else None,detected=today,baseline=False,kind=kind,source='Veřejný zdroj',confidence='Automaticky zachycený kandidát; datum vydání produktu neověřeno',screenshot=None)
-   data['items'].append(item);current.append(item);existing.add(nid)
+   pending.append(item);current.append(item);existing.add(nid)
+   evidence[nid]={'title':a['title'],'text':body[:12000],'published':a['published'],'excerpt':'','headings':[],'media':[]}
   initialized.add(co)
  targets=current+[n for n in data['items'] if not n.get('screenshot') and n not in current]
  # Public repository: do not republish third-party screenshots by default.
@@ -122,10 +124,11 @@ def main():
     for n in targets[:24]:screenshot(browser,n)
     browser.close()
   except Exception as e:errors.append('Screenshoty: '+type(e).__name__)
- report={'start':start,'end':today,'ids':[n['id'] for n in current],'note':('První běh: základní inventura zdrojů. ' if first else '')+'Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.','errors':errors}
+ report={'start':start,'end':today,'ids':[],'candidateIds':[n['id'] for n in current],'note':('První běh: základní inventura zdrojů. ' if first else '')+'Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.','errors':errors}
  same=next((r for r in data.get('reports',[]) if r['end']==today),None)
  if same:report['ids']=list(dict.fromkeys(same['ids']+report['ids']))
  data['reports']=[report]+[r for r in data.get('reports',[]) if r['end']!=today];data.update(updated=today,weekStart=start,status='live')
  DATA.write_text(json.dumps(data,ensure_ascii=False,indent=2));STATE.write_text(json.dumps({'pages':new,'initialized':sorted(initialized)},indent=2))
- print(f'{len(current)} kandidátů; {len(errors)} omezení')
+ (ROOT/'.monitor-evidence.json').write_text(json.dumps(evidence,ensure_ascii=False))
+ print(f'{len(current)} kandidátů čeká na podrobnou analýzu; {len(errors)} omezení')
 if __name__=='__main__':main()
