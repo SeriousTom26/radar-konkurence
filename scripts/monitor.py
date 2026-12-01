@@ -21,7 +21,7 @@ SOURCES={
  'sbk':{'zendesk':['https://help.getsbk.com'],'pages':['https://help.getsbk.com/hc/en-gb/categories/360000599798-Bonus-Promotions']},
  'sky':{'pages':['https://www.skysports.com/games','https://super6.skysports.com/']},
 }
-WORDS={'komunita':r'community|social|supersocial|bet feed|tipster|friends|mates|społecz|gracze typuj|comunit|comunid|κοινότ|feed|komunit', 'soutez':r'contest|challenge|tournament|competition|trivia|mini.?league|pool[s]?\b|super 6|super6|quiz|fantasy|leaderboard|ranking|wizjoner|maraton|wyzwan|turniej|soutěž|tipovac|torne|concor|sfid|διαγωνισ|kvíz', 'bonus':r'bonus|reward|loyalty|free.?bet|promotion|cashback|winbooster|bonuseria|odměn|premi[ao]|promoc|ofert|odds boost|prize boost|the assist|επιβράβ'}
+WORDS={'komunita':r'community|social|supersocial|bet feed|tipster|friends|mates|społecz|gracze typuj|comunit|comunid|κοινότ|feed|komunit', 'soutez':r'contest|challenge|tournament|competition|trivia|arena|mini.?league|pool[s]?\b|super 6|super6|quiz|fantasy|leaderboard|ranking|wizjoner|maraton|wyzwan|turniej|soutěž|tipovac|torne|concor|sfid|διαγωνισ|kvíz', 'bonus':r'bonus|reward|loyalty|free.?bet|promotion|cashback|winbooster|bonuseria|odměn|premi[ao]|promoc|ofert|odds boost|prize boost|the assist|επιβράβ'}
 EXCLUDE=r'fantasy basketball|fantasy baseball|fantasy hockey|DFS targets|power rankings|fantasy picks|fantasy advice|fantasy football|start or sit|start/sit|must.start|running back picks|sports betting news|reklamacja promocji|notizie di social gaming|privacy|cookie|responsible gambling|safer gambling|anti.money|terms of use|sponsorship|job vacancy|financial results|investor relations|deposit method|withdrawal method|betting tips|match preview|predictions for|odds for'
 SESSION=requests.Session();SESSION.headers['User-Agent']='PublicSourceResearchMonitor/1.1'
 SESSION.mount('https://',HTTPAdapter(max_retries=Retry(total=2,connect=2,read=1,status=2,backoff_factor=1,status_forcelist=(429,500,502,503,504),allowed_methods=frozenset(['GET']),respect_retry_after_header=False,raise_on_status=False)))
@@ -119,13 +119,13 @@ def main():
      except Exception:continue
    except Exception as e:record_error(co,url,e)
   coverage[co]['candidates']=len(candidates)
-  if not healthy:continue
+  if not healthy and not candidates:continue
   for url,a in candidates.items():
    cat=classify(a['title']);body=a['body']
    if not cat or len(body)<80:continue
    k=co+'|'+url;fingerprint=hashlib.sha256((a['title']+'\n'+body).encode()).hexdigest();prev=old.get(k);new[k]=fingerprint
    changed=prev is not None and prev!=fingerprint;fresh=prev is None and a['published'] and start<=a['published']<=today
-   discovered=prev is None and co in initialized
+   discovered=prev is None and co in initialized and (not a['published'] or start<=a['published']<=today)
    if not (changed or fresh or discovered):continue
    nid=hashlib.sha256((k+'|'+fingerprint).encode()).hexdigest()[:20]
    if nid in existing or (not changed and (co,url) in known_urls):continue
