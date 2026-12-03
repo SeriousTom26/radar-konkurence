@@ -1,0 +1,198 @@
+[
+  {
+    "id": "low6",
+    "name": "LOW6",
+    "type": "Technologický dodavatel",
+    "category": "soutez",
+    "url": "https://low6.com/",
+    "description": "Knihovna sportovních kvízů, fantasy her a bezplatných soutěží.",
+    "pages": [
+      "https://low6.com/showcase/"
+    ],
+    "short": "LO",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Knihovna sportovních kvízů, fantasy her a bezplatných soutěží.",
+    "innovation": true
+  },
+  {
+    "id": "smartico",
+    "name": "Smartico",
+    "type": "Technologický dodavatel",
+    "category": "vyzvy",
+    "url": "https://www.smartico.ai/products/gamification",
+    "description": "Mise, odznaky, žebříčky a věrnostní odměny.",
+    "pages": [
+      "https://www.smartico.ai/resources/blog/gamification",
+      "https://www.smartico.ai/resources/blog"
+    ],
+    "short": "SM",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Mise, odznaky, žebříčky a věrnostní odměny.",
+    "innovation": true
+  },
+  {
+    "id": "splash",
+    "name": "Splash Sports",
+    "type": "Sportovní platforma",
+    "category": "soutez",
+    "url": "https://splashsports.com/games/survivor",
+    "description": "Sportovní soutěže včetně Survivor a vlastních skupin.",
+    "pages": [
+      "https://splashsports.com/blog"
+    ],
+    "short": "SP",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Sportovní soutěže včetně Survivor a vlastních skupin.",
+    "innovation": true
+  },
+  {
+    "id": "betsy",
+    "name": "Betsy",
+    "type": "Startup",
+    "category": "komunita",
+    "url": "https://www.joinbetsy.com/",
+    "description": "Sociální predikce ve feedu a skupinách; omezená distribuce s virtuálními penězi.",
+    "pages": [
+      "https://www.joinbetsy.com/"
+    ],
+    "short": "BE",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Sociální predikce ve feedu a skupinách; omezená distribuce s virtuálními penězi.",
+    "innovation": true
+  },
+  {
+    "id": "pikkit",
+    "name": "Pikkit",
+    "type": "Sportovní platforma",
+    "category": "komunita",
+    "url": "https://pikkit.com/features",
+    "description": "Statistiky výsledků, historie a sociální profily s možností nastavit soukromí.",
+    "pages": [
+      "https://pikkit.com/features"
+    ],
+    "short": "PI",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Statistiky výsledků, historie a sociální profily s možností nastavit soukromí.",
+    "innovation": true
+  },
+  {
+    "id": "fanhub",
+    "name": "FanHub",
+    "type": "SportTech",
+    "category": "bonus",
+    "url": "https://fan-hub.com/fanhub-app",
+    "description": "Fanouškovská aplikace: tipování, návštěvy zápasů a katalog odměn.",
+    "pages": [
+      "https://fan-hub.com/news/"
+    ],
+    "short": "FA",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Fanouškovská aplikace: tipování, návštěvy zápasů a katalog odměn.",
+    "innovation": true
+  },
+  {
+    "id": "betsie",
+    "name": "Betsie",
+    "type": "Sociální aplikace",
+    "category": "komunita",
+    "url": "https://betsie.app/",
+    "description": "Soukromé predikce mezi přáteli bez peněžního sázení; výsledek potvrzují obě strany.",
+    "pages": [
+      "https://betsie.app/"
+    ],
+    "short": "BE",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Soukromé predikce mezi přáteli bez peněžního sázení; výsledek potvrzují obě strany.",
+    "innovation": true
+  },
+  {
+    "id": "strava",
+    "name": "Strava",
+    "type": "Inspirace mimo obor",
+    "category": "vyzvy",
+    "url": "https://support.strava.com/en-us/articles/15401736-how-do-group-challenges-work-on-strava",
+    "description": "Společné cíle, soukromé výzvy a přehled individuálního pokroku.",
+    "pages": [
+      "https://support.strava.com/en-us/articles/15401736-how-do-group-challenges-work-on-strava",
+      "https://support.strava.com/en-us/articles/15401916-strava-challenges"
+    ],
+    "short": "ST",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Společné cíle, soukromé výzvy a přehled individuálního pokroku.",
+    "innovation": true
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "type": "Inspirace mimo obor",
+    "category": "vyzvy",
+    "url": "https://blog.duolingo.com/friends-quests/",
+    "description": "Přátelské kooperativní výzvy a přehled splnění úkolu.",
+    "pages": [
+      "https://blog.duolingo.com/"
+    ],
+    "short": "DU",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Přátelské kooperativní výzvy a přehled splnění úkolu.",
+    "innovation": true
+  },
+  {
+    "id": "fpl",
+    "name": "Fantasy Premier League",
+    "type": "Sportovní platforma",
+    "category": "soutez",
+    "url": "https://fplchallenge.premierleague.com/",
+    "description": "Tematická kola s odlišným bodováním, soukromé ligy a hodnostní odznaky.",
+    "pages": [
+      "https://fplchallenge.premierleague.com/",
+      "https://www.premierleague.com/en/news",
+      "https://www.premierleague.com/en/news/4777469/gw13-fpl-challenge-get-extra-points-for-dribbling"
+    ],
+    "short": "FA",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Tematická kola s odlišným bodováním, soukromé ligy a hodnostní odznaky.",
+    "innovation": true
+  },
+  {
+    "id": "bettingstartups",
+    "name": "BettingStartups",
+    "type": "Oborový zdroj",
+    "category": "all",
+    "url": "https://news.bettingstartups.com/",
+    "description": "Objevování nových firem a produktů. Samotné investice nejsou produktovou inovací.",
+    "pages": [
+      "https://news.bettingstartups.com/"
+    ],
+    "short": "BE",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Objevování nových firem a produktů. Samotné investice nejsou produktovou inovací.",
+    "innovation": true
+  },
+  {
+    "id": "sbcnews",
+    "name": "SBC News",
+    "type": "Oborový zdroj",
+    "category": "all",
+    "url": "https://sbcnews.co.uk/",
+    "description": "Oborové zprávy o nových produktech a dodavatelích.",
+    "pages": [
+      "https://sbcnews.co.uk/"
+    ],
+    "short": "SB",
+    "color": "#476785",
+    "country": "Mezinárodní",
+    "note": "Oborové zprávy o nových produktech a dodavatelích.",
+    "innovation": true
+  }
+]

@@ -3068,6 +3068,45 @@
           "source": "https://dknetwork.draftkings.com/2026/12/01/2026-hero-world-challenge-picks-golf-best-bets-on-draftkings-sportsbook/"
         }
       ]
+    },
+    {
+      "id": "innovation-fpl-20261130",
+      "company": "fpl",
+      "category": "soutez",
+      "title": "Fantasy Challenge × Football Manager 27: tematické bodování a digitální odměna",
+      "summary": "Fantasy Challenge ve spolupráci s Football Manager 27 mění v třetím kole tematické série bodování podle úspěšných driblinků. Účastníci sestavují šestičlenný tým a jejich výsledky se započítávají do celkového pořadí tří kol.",
+      "detail": "Za úspěšný driblink získá hráč jeden bod navíc a za nejméně tři driblinky jednorázově dalších pět bodů. Výběr je omezen na jednoho hráče z každého klubu, rozpočet není omezen. Vítěz třídílné série získá vlastní hráčský profil v databázi Football Manager 27; nejlepších 27 manažerů týdne získá kód na hru.",
+      "url": "https://www.premierleague.com/en/news/4777469/gw13-fpl-challenge-get-extra-points-for-dribbling",
+      "date": "2026-11-30",
+      "detected": "2026-12-03",
+      "baseline": false,
+      "kind": "Ručně doplněná datovaná inovace",
+      "confidence": "Oficiální článek Premier League z 30. 11. 2026",
+      "sourcePublished": "2026-11-30",
+      "product": {
+        "definition": "Fantasy Challenge ve spolupráci s Football Manager 27 mění v třetím kole tematické série bodování podle úspěšných driblinků. Účastníci sestavují šestičlenný tým a jejich výsledky se započítávají do celkového pořadí tří kol.",
+        "principle": "Za úspěšný driblink získá hráč jeden bod navíc a za nejméně tři driblinky jednorázově dalších pět bodů. Výběr je omezen na jednoho hráče z každého klubu, rozpočet není omezen. Vítěz třídílné série získá vlastní hráčský profil v databázi Football Manager 27; nejlepších 27 manažerů týdne získá kód na hru.",
+        "features": [
+          "Tematické bodování",
+          "Třídílná série",
+          "Digitální hráčský profil jako cena"
+        ],
+        "sources": [
+          "https://www.premierleague.com/en/news/4777469/gw13-fpl-challenge-get-extra-points-for-dribbling"
+        ],
+        "method": "Ručně zpracováno z oficiálního článku",
+        "contest": {
+          "about": "Fantasy Challenge ve spolupráci s Football Manager 27 mění v třetím kole tematické série bodování podle úspěšných driblinků. Účastníci sestavují šestičlenný tým a jejich výsledky se započítávají do celkového pořadí tří kol.",
+          "sections": {
+            "format": "Šestičlenné fantasy týmy; třetí kolo třídílné série.",
+            "flow": "Za úspěšný driblink získá hráč jeden bod navíc a za nejméně tři driblinky jednorázově dalších pět bodů. Výběr je omezen na jednoho hráče z každého klubu, rozpočet není omezen. Vítěz třídílné série získá vlastní hráčský profil v databázi Football Manager 27; nejlepších 27 manažerů týdne získá kód na hru.",
+            "elements": "Body za driblinky, žebříček série, digitální odměna.",
+            "entry": "Neomezený rozpočet, jeden hráč na klub. Zdroj neuvádí cenu účasti.",
+            "victory": "Nejvyšší celkový počet bodů v třídílné sérii.",
+            "prizes": "Vlastní profil ve Football Manager 27 pro vítěze série; herní kódy pro nejlepších 27 účastníků každého kola."
+          }
+        }
+      }
     }
   ],
   "updated": "2026-12-01",
@@ -3087,7 +3126,8 @@
         "7c11c6b94b695c5f8d77",
         "a57b629db1adfdbf358f",
         "7e6cfbf3531f52eb5455",
-        "7076e85db2ebcdfed199"
+        "7076e85db2ebcdfed199",
+        "innovation-fpl-20261130"
       ],
       "candidateIds": [
         "2d7d63a296655fe37d76",
@@ -3096,7 +3136,7 @@
         "7e6cfbf3531f52eb5455",
         "7076e85db2ebcdfed199"
       ],
-      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
+      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala. Inovační sekce byla dodatečně doplněna 3. 12. 2026 o datovaný veřejný podklad.",
       "errors": [
         "sisal: https://www.sisal.it/bonus/special-game-time-escape – Error",
         "draftkings: https://www.draftkings.com/leagues/ – Vykreslení stránky nebylo dostupné",
@@ -3163,7 +3203,8 @@
         "published": 5,
         "rejected": 0,
         "pending": 1
-      }
+      },
+      "innovationMonitoring": true
     },
     {
       "start": "2026-11-23",

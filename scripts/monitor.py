@@ -21,7 +21,10 @@ SOURCES={
  'sbk':{'zendesk':['https://help.getsbk.com'],'pages':[]},
  'sky':{'pages':['https://www.skysports.com/games','https://super6.skysports.com/']},
 }
-WORDS={'komunita':r'community|social|supersocial|bet feed|tipster|friends|mates|społecz|gracze typuj|comunit|comunid|κοινότ|feed|komunit', 'soutez':r'contest|challenge|tournament|competition|trivia|arena|mini.?league|pool[s]?\b|super 6|super6|quiz|fantasy|leaderboard|ranking|wizjoner|maraton|wyzwan|turniej|soutěž|tipovac|torne|concor|sfid|διαγωνισ|kvíz', 'bonus':r'bonus|reward|loyalty|free.?bet|promotion|cashback|winbooster|bonuseria|odměn|premi[ao]|promoc|ofert|odds boost|prize boost|the assist|επιβράβ'}
+INNOVATIONS=json.loads((ROOT/'data/innovations.json').read_text())
+INNOVATION_IDS={x['id'] for x in INNOVATIONS}
+SOURCES.update({x['id']:{'pages':x['pages']} for x in INNOVATIONS})
+WORDS={'vyzvy':r'challenge|mission|quest|achievement|badge|gamification|gamifi|group goal|výzv', 'komunita':r'community|social|supersocial|bet feed|tipster|friends|mates|społecz|gracze typuj|comunit|comunid|κοινότ|feed|komunit', 'soutez':r'contest|challenge|tournament|competition|trivia|arena|mini.?league|pool[s]?\b|super 6|super6|quiz|fantasy|leaderboard|ranking|wizjoner|maraton|wyzwan|turniej|soutěž|tipovac|torne|concor|sfid|διαγωνισ|kvíz', 'bonus':r'bonus|reward|loyalty|free.?bet|promotion|cashback|winbooster|bonuseria|odměn|premi[ao]|promoc|ofert|odds boost|prize boost|the assist|επιβράβ'}
 EXCLUDE=r'fantasy golf|championship predictions|odds, full field|social innovation monitor|proč nevidím|why can.t i see|why can.t you see|fantasy basketball|fantasy baseball|fantasy hockey|DFS targets|power rankings|fantasy picks|fantasy advice|fantasy football|start or sit|start/sit|must.start|running back picks|sports betting news|reklamacja promocji|notizie di social gaming|privacy|cookie|responsible gambling|safer gambling|anti.money|terms of use|sponsorship|job vacancy|financial results|investor relations|deposit method|withdrawal method|betting tips|match preview|predictions for|odds for'
 SESSION=requests.Session();SESSION.headers['User-Agent']='PublicSourceResearchMonitor/1.1'
 SESSION.mount('https://',HTTPAdapter(max_retries=Retry(total=2,connect=2,read=1,status=2,backoff_factor=1,status_forcelist=(429,500,502,503,504),allowed_methods=frozenset(['GET']),respect_retry_after_header=False,raise_on_status=False)))
@@ -37,11 +40,14 @@ def record_error(co,url,e):
 def clean(t):return ' '.join(BeautifulSoup(str(t or ''),'html.parser').get_text(' ',strip=True).split())
 def norm(u):
  p=urlparse(u);return urlunparse(('https' if p.scheme in ('http','https') else p.scheme,p.netloc,p.path.rstrip('/') or '/','','',''))
-def classify(t):
+def classify(t,innovation=False):
  if re.search(EXCLUDE,t,re.I):return None
- return next((k for k in ('komunita','soutez','bonus') if re.search(WORDS[k],t,re.I)),None)
+ if innovation and re.search(r'fantasy challenge|survivor|pick.?em|trivia|tournament|contest',t,re.I):return 'soutez'
+ order=('vyzvy','komunita','soutez','bonus') if innovation else ('komunita','soutez','bonus')
+ return next((k for k in order if re.search(WORDS[k],t,re.I)),None)
 def date(s):
  try:
+  if not re.search(r'\b20\d{2}\b',str(s)):return None
   d=parse_date(str(s)).date().isoformat();return d if d<=today else None
  except Exception:return None
 def get(u):
@@ -57,7 +63,7 @@ def parse_page(html,url,final_url):
  body=clean(main)[:12000];links=[]
  for a in main.select('a[href]'):
   label=clean(a);u=norm(urljoin(final_url,a['href']));p=urlparse(u)
-  if p.scheme=='https' and p.netloc==urlparse(final_url).netloc and u!=norm(url) and len(label)>8 and classify(label) and len(p.path)>4:links.append((u,label))
+  if p.scheme=='https' and p.netloc==urlparse(final_url).netloc and u!=norm(url) and len(label)>8 and classify(label,True) and len(p.path)>4:links.append((u,label))
  if BLOCK_PAGE.search(title) or BLOCK_PAGE.search(body[:450]):raise ValueError('Server zobrazil omezení přístupu')
  return dict(url=norm(url),title=title,body=body,published=published),links
 def public_page(url):
@@ -127,17 +133,17 @@ def main():
     a,links=public_page(url)
     if not a or (len(a['body'])<80 and not links) or re.search(r'access denied|verify you are human|captcha|just a moment',a['title'],re.I):raise ValueError('Stránka neposkytla použitelný veřejný obsah')
     healthy=True;coverage[co]['available']+=1
-    if a and classify(a['title']) and urlparse(url).hostname!='flutter.com':candidates[a['url']]=a
+    if a and classify(a['title'],co in INNOVATION_IDS) and urlparse(url).hostname!='flutter.com':candidates[a['url']]=a
     for u,label in list(dict.fromkeys(links))[:20]:
      try:
       child,_=public_page(u)
-      if child and classify(child['title']) and (urlparse(url).hostname!='flutter.com' or re.search(r'\bSportsbet\b',child['title'],re.I)):candidates[child['url']]=child
+      if child and classify(child['title'],co in INNOVATION_IDS) and (urlparse(url).hostname!='flutter.com' or re.search(r'\bSportsbet\b',child['title'],re.I)):candidates[child['url']]=child
      except Exception:continue
    except Exception as e:record_error(co,url,e)
   coverage[co]['candidates']=len(candidates)
   if not healthy and not candidates:continue
   for url,a in candidates.items():
-   cat=classify(a['title']);body=a['body']
+   cat=classify(a['title'],co in INNOVATION_IDS);body=a['body']
    if not cat or len(body)<80:continue
    k=co+'|'+url;fingerprint=hashlib.sha256((a['title']+'\n'+body).encode()).hexdigest();prev=old.get(k);new[k]=fingerprint
    changed=prev is not None and prev!=fingerprint;fresh=prev is None and a['published'] and start<=a['published']<=today
@@ -161,7 +167,7 @@ def main():
     for n in targets[:24]:screenshot(browser,n)
     browser.close()
   except Exception as e:errors.append('Screenshoty: '+type(e).__name__)
- report={'start':start,'end':today,'ids':[],'candidateIds':[n['id'] for n in current],'note':('První běh: základní inventura zdrojů. ' if first else '')+'Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.','errors':errors,'coverage':coverage}
+ report={'start':start,'end':today,'innovationMonitoring':True,'ids':[],'candidateIds':[n['id'] for n in current],'note':('První běh: základní inventura zdrojů. ' if first else '')+'Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.','errors':errors,'coverage':coverage}
  same=next((r for r in data.get('reports',[]) if r['end']==today),None)
  if same:report['ids']=list(dict.fromkeys(same['ids']+report['ids']))
  data['reports']=[report]+[r for r in data.get('reports',[]) if r['end']!=today];data.update(updated=today,weekStart=start,status='live')
