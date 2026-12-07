@@ -3107,12 +3107,456 @@
           }
         }
       }
+    },
+    {
+      "id": "ed90d4c2f9625ab7b915",
+      "company": "superbet",
+      "category": "soutez",
+      "title": "Świąteczne wyzwanie v Supersocial",
+      "summary": "Promocja nazvaná 'Świąteczne wyzwanie' w platformie Supersocial oferuje użytkownikom możliwość wzięcia udziału w rywalizacji z udziałem nagród w formie freebetów. Akcja trwa cztery tygodniowe rundy, w każdej z których uczestnicy zbierają punkty za wygrane kuponowe, a najlepsi z nich otrzymują nagrody w postaci freebetów. Wszystkie kuponowe postawy muszą spełniać określone warunki, w tym minimalny kurs i typ kuponu. W ramach akcji uczestnicy mogą zwiększyć swój wynik poprzez wykorzystanie Bet Builder lub Superbets, co daje podwójne punkty. [1]",
+      "detail": "Uczestnicy dołączają do wyzwania poprzez kliknięcie przycisku 'Dołącz do wyzwania' w zakładce 'Obserwowani' lub 'Wyzwania'. W trakcie trwania wyzwania gracze postawiają kupon typu singiel lub multi z minimalnym kursiem 3.00 na ofertę przedmeczową lub 'live'. Kupon musi być rozliczony jako wygrany w trakcie wyzwania. Punkty są zbierane za każdy wygrany kupon, a jeśli kupon składa się wyłącznie z Bet Builder lub Superbets, punkty są podwójnie zliczane. Po zakończeniu rundy najlepsi uczestnicy otrzymują freebety w ciągu 48 godzin. W każdej rundzie dostępna jest pulę 250 000 PLN, podzielona na rankiny. [1]",
+      "url": "https://support.superbet.pl/hc/pl-pl/articles/41490089942418-%C5%9Awi%C4%85teczne-wyzwania-w-Supersocial",
+      "date": "2026-12-07",
+      "detected": "2026-12-07",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": "screenshots/a595216df7e3ad20351b2c.png",
+      "screenshotDate": "2026-12-07",
+      "screenshotSource": "https://support.superbet.pl/hc/pl-pl/articles/41490089942418-%C5%9Awi%C4%85teczne-wyzwania-w-Supersocial",
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-07",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "Promocja nazvaná 'Świąteczne wyzwanie' w platformie Supersocial oferuje użytkownikom możliwość wzięcia udziału w rywalizacji z udziałem nagród w formie freebetów. Akcja trwa cztery tygodniowe rundy, w każdej z których uczestnicy zbierają punkty za wygrane kuponowe, a najlepsi z nich otrzymują nagrody w postaci freebetów. Wszystkie kuponowe postawy muszą spełniać określone warunki, w tym minimalny kurs i typ kuponu. W ramach akcji uczestnicy mogą zwiększyć swój wynik poprzez wykorzystanie Bet Builder lub Superbets, co daje podwójne punkty. [1]",
+        "principle": "Uczestnicy dołączają do wyzwania poprzez kliknięcie przycisku 'Dołącz do wyzwania' w zakładce 'Obserwowani' lub 'Wyzwania'. W trakcie trwania wyzwania gracze postawiają kupon typu singiel lub multi z minimalnym kursiem 3.00 na ofertę przedmeczową lub 'live'. Kupon musi być rozliczony jako wygrany w trakcie wyzwania. Punkty są zbierane za każdy wygrany kupon, a jeśli kupon składa się wyłącznie z Bet Builder lub Superbets, punkty są podwójnie zliczane. Po zakończeniu rundy najlepsi uczestnicy otrzymują freebety w ciągu 48 godzin. W każdej rundzie dostępna jest pulę 250 000 PLN, podzielona na rankiny. [1]",
+        "features": [
+          "Dołączenie do wyzwania przez aplikację lub stronę internetową",
+          "Postawienie kuponu typu singiel/multi z minimalnym kursem 3.00",
+          "Podwójne punkty za kupon z Bet Builder lub Superbets",
+          "Freebety w ciągu 48 hodin po zakończeniu rundy",
+          "Wynik oceniany według punktów zebrałych",
+          "Zamknięcie kuponu jako wygrany w trakcie wyzwania",
+          "Ograniczenie do jednej nagrody za rundę",
+          "Freebet nie może być wykorzystany na wirtualne sporty ani gry karciane"
+        ],
+        "rewards": "Łączna pulę 1 000 000 PLN w formie freebetów, podzielona na 250 000 PLN na każdą z czterech rund. Nagrody są przyznawane tylko tym uczestnikom, którzy zdobyli punkty w rankingu. [1]",
+        "availability": "Trwa od 07.12.2026 do 04.01.2027, dostępna tylko dla użytkowników z konta na Supersocial, w aplikacji i na stronie internetowej. [1]",
+        "unknowns": "Zdroj tento údaj neuvádí: szczegółový rozděl nagrod, konkrétní počet kuponů, maximální počet bodů, podmínky pro výběr kuponu, výsledná hodnota freebetu, možnost výběru typu kuponu, omezení počtu účastníků.",
+        "language": "cs",
+        "sources": [
+          "https://support.superbet.pl/hc/pl-pl/articles/41490089942418-%C5%9Awi%C4%85teczne-wyzwania-w-Supersocial"
+        ],
+        "titleCs": "Świąteczne wyzwanie v Supersocial",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-07",
+        "contest": {
+          "about": "Promocja nazvaná 'Świąteczne wyzwanie' w platformie Supersocial oferuje użytkownikom możliwość wzięcia udziału w rywalizacji z udziałem nagród w formie freebetów. Akcja trwa cztery tygodniowe rundy, w każdej z których uczestnicy zbierają punkty za wygrane kuponowe, a najlepsi z nich otrzymują nagrody w postaci freebetów. Wszystkie kuponowe postawy muszą spełniać określone warunki, w tym minimalny kurs i typ kuponu. W ramach akcji uczestnicy mogą zwiększyć swój wynik poprzez wykorzystanie Bet Builder lub Superbets, co daje podwójne punkty. [1]",
+          "entry": "Bezplatna účast – użytkownicy muszą posiadać konto na Supersocial. Dołączenie odbywa się przez kliknięcie przycisku 'Dołącz do wyzwania' w aplikacji lub na stronie internetowej. [1]",
+          "scoring": "Wynik oceniany jest według liczby punktów zebrałych w każdej z czterech rund. Najlepsi uczestnicy w rankingu otrzymują freebety. Uczestnik może otrzymać tylko jedną nagrodę za rundę. Nagrody są przyznawane w ciągu 48 godzin po zakończeniu rundy. [1]",
+          "prizes": "Łączna pulę 1 000 000 PLN w formie freebetów, podzielona na 250 000 PLN na każdą z czterech rund. Nagrody są przyznawane tylko tym uczestnikom, którzy zdobyli punkty w rankingu. [1]",
+          "schedule": "Trwa od 07.12.2026 do 04.01.2027, dostępna tylko dla użytkowników z konta na Supersocial, w aplikacji i na stronie internetowej. [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "4 rundy po 250 000 PLN, każda trwa 7 dni (od 07.12.2026 do 04.01.2027), 1 kupon na dzień, 1 kupon na wygrane, 1 kupon na punkty [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Uczestnicy dołączają do wyzwania poprzez kliknięcie przycisku 'Dołącz do wyzwania' w zakładce 'Obserwowani' lub 'Wyzwania'. W trakcie trwania wyzwania gracze postawiają kupon typu singiel lub multi z minimalnym kursiem 3.00 na ofertę przedmeczową lub 'live'. Kupon musi być rozliczony jako wygrany w trakcie wyzwania. Punkty są zbierane za każdy wygrany kupon, a jeśli kupon składa się wyłącznie z Bet Builder lub Superbets, punkty są podwójnie zliczane. Po zakończeniu rundy najlepsi uczestnicy otrzymują freebety w ciągu 48 godzin. W każdej rundzie dostępna jest pulę 250 000 PLN, podzielona na rankiny. [1]"
+            },
+            {
+              "label": "Herní prvky",
+              "body": "Punkty (zbierane za wygrane kuponowe), freebety (nagrody), kupon typu singiel/multi, minimalny kurs 3.00, warunki postawy (oferta przedmeczowa lub live), podwójne punkty dla Bet Builder i Superbets [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Bezplatna účast – użytkownicy muszą posiadać konto na Supersocial. Dołączenie odbywa się przez kliknięcie przycisku 'Dołącz do wyzwania' w aplikacji lub na stronie internetowej. [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Wynik oceniany jest według liczby punktów zebrałych w każdej z czterech rund. Najlepsi uczestnicy w rankingu otrzymują freebety. Uczestnik może otrzymać tylko jedną nagrodę za rundę. Nagrody są przyznawane w ciągu 48 godzin po zakończeniu rundy. [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "Łączna pulę 1 000 000 PLN w formie freebetów, podzielona na 250 000 PLN na każdą z czterech rund. Nagrody są przyznawane tylko tym uczestnikom, którzy zdobyli punkty w rankingu. [1]"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Trwa od 07.12.2026 do 04.01.2027, dostępna tylko dla użytkowników z konta na Supersocial, w aplikacji i na stronie internetowej. [1]"
+            }
+          ],
+          "sections": {
+            "format": "4 rundy po 250 000 PLN, każda trwa 7 dni (od 07.12.2026 do 04.01.2027), 1 kupon na dzień, 1 kupon na wygrane, 1 kupon na punkty [1]",
+            "flow": "Uczestnicy dołączają do wyzwania poprzez kliknięcie przycisku 'Dołącz do wyzwania' w zakładce 'Obserwowani' lub 'Wyzwania'. W trakcie trwania wyzwania gracze postawiają kupon typu singiel lub multi z minimalnym kursiem 3.00 na ofertę przedmeczową lub 'live'. Kupon musi być rozliczony jako wygrany w trakcie wyzwania. Punkty są zbierane za każdy wygrany kupon, a jeśli kupon składa się wyłącznie z Bet Builder lub Superbets, punkty są podwójnie zliczane. Po zakończeniu rundy najlepsi uczestnicy otrzymują freebety w ciągu 48 godzin. W każdej rundzie dostępna jest pulę 250 000 PLN, podzielona na rankiny. [1]",
+            "elements": "Punkty (zbierane za wygrane kuponowe), freebety (nagrody), kupon typu singiel/multi, minimalny kurs 3.00, warunki postawy (oferta przedmeczowa lub live), podwójne punkty dla Bet Builder i Superbets [1]",
+            "entry": "Bezplatna účast – użytkownicy muszą posiadać konto na Supersocial. Dołączenie odbywa się przez kliknięcie przycisku 'Dołącz do wyzwania' w aplikacji lub na stronie internetowej. [1]",
+            "victory": "Wynik oceniany jest według liczby punktów zebrałych w każdej z czterech rund. Najlepsi uczestnicy w rankingu otrzymują freebety. Uczestnik może otrzymać tylko jedną nagrodę za rundę. Nagrody są przyznawane w ciągu 48 godzin po zakończeniu rundy. [1]",
+            "prizes": "Łączna pulę 1 000 000 PLN w formie freebetów, podzielona na 250 000 PLN na każdą z czterech rund. Nagrody są przyznawane tylko tym uczestnikom, którzy zdobyli punkty w rankingu. [1]"
+          },
+          "source": "https://support.superbet.pl/hc/pl-pl/articles/41490089942418-%C5%9Awi%C4%85teczne-wyzwania-w-Supersocial"
+        }
+      },
+      "sourceTitle": "Świąteczne wyzwania w Supersocial",
+      "sourcePublished": "2026-12-07",
+      "sourceExcerpt": "Czym są „Świąteczne wyzwania”? „Świąteczne wyzwania” to promocja, w której gracze podzieleni są na rankingi, a łączna pula",
+      "sourceHeadings": [
+        "Czy ten artykuł był pomocny?"
+      ],
+      "media": [
+        {
+          "url": "https://support.superbet.pl/hc/article_attachments/41490157476754",
+          "label": "swiateczne wyzwania supersocial",
+          "kind": "image",
+          "source": "https://support.superbet.pl/hc/pl-pl/articles/41490089942418-%C5%9Awi%C4%85teczne-wyzwania-w-Supersocial"
+        }
+      ]
+    },
+    {
+      "id": "e9763cdf9b263613b568",
+      "company": "betano",
+      "category": "bonus",
+      "title": "Důležitá informace o týdenním cashbacku",
+      "summary": "Při účasti na týdenním cashbacku je důležité vědět, že příjem se může vyskytnout v rámci dne až do 22:00, takže je normální, že výdělek v rámci účtu ještě není viditelný. [1]",
+      "detail": "Uživatel má možnost získat týdenní cashback, který se může vyskytnout v rámci dne až do 22:00. Pokud je výdělek ještě nezobrazován, je to způsobeno časovým rozsahem, nikoli chybou systému. [1]",
+      "url": "https://support-ec.betano.com/hc/es-ec/articles/41258159056669-Informaci%C3%B3n-importante-sobre-el-cashback-semanal",
+      "date": "2026-12-07",
+      "detected": "2026-12-07",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-07",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "Při účasti na týdenním cashbacku je důležité vědět, že příjem se může vyskytnout v rámci dne až do 22:00, takže je normální, že výdělek v rámci účtu ještě není viditelný. [1]",
+        "principle": "Uživatel má možnost získat týdenní cashback, který se může vyskytnout v rámci dne až do 22:00. Pokud je výdělek ještě nezobrazován, je to způsobeno časovým rozsahem, nikoli chybou systému. [1]",
+        "features": [
+          "Cashback se může vyskytnout až do 22:00",
+          "Zobrazování výdělku je časově omezené"
+        ],
+        "rewards": "Zdroj tento údaj neuvádí",
+        "availability": "Zdroj tento údaj neuvádí",
+        "unknowns": "Zdroj tento údaj neuvádí",
+        "language": "cs",
+        "sources": [
+          "https://support-ec.betano.com/hc/es-ec/articles/41258159056669-Informaci%C3%B3n-importante-sobre-el-cashback-semanal"
+        ],
+        "titleCs": "Důležitá informace o týdenním cashbacku",
+        "categoryCs": "bonus",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-07",
+        "contest": {
+          "about": "Při účasti na týdenním cashbacku je důležité vědět, že příjem se může vyskytnout v rámci dne až do 22:00, takže je normální, že výdělek v rámci účtu ještě není viditelný. [1]",
+          "entry": "Zdroj tento údaj neuvádí",
+          "scoring": "Zdroj tento údaj neuvádí",
+          "prizes": "Zdroj tento údaj neuvádí",
+          "schedule": "Zdroj tento údaj neuvádí",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Průběh",
+              "body": "Uživatel má možnost získat týdenní cashback, který se může vyskytnout v rámci dne až do 22:00. Pokud je výdělek ještě nezobrazován, je to způsobeno časovým rozsahem, nikoli chybou systému. [1]"
+            },
+            {
+              "label": "Herní prvky",
+              "body": "Cashback (neuvádí konkrétní hodnotu nebo podmínky) [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Výhry",
+              "body": "Zdroj tento údaj neuvádí"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Zdroj tento údaj neuvádí"
+            }
+          ],
+          "sections": {},
+          "source": "https://support-ec.betano.com/hc/es-ec/articles/41258159056669-Informaci%C3%B3n-importante-sobre-el-cashback-semanal"
+        }
+      },
+      "sourceTitle": "Información importante sobre el cashback semanal",
+      "sourcePublished": "2026-12-07",
+      "sourceExcerpt": "Hola, queremos recordarte que la recompensa de tu cashback semanal puede acreditarse en el transcurso del día hasta",
+      "sourceHeadings": [],
+      "media": []
+    },
+    {
+      "id": "6006d9d0dca6b481d8b7",
+      "company": "sbk",
+      "category": "soutez",
+      "title": "SBK Výzkum a Incentivy: Podmínky",
+      "summary": "Tato dokumentace popisuje podmínky účasti v výzkumných aktivitách SBK (Smarkets), které zahrnují e-mailové a aplikace podložené dotazníky nebo videointerview. Účastníci získávají motivaci ve formě zdarma betu, která je připravena v měně jejich SBK účtu. Výzkum je omezen na zaregistrované a ověřené účty, kteří přijali přímo z Smarkets/SBK. Účast je zcela volná, ale výběr účastníků je omezen a závisí na pořadí nebo náhodném výběru. Výsledky jsou zpracovány podle stanovených pravidel a všechny údaje jsou použity pro vylepšení služby SBK. [1]",
+      "detail": "Účastník dostane zásah z Smarkets/SBK (e-mail nebo aplikace). Musí splnit požadavky: dokončit dotazník v uvedeném období, odpovědět všem povinným otázkám, použít stejný e-mail nebo být přihlášen v aplikaci. Pro videointerview se přihlásí k náhodnému výběru z poolu, když se vyjádří na to, že by chtěl být kontaktován. Účast je volná a může být odvolána kdykoli. Pokud je aktivita omezena počtem účastníků, výběr probíhá podle prvního případu nebo náhodně. Po dosažení limitu se nevydávají další výhry. [1]",
+      "url": "https://help.getsbk.com/hc/en-gb/articles/41130343830813-SBK-Research-and-Feedback-Incentives-Terms-and-Conditions",
+      "date": "2026-12-02",
+      "detected": "2026-12-07",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceVersion": 9,
+      "evidenceChecked": "2026-12-07",
+      "evidenceStatus": "Automatická česká analýza – Ollama; k věcnému ověření",
+      "product": {
+        "definition": "Tato dokumentace popisuje podmínky účasti v výzkumných aktivitách SBK (Smarkets), které zahrnují e-mailové a aplikace podložené dotazníky nebo videointerview. Účastníci získávají motivaci ve formě zdarma betu, která je připravena v měně jejich SBK účtu. Výzkum je omezen na zaregistrované a ověřené účty, kteří přijali přímo z Smarkets/SBK. Účast je zcela volná, ale výběr účastníků je omezen a závisí na pořadí nebo náhodném výběru. Výsledky jsou zpracovány podle stanovených pravidel a všechny údaje jsou použity pro vylepšení služby SBK. [1]",
+        "principle": "Účastník dostane zásah z Smarkets/SBK (e-mail nebo aplikace). Musí splnit požadavky: dokončit dotazník v uvedeném období, odpovědět všem povinným otázkám, použít stejný e-mail nebo být přihlášen v aplikaci. Pro videointerview se přihlásí k náhodnému výběru z poolu, když se vyjádří na to, že by chtěl být kontaktován. Účast je volná a může být odvolána kdykoli. Pokud je aktivita omezena počtem účastníků, výběr probíhá podle prvního případu nebo náhodně. Po dosažení limitu se nevydávají další výhry. [1]",
+        "features": [
+          "Výzkum podporovaný zákazníky",
+          "Free bet v měně účtu",
+          "Omezení počtu účastníků",
+          "Náhodný nebo první případ výběru",
+          "Volná účast s možností odvolání",
+          "Zásahy přes e-mail nebo aplikaci",
+          "Použití dat pro vylepšení služby",
+          "Zrušení výhry při zrušení účtu nebo samostatné výměně"
+        ],
+        "rewards": "1 free bet (v měně účtu), výše podle doprovodné zprávy, nezpracovává se jako hotovost, nevydává se při zrušení výběru [1]",
+        "availability": "Trh: SBK (Smarkets), platforma: e-mail a aplikace, termín: podle doprovodné zprávy [1]",
+        "unknowns": "Zdroj tento údaj neuvádí: celkový počet aktivit, přesná časová délka, možnost zrušení účasti, vztah k jiným produktům, výhodné výhody pro zákazníky",
+        "language": "cs",
+        "sources": [
+          "https://help.getsbk.com/hc/en-gb/articles/41130343830813-SBK-Research-and-Feedback-Incentives-Terms-and-Conditions"
+        ],
+        "titleCs": "SBK Výzkum a Incentivy: Podmínky",
+        "categoryCs": "soutez",
+        "method": "Automatická česká analýza – Ollama; k věcnému ověření",
+        "reviewed": "2026-12-07",
+        "contest": {
+          "about": "Tato dokumentace popisuje podmínky účasti v výzkumných aktivitách SBK (Smarkets), které zahrnují e-mailové a aplikace podložené dotazníky nebo videointerview. Účastníci získávají motivaci ve formě zdarma betu, která je připravena v měně jejich SBK účtu. Výzkum je omezen na zaregistrované a ověřené účty, kteří přijali přímo z Smarkets/SBK. Účast je zcela volná, ale výběr účastníků je omezen a závisí na pořadí nebo náhodném výběru. Výsledky jsou zpracovány podle stanovených pravidel a všechny údaje jsou použity pro vylepšení služby SBK. [1]",
+          "entry": "Bezplatná účast, požadavek: ověřený účet, věk 18+, přímo z Smarkets/SBK, neumožňuje předávání pozvánky, zaměstnanci a profesionálně spojení nejsou povoleni [1]",
+          "scoring": "Získání free betu po splnění podmínek, výběr probíhá podle pravidel, jedna výhoda na jednu účastníkovou účet, náhodný výběr nebo první případ [1]",
+          "prizes": "1 free bet (v měně účtu), výše podle doprovodné zprávy, nezpracovává se jako hotovost, nevydává se při zrušení výběru [1]",
+          "schedule": "Trh: SBK (Smarkets), platforma: e-mail a aplikace, termín: podle doprovodné zprávy [1]",
+          "mechanics": [
+            {
+              "label": "Formát",
+              "body": "1 účastník, 1 aktivita (dotazník nebo interview), trvá podle příkazu v doprovodné zprávě, doba účasti stanovena v doprovodné zprávě [1]"
+            },
+            {
+              "label": "Průběh",
+              "body": "Účastník dostane zásah z Smarkets/SBK (e-mail nebo aplikace). Musí splnit požadavky: dokončit dotazník v uvedeném období, odpovědět všem povinným otázkám, použít stejný e-mail nebo být přihlášen v aplikaci. Pro videointerview se přihlásí k náhodnému výběru z poolu, když se vyjádří na to, že by chtěl být kontaktován. Účast je volná a může být odvolána kdykoli. Pokud je aktivita omezena počtem účastníků, výběr probíhá podle prvního případu nebo náhodně. Po dosažení limitu se nevydávají další výhry. [1]"
+            },
+            {
+              "label": "Herní prvky",
+              "body": "1 free bet (v měně účtu), připravený v rámci 7 dní po dokončení aktivity nebo po náhodném výběru, přidání do promo balance, potvrzení e-mailem [1]"
+            },
+            {
+              "label": "Vstupní podmínky",
+              "body": "Bezplatná účast, požadavek: ověřený účet, věk 18+, přímo z Smarkets/SBK, neumožňuje předávání pozvánky, zaměstnanci a profesionálně spojení nejsou povoleni [1]"
+            },
+            {
+              "label": "Vítězství",
+              "body": "Získání free betu po splnění podmínek, výběr probíhá podle pravidel, jedna výhoda na jednu účastníkovou účet, náhodný výběr nebo první případ [1]"
+            },
+            {
+              "label": "Výhry",
+              "body": "1 free bet (v měně účtu), výše podle doprovodné zprávy, nezpracovává se jako hotovost, nevydává se při zrušení výběru [1]"
+            },
+            {
+              "label": "Dostupnost",
+              "body": "Trh: SBK (Smarkets), platforma: e-mail a aplikace, termín: podle doprovodné zprávy [1]"
+            }
+          ],
+          "sections": {
+            "format": "1 účastník, 1 aktivita (dotazník nebo interview), trvá podle příkazu v doprovodné zprávě, doba účasti stanovena v doprovodné zprávě [1]",
+            "flow": "Účastník dostane zásah z Smarkets/SBK (e-mail nebo aplikace). Musí splnit požadavky: dokončit dotazník v uvedeném období, odpovědět všem povinným otázkám, použít stejný e-mail nebo být přihlášen v aplikaci. Pro videointerview se přihlásí k náhodnému výběru z poolu, když se vyjádří na to, že by chtěl být kontaktován. Účast je volná a může být odvolána kdykoli. Pokud je aktivita omezena počtem účastníků, výběr probíhá podle prvního případu nebo náhodně. Po dosažení limitu se nevydávají další výhry. [1]",
+            "elements": "1 free bet (v měně účtu), připravený v rámci 7 dní po dokončení aktivity nebo po náhodném výběru, přidání do promo balance, potvrzení e-mailem [1]",
+            "entry": "Bezplatná účast, požadavek: ověřený účet, věk 18+, přímo z Smarkets/SBK, neumožňuje předávání pozvánky, zaměstnanci a profesionálně spojení nejsou povoleni [1]",
+            "victory": "Získání free betu po splnění podmínek, výběr probíhá podle pravidel, jedna výhoda na jednu účastníkovou účet, náhodný výběr nebo první případ [1]",
+            "prizes": "1 free bet (v měně účtu), výše podle doprovodné zprávy, nezpracovává se jako hotovost, nevydává se při zrušení výběru [1]"
+          },
+          "source": "https://help.getsbk.com/hc/en-gb/articles/41130343830813-SBK-Research-and-Feedback-Incentives-Terms-and-Conditions"
+        }
+      },
+      "sourceTitle": "SBK Research and Feedback Incentives: Terms and Conditions",
+      "sourcePublished": "2026-12-02",
+      "sourceExcerpt": "What these terms cover. These terms apply to SBK surveys (by email or in the app) and interviews",
+      "sourceHeadings": [],
+      "media": []
     }
   ],
-  "updated": "2026-12-01",
-  "weekStart": "2026-11-24",
+  "updated": "2026-12-07",
+  "weekStart": "2026-11-30",
   "status": "live",
   "reports": [
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-07",
+      "innovationMonitoring": true,
+      "ids": [
+        "ed90d4c2f9625ab7b915",
+        "e9763cdf9b263613b568",
+        "6006d9d0dca6b481d8b7"
+      ],
+      "candidateIds": [
+        "ed90d4c2f9625ab7b915",
+        "e9763cdf9b263613b568",
+        "2e4f31c2705b08b0d4dd",
+        "d132c1d67a4d37244a61",
+        "6006d9d0dca6b481d8b7",
+        "3233a72238e976de0030",
+        "370821ca6df7a820ad2d"
+      ],
+      "note": "Automatické záchyty jsou kandidáti k ověření, ne potvrzená produktová vydání. Prázdný výsledek neznamená, že firma nic nevydala.",
+      "errors": [
+        "sisal: https://www.sisal.it/bonus/special-game-time-escape – Error",
+        "draftkings: https://www.draftkings.com/leagues/ – Vykreslení stránky nebylo dostupné",
+        "draftkings: https://sportsbook.draftkings.com/pools – HTTP 403: přístup odmítnut",
+        "sts: https://promocja.sts.pl/ – Stránka neposkytla čitelný veřejný obsah ani po vykreslení",
+        "fanhub: https://fan-hub.com/news/ – HTTP 404: stránka nenalezena",
+        "sbcnews: https://sbcnews.co.uk/ – HTTP 403: přístup odmítnut"
+      ],
+      "coverage": {
+        "superbet": {
+          "checked": 4,
+          "available": 4,
+          "failed": 0,
+          "candidates": 42
+        },
+        "betano": {
+          "checked": 6,
+          "available": 6,
+          "failed": 0,
+          "candidates": 105
+        },
+        "sisal": {
+          "checked": 5,
+          "available": 4,
+          "failed": 1,
+          "candidates": 3
+        },
+        "sportsbet": {
+          "checked": 2,
+          "available": 2,
+          "failed": 0,
+          "candidates": 28
+        },
+        "draftkings": {
+          "checked": 4,
+          "available": 2,
+          "failed": 2,
+          "candidates": 0
+        },
+        "sts": {
+          "checked": 3,
+          "available": 2,
+          "failed": 1,
+          "candidates": 10
+        },
+        "sbk": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 24
+        },
+        "sky": {
+          "checked": 2,
+          "available": 2,
+          "failed": 0,
+          "candidates": 3
+        },
+        "low6": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 0
+        },
+        "smartico": {
+          "checked": 2,
+          "available": 2,
+          "failed": 0,
+          "candidates": 16
+        },
+        "splash": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 15
+        },
+        "betsy": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 0
+        },
+        "pikkit": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 1
+        },
+        "fanhub": {
+          "checked": 1,
+          "available": 0,
+          "failed": 1,
+          "candidates": 0
+        },
+        "betsie": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 0
+        },
+        "strava": {
+          "checked": 2,
+          "available": 2,
+          "failed": 0,
+          "candidates": 3
+        },
+        "duolingo": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 0
+        },
+        "fpl": {
+          "checked": 3,
+          "available": 3,
+          "failed": 0,
+          "candidates": 1
+        },
+        "bettingstartups": {
+          "checked": 1,
+          "available": 1,
+          "failed": 0,
+          "candidates": 1
+        },
+        "sbcnews": {
+          "checked": 1,
+          "available": 0,
+          "failed": 1,
+          "candidates": 0
+        }
+      },
+      "pendingCount": 5,
+      "evidence": {
+        "attempted": 20,
+        "enriched": 3,
+        "screenshots": 1,
+        "media": 1,
+        "unavailable": 5,
+        "published": 3,
+        "rejected": 0,
+        "pending": 5
+      }
+    },
     {
       "start": "2026-11-24",
       "end": "2026-12-01",
@@ -3258,13 +3702,13 @@
   ],
   "evidenceStats": {
     "attempted": 20,
-    "enriched": 5,
-    "screenshots": 3,
-    "media": 9,
-    "unavailable": 1,
-    "published": 5,
+    "enriched": 3,
+    "screenshots": 1,
+    "media": 1,
+    "unavailable": 5,
+    "published": 3,
     "rejected": 0,
-    "pending": 1
+    "pending": 5
   },
   "pending": [
     {
@@ -3283,7 +3727,79 @@
       "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
       "screenshot": null,
       "evidenceStatus": "Analytický model neposkytl dostatečný popis – čeká na doplnění",
-      "evidenceChecked": "2026-12-01"
+      "evidenceChecked": "2026-12-07"
+    },
+    {
+      "id": "2e4f31c2705b08b0d4dd",
+      "company": "sisal",
+      "category": "komunita",
+      "title": "Sisal lancia SisalTipster, la social community dedicata all’informazione sportiva",
+      "summary": "",
+      "detail": "",
+      "url": "https://www.sisal.it/news/sisal-lancia-sisaltipster-la-social-community-dedicata-allinformazione-sportiva",
+      "date": null,
+      "detected": "2026-12-07",
+      "baseline": false,
+      "kind": "Změna veřejné stránky – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Analytický model neposkytl dostatečný popis – čeká na doplnění",
+      "evidenceChecked": "2026-12-07"
+    },
+    {
+      "id": "d132c1d67a4d37244a61",
+      "company": "sisal",
+      "category": "soutez",
+      "title": "Le migliori slot a tema fantasy di Sisal.it",
+      "summary": "",
+      "detail": "",
+      "url": "https://www.sisal.it/news/le-migliori-slot-a-tema-fantasy-di-sisal-it",
+      "date": "2026-12-06",
+      "detected": "2026-12-07",
+      "baseline": false,
+      "kind": "Nově nalezený článek – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Analytický model neposkytl dostatečný popis – čeká na doplnění",
+      "evidenceChecked": "2026-12-07"
+    },
+    {
+      "id": "3233a72238e976de0030",
+      "company": "sky",
+      "category": "soutez",
+      "title": "Super 6 | Home",
+      "summary": "",
+      "detail": "",
+      "url": "https://super6.skysports.com/",
+      "date": null,
+      "detected": "2026-12-07",
+      "baseline": false,
+      "kind": "Změna veřejné stránky – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Analytický model neposkytl dostatečný popis – čeká na doplnění",
+      "evidenceChecked": "2026-12-07"
+    },
+    {
+      "id": "370821ca6df7a820ad2d",
+      "company": "sky",
+      "category": "soutez",
+      "title": "Leaderboard",
+      "summary": "",
+      "detail": "",
+      "url": "https://super6.skysports.com/leaderboard/round",
+      "date": null,
+      "detected": "2026-12-07",
+      "baseline": false,
+      "kind": "Změna veřejné stránky – k ověření",
+      "source": "Veřejný zdroj",
+      "confidence": "Automaticky zachycený kandidát; datum vydání produktu neověřeno",
+      "screenshot": null,
+      "evidenceStatus": "Analytický model neposkytl dostatečný popis – čeká na doplnění",
+      "evidenceChecked": "2026-12-07"
     }
   ],
   "qualityChecked": "2026-12-01",
